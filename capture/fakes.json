@@ -1,0 +1,7780 @@
+{
+ "/v1/api-keys": {
+  "message": "All systems normal",
+  "success": false,
+  "data": [
+   {
+    "created_at": "2026-12-16T15:00:00.000Z",
+    "expires_at": "2026-12-16T14:00:00.000Z",
+    "last_four": "last four",
+    "last_used_at": "2026-12-16T12:00:00.000Z",
+    "name": "web-frontend",
+    "never_expires": false,
+    "permissions": [
+     "workspace.read",
+     "workspace.read",
+     "workspace.read"
+    ],
+    "prefix": "prefix",
+    "scopes": [
+     "cli",
+     "cli",
+     "cli"
+    ],
+    "uid": "demo_x_13"
+   },
+   {
+    "created_at": "2026-12-16T08:00:00.000Z",
+    "expires_at": "2026-12-16T07:00:00.000Z",
+    "last_four": "last four",
+    "last_used_at": "2026-12-16T05:00:00.000Z",
+    "name": "billing-worker",
+    "never_expires": false,
+    "permissions": [
+     "workspace.read",
+     "workspace.read",
+     "workspace.read"
+    ],
+    "prefix": "prefix",
+    "scopes": [
+     "cli",
+     "cli",
+     "cli"
+    ],
+    "uid": "demo_x_1a"
+   },
+   {
+    "created_at": "2026-12-16T01:00:00.000Z",
+    "expires_at": "2026-12-16T00:00:00.000Z",
+    "last_four": "last four",
+    "last_used_at": "2026-12-15T22:00:00.000Z",
+    "name": "analytics",
+    "never_expires": false,
+    "permissions": [
+     "workspace.read",
+     "workspace.read",
+     "workspace.read"
+    ],
+    "prefix": "prefix",
+    "scopes": [
+     "cli",
+     "cli",
+     "cli"
+    ],
+    "uid": "demo_x_1h"
+   }
+  ]
+ },
+ "/v1/apps": {
+  "message": "All systems normal",
+  "success": false,
+  "data": [
+   {
+    "components": [
+     {
+      "deployment_uid": "demo_deployment_2n",
+      "name": "api-gateway",
+      "plan_slug": "acme",
+      "role": "database",
+      "status": "status"
+     },
+     {
+      "deployment_uid": "demo_deployment_2r",
+      "name": "media-cdn",
+      "plan_slug": "acme",
+      "role": "database",
+      "status": "status"
+     },
+     {
+      "deployment_uid": "demo_deployment_2v",
+      "name": "billing-worker",
+      "plan_slug": "acme",
+      "role": "database",
+      "status": "status"
+     }
+    ],
+    "created_at": "2026-12-13T13:00:00.000Z",
+    "env_docs_url": "https://example.com",
+    "last_failure": "last failure",
+    "name": "billing-worker",
+    "public_url": "https://example.com",
+    "setup_note": "setup note",
+    "slug": "acme",
+    "status": "provisioning_database",
+    "template": "template",
+    "uid": "demo_x_37"
+   },
+   {
+    "components": [
+     {
+      "deployment_uid": "demo_deployment_38",
+      "name": "analytics",
+      "plan_slug": "acme",
+      "role": "database",
+      "status": "status"
+     },
+     {
+      "deployment_uid": "demo_deployment_3c",
+      "name": "web-frontend",
+      "plan_slug": "acme",
+      "role": "database",
+      "status": "status"
+     },
+     {
+      "deployment_uid": "demo_deployment_3g",
+      "name": "auth-service",
+      "plan_slug": "acme",
+      "role": "database",
+      "status": "status"
+     }
+    ],
+    "created_at": "2026-12-12T16:00:00.000Z",
+    "env_docs_url": "https://example.com",
+    "last_failure": "last failure",
+    "name": "auth-service",
+    "public_url": "https://example.com",
+    "setup_note": "setup note",
+    "slug": "acme",
+    "status": "provisioning_database",
+    "template": "template",
+    "uid": "demo_x_3s"
+   },
+   {
+    "components": [
+     {
+      "deployment_uid": "demo_deployment_3t",
+      "name": "api-gateway",
+      "plan_slug": "acme",
+      "role": "database",
+      "status": "status"
+     },
+     {
+      "deployment_uid": "demo_deployment_3x",
+      "name": "media-cdn",
+      "plan_slug": "acme",
+      "role": "database",
+      "status": "status"
+     },
+     {
+      "deployment_uid": "demo_deployment_41",
+      "name": "billing-worker",
+      "plan_slug": "acme",
+      "role": "database",
+      "status": "status"
+     }
+    ],
+    "created_at": "2026-12-11T19:00:00.000Z",
+    "env_docs_url": "https://example.com",
+    "last_failure": "last failure",
+    "name": "billing-worker",
+    "public_url": "https://example.com",
+    "setup_note": "setup note",
+    "slug": "acme",
+    "status": "provisioning_database",
+    "template": "template",
+    "uid": "demo_x_4d"
+   }
+  ]
+ },
+ "/v1/apps/templates": {
+  "message": "All systems normal",
+  "success": false,
+  "data": [
+   {
+    "category": "category",
+    "component_details": [
+     {
+      "name": "web-frontend",
+      "plan_slug": "acme",
+      "role": "database",
+      "suffix": "suffix"
+     },
+     {
+      "name": "media-cdn",
+      "plan_slug": "acme",
+      "role": "database",
+      "suffix": "suffix"
+     },
+     {
+      "name": "web-frontend",
+      "plan_slug": "acme",
+      "role": "database",
+      "suffix": "suffix"
+     }
+    ],
+    "components": [
+     "database",
+     "database",
+     "database"
+    ],
+    "db_default_plan_slug": "acme",
+    "default_plan_slug": "acme",
+    "description": "10.0.138.216",
+    "env_docs_url": "https://example.com",
+    "from_monthly_cents": 21,
+    "icon": "icon",
+    "name": "media-cdn",
+    "recommended_plan_slug": "acme",
+    "setup_note": "setup note",
+    "slug": "acme",
+    "versions": [
+     {
+      "name": "billing-worker",
+      "version": "version"
+     },
+     {
+      "name": "media-cdn",
+      "version": "version"
+     },
+     {
+      "name": "api-gateway",
+      "version": "version"
+     }
+    ]
+   },
+   {
+    "category": "category",
+    "component_details": [
+     {
+      "name": "analytics",
+      "plan_slug": "acme",
+      "role": "database",
+      "suffix": "suffix"
+     },
+     {
+      "name": "api-gateway",
+      "plan_slug": "acme",
+      "role": "database",
+      "suffix": "suffix"
+     },
+     {
+      "name": "analytics",
+      "plan_slug": "acme",
+      "role": "database",
+      "suffix": "suffix"
+     }
+    ],
+    "components": [
+     "database",
+     "database",
+     "database"
+    ],
+    "db_default_plan_slug": "acme",
+    "default_plan_slug": "acme",
+    "description": "10.0.164.148",
+    "env_docs_url": "https://example.com",
+    "from_monthly_cents": 3,
+    "icon": "icon",
+    "name": "api-gateway",
+    "recommended_plan_slug": "acme",
+    "setup_note": "setup note",
+    "slug": "acme",
+    "versions": [
+     {
+      "name": "media-cdn",
+      "version": "version"
+     },
+     {
+      "name": "api-gateway",
+      "version": "version"
+     },
+     {
+      "name": "billing-worker",
+      "version": "version"
+     }
+    ]
+   },
+   {
+    "category": "category",
+    "component_details": [
+     {
+      "name": "auth-service",
+      "plan_slug": "acme",
+      "role": "database",
+      "suffix": "suffix"
+     },
+     {
+      "name": "billing-worker",
+      "plan_slug": "acme",
+      "role": "database",
+      "suffix": "suffix"
+     },
+     {
+      "name": "auth-service",
+      "plan_slug": "acme",
+      "role": "database",
+      "suffix": "suffix"
+     }
+    ],
+    "components": [
+     "database",
+     "database",
+     "database"
+    ],
+    "db_default_plan_slug": "acme",
+    "default_plan_slug": "acme",
+    "description": "10.0.190.80",
+    "env_docs_url": "https://example.com",
+    "from_monthly_cents": 25,
+    "icon": "icon",
+    "name": "billing-worker",
+    "recommended_plan_slug": "acme",
+    "setup_note": "setup note",
+    "slug": "acme",
+    "versions": [
+     {
+      "name": "api-gateway",
+      "version": "version"
+     },
+     {
+      "name": "billing-worker",
+      "version": "version"
+     },
+     {
+      "name": "media-cdn",
+      "version": "version"
+     }
+    ]
+   }
+  ]
+ },
+ "/v1/apps/{uid}": {
+  "message": "All systems normal",
+  "success": false,
+  "data": {
+   "components": [
+    {
+     "deployment_uid": "demo_deployment_4d",
+     "name": "billing-worker",
+     "plan_slug": "acme",
+     "role": "database",
+     "status": "status"
+    },
+    {
+     "deployment_uid": "demo_deployment_4h",
+     "name": "api-gateway",
+     "plan_slug": "acme",
+     "role": "database",
+     "status": "status"
+    },
+    {
+     "deployment_uid": "demo_deployment_4l",
+     "name": "media-cdn",
+     "plan_slug": "acme",
+     "role": "database",
+     "status": "status"
+    }
+   ],
+   "created_at": "2026-12-10T23:00:00.000Z",
+   "env_docs_url": "https://example.com",
+   "last_failure": "last failure",
+   "name": "media-cdn",
+   "public_url": "https://example.com",
+   "setup_note": "setup note",
+   "slug": "acme",
+   "status": "provisioning_database",
+   "template": "template",
+   "uid": "demo_x_4x"
+  }
+ },
+ "/v1/asset-buckets": {
+  "message": "All systems normal",
+  "success": false,
+  "data": [
+   {
+    "cors_origins": [
+     "cors origin",
+     "cors origin",
+     "cors origin"
+    ],
+    "created_at": "2026-12-08T18:00:00.000Z",
+    "free_storage_bytes": 2,
+    "key_prefix": "key prefix",
+    "last_failure": "last failure",
+    "managed": false,
+    "max_image_size_bytes": 23,
+    "name": "auth-service",
+    "noncurrent_version_expiration_days": 37,
+    "object_lock": {
+     "days": 4,
+     "enabled": false,
+     "mode": "governance"
+    },
+    "public_base_url": "https://example.com",
+    "s3_bucket_name": "analytics",
+    "slug": "acme",
+    "status": "failed",
+    "storage_used_bytes": 32,
+    "stored_bytes": 39,
+    "stored_bytes_observed_at": "2026-12-08T05:00:00.000Z",
+    "uid": "demo_x_6k",
+    "versioning": "disabled",
+    "visibility": "public"
+   },
+   {
+    "cors_origins": [
+     "cors origin",
+     "cors origin",
+     "cors origin"
+    ],
+    "created_at": "2026-12-08T00:00:00.000Z",
+    "free_storage_bytes": 8,
+    "key_prefix": "key prefix",
+    "last_failure": "last failure",
+    "managed": false,
+    "max_image_size_bytes": 29,
+    "name": "auth-service",
+    "noncurrent_version_expiration_days": 3,
+    "object_lock": {
+     "days": 10,
+     "enabled": false,
+     "mode": "governance"
+    },
+    "public_base_url": "https://example.com",
+    "s3_bucket_name": "analytics",
+    "slug": "acme",
+    "status": "failed",
+    "storage_used_bytes": 38,
+    "stored_bytes": 5,
+    "stored_bytes_observed_at": "2026-12-07T11:00:00.000Z",
+    "uid": "demo_x_72",
+    "versioning": "disabled",
+    "visibility": "public"
+   },
+   {
+    "cors_origins": [
+     "cors origin",
+     "cors origin",
+     "cors origin"
+    ],
+    "created_at": "2026-12-07T06:00:00.000Z",
+    "free_storage_bytes": 14,
+    "key_prefix": "key prefix",
+    "last_failure": "last failure",
+    "managed": false,
+    "max_image_size_bytes": 35,
+    "name": "auth-service",
+    "noncurrent_version_expiration_days": 9,
+    "object_lock": {
+     "days": 16,
+     "enabled": false,
+     "mode": "governance"
+    },
+    "public_base_url": "https://example.com",
+    "s3_bucket_name": "analytics",
+    "slug": "acme",
+    "status": "failed",
+    "storage_used_bytes": 4,
+    "stored_bytes": 11,
+    "stored_bytes_observed_at": "2026-12-06T17:00:00.000Z",
+    "uid": "demo_x_7k",
+    "versioning": "disabled",
+    "visibility": "public"
+   }
+  ],
+  "pagination": {
+   "page": 1,
+   "page_size": 1,
+   "total": 12,
+   "total_pages": 1
+  }
+ },
+ "/v1/asset-buckets/usage": {
+  "message": "All systems normal",
+  "success": false,
+  "data": {
+   "billable_bytes": 31,
+   "free_bytes": 38,
+   "max_upload_bytes": 5,
+   "usage_percentage": 69,
+   "used_bytes": 19
+  }
+ },
+ "/v1/asset-buckets/{uid}/access-keys": {
+  "message": "All systems normal",
+  "success": false,
+  "data": [
+   {
+    "access_key_id": "demo_access_key_8o",
+    "bucket": "bucket",
+    "bucket_uid": "demo_bucket_8q",
+    "created_at": "2026-12-04T21:00:00.000Z",
+    "endpoint": "endpoint",
+    "last_used_at": "2026-12-04T19:00:00.000Z",
+    "name": "api-gateway",
+    "permissions": [
+     "read",
+     "read",
+     "read"
+    ],
+    "region": "lagos-1",
+    "revoked_at": "2026-12-04T16:00:00.000Z",
+    "status": "active",
+    "uid": "demo_x_8x"
+   },
+   {
+    "access_key_id": "demo_access_key_8y",
+    "bucket": "bucket",
+    "bucket_uid": "demo_bucket_90",
+    "created_at": "2026-12-04T11:00:00.000Z",
+    "endpoint": "endpoint",
+    "last_used_at": "2026-12-04T09:00:00.000Z",
+    "name": "media-cdn",
+    "permissions": [
+     "read",
+     "read",
+     "read"
+    ],
+    "region": "lagos-1",
+    "revoked_at": "2026-12-04T06:00:00.000Z",
+    "status": "active",
+    "uid": "demo_x_97"
+   },
+   {
+    "access_key_id": "demo_access_key_98",
+    "bucket": "bucket",
+    "bucket_uid": "demo_bucket_9a",
+    "created_at": "2026-12-04T01:00:00.000Z",
+    "endpoint": "endpoint",
+    "last_used_at": "2026-12-03T23:00:00.000Z",
+    "name": "billing-worker",
+    "permissions": [
+     "read",
+     "read",
+     "read"
+    ],
+    "region": "lagos-1",
+    "revoked_at": "2026-12-03T20:00:00.000Z",
+    "status": "active",
+    "uid": "demo_x_9h"
+   }
+  ]
+ },
+ "/v1/asset-buckets/{uid}/objects": {
+  "message": "All systems normal",
+  "success": false,
+  "data": [
+   {
+    "bucket_uid": "demo_bucket_ae",
+    "content_type": "content type",
+    "created_at": "2026-12-02T08:00:00.000Z",
+    "filename": "filename",
+    "key": "key",
+    "last_failure": "last failure",
+    "public_url": "https://example.com",
+    "read_url": "https://example.com",
+    "read_url_expires_at": "2026-12-02T02:00:00.000Z",
+    "read_url_is_signed": false,
+    "size_bytes": 2,
+    "status": "failed",
+    "uid": "demo_x_ao"
+   },
+   {
+    "bucket_uid": "demo_bucket_ap",
+    "content_type": "content type",
+    "created_at": "2026-12-01T21:00:00.000Z",
+    "filename": "filename",
+    "key": "key",
+    "last_failure": "last failure",
+    "public_url": "https://example.com",
+    "read_url": "https://example.com",
+    "read_url_expires_at": "2026-12-01T15:00:00.000Z",
+    "read_url_is_signed": false,
+    "size_bytes": 39,
+    "status": "failed",
+    "uid": "demo_x_az"
+   },
+   {
+    "bucket_uid": "demo_bucket_b0",
+    "content_type": "content type",
+    "created_at": "2026-12-01T10:00:00.000Z",
+    "filename": "filename",
+    "key": "key",
+    "last_failure": "last failure",
+    "public_url": "https://example.com",
+    "read_url": "https://example.com",
+    "read_url_expires_at": "2026-12-01T04:00:00.000Z",
+    "read_url_is_signed": false,
+    "size_bytes": 36,
+    "status": "failed",
+    "uid": "demo_x_ba"
+   }
+  ]
+ },
+ "/v1/audit-logs": {
+  "data": [
+   {
+    "Action": "action",
+    "Actor": "actor",
+    "ActorType": "session",
+    "Category": "database",
+    "CreatedAt": "2026-11-25T22:00:00.000Z",
+    "Description": "10.0.31.217",
+    "IPAddress": "10.0.32.224",
+    "Metadata": {
+     "Metadata_a": {}
+    },
+    "ResourceName": "resourcename",
+    "ResourceType": "resourcetype",
+    "ResourceUID": "resourceuid",
+    "Severity": "info",
+    "Status": "failed",
+    "StatusCode": 33,
+    "UID": "demo_x_ex",
+    "UserAgent": "useragent",
+    "UserUID": "useruid",
+    "WorkspaceUID": "workspaceuid"
+   },
+   {
+    "Action": "action",
+    "Actor": "actor",
+    "ActorType": "session",
+    "Category": "database",
+    "CreatedAt": "2026-11-25T09:00:00.000Z",
+    "Description": "10.0.44.58",
+    "IPAddress": "10.0.45.65",
+    "Metadata": {
+     "Metadata_a": {}
+    },
+    "ResourceName": "resourcename",
+    "ResourceType": "resourcetype",
+    "ResourceUID": "resourceuid",
+    "Severity": "info",
+    "Status": "failed",
+    "StatusCode": 4,
+    "UID": "demo_x_fa",
+    "UserAgent": "useragent",
+    "UserUID": "useruid",
+    "WorkspaceUID": "workspaceuid"
+   },
+   {
+    "Action": "action",
+    "Actor": "actor",
+    "ActorType": "session",
+    "Category": "database",
+    "CreatedAt": "2026-11-24T20:00:00.000Z",
+    "Description": "10.0.57.149",
+    "IPAddress": "10.0.58.156",
+    "Metadata": {
+     "Metadata_a": {}
+    },
+    "ResourceName": "resourcename",
+    "ResourceType": "resourcetype",
+    "ResourceUID": "resourceuid",
+    "Severity": "info",
+    "Status": "failed",
+    "StatusCode": 15,
+    "UID": "demo_x_fn",
+    "UserAgent": "useragent",
+    "UserUID": "useruid",
+    "WorkspaceUID": "workspaceuid"
+   }
+  ],
+  "message": "All systems normal",
+  "meta": {
+   "page": 1,
+   "page_size": 1,
+   "total": 12
+  },
+  "success": false
+ },
+ "/v1/audit-logs/{uid}": {
+  "data": {
+   "Action": "action",
+   "Actor": "actor",
+   "ActorType": "session",
+   "Category": "database",
+   "CreatedAt": "2026-11-24T15:00:00.000Z",
+   "Description": "10.0.62.184",
+   "IPAddress": "10.0.63.191",
+   "Metadata": {
+    "Metadata_a": {}
+   },
+   "ResourceName": "resourcename",
+   "ResourceType": "resourcetype",
+   "ResourceUID": "resourceuid",
+   "Severity": "info",
+   "Status": "failed",
+   "StatusCode": 10,
+   "UID": "demo_x_fs",
+   "UserAgent": "useragent",
+   "UserUID": "useruid",
+   "WorkspaceUID": "workspaceuid"
+  },
+  "message": "All systems normal",
+  "success": false
+ },
+ "/v1/auth/github/url": {
+  "message": "All systems normal",
+  "success": false,
+  "data": {
+   "authorize_url": "https://example.com",
+   "client_id": "demo_client_o7"
+  }
+ },
+ "/v1/auth/google/url": {
+  "message": "All systems normal",
+  "success": false,
+  "data": {
+   "authorize_url": "https://example.com",
+   "client_id": "demo_client_px"
+  }
+ },
+ "/v1/billing/summary": {
+  "message": "All systems normal",
+  "success": false,
+  "data": {
+   "breakdown": [
+    {
+     "amount_cents": 9,
+     "amount_micros": 16,
+     "currency": "USD",
+     "metric": "metric",
+     "quantity": 37,
+     "resource_count": 12,
+     "resource_type": "resource type",
+     "resources": [
+      {
+       "amount_micros": 18,
+       "last_period_end": "last period end",
+       "plan_slug": "acme",
+       "quantity": 39,
+       "resource_name": "web-frontend",
+       "resource_uid": "demo_resource_10k",
+       "still_active": false
+      },
+      {
+       "amount_micros": 20,
+       "last_period_end": "last period end",
+       "plan_slug": "acme",
+       "quantity": 1,
+       "resource_name": "web-frontend",
+       "resource_uid": "demo_resource_10q",
+       "still_active": false
+      },
+      {
+       "amount_micros": 22,
+       "last_period_end": "last period end",
+       "plan_slug": "acme",
+       "quantity": 3,
+       "resource_name": "web-frontend",
+       "resource_uid": "demo_resource_10w",
+       "still_active": false
+      }
+     ],
+     "unit": "unit",
+     "usage_record_count": 30
+    },
+    {
+     "amount_cents": 38,
+     "amount_micros": 5,
+     "currency": "USD",
+     "metric": "metric",
+     "quantity": 26,
+     "resource_count": 12,
+     "resource_type": "resource type",
+     "resources": [
+      {
+       "amount_micros": 7,
+       "last_period_end": "last period end",
+       "plan_slug": "acme",
+       "quantity": 28,
+       "resource_name": "media-cdn",
+       "resource_uid": "demo_resource_11b",
+       "still_active": false
+      },
+      {
+       "amount_micros": 9,
+       "last_period_end": "last period end",
+       "plan_slug": "acme",
+       "quantity": 30,
+       "resource_name": "media-cdn",
+       "resource_uid": "demo_resource_11h",
+       "still_active": false
+      },
+      {
+       "amount_micros": 11,
+       "last_period_end": "last period end",
+       "plan_slug": "acme",
+       "quantity": 32,
+       "resource_name": "media-cdn",
+       "resource_uid": "demo_resource_11n",
+       "still_active": false
+      }
+     ],
+     "unit": "unit",
+     "usage_record_count": 21
+    },
+    {
+     "amount_cents": 27,
+     "amount_micros": 34,
+     "currency": "USD",
+     "metric": "metric",
+     "quantity": 15,
+     "resource_count": 12,
+     "resource_type": "resource type",
+     "resources": [
+      {
+       "amount_micros": 36,
+       "last_period_end": "last period end",
+       "plan_slug": "acme",
+       "quantity": 17,
+       "resource_name": "web-frontend",
+       "resource_uid": "demo_resource_122",
+       "still_active": false
+      },
+      {
+       "amount_micros": 38,
+       "last_period_end": "last period end",
+       "plan_slug": "acme",
+       "quantity": 19,
+       "resource_name": "web-frontend",
+       "resource_uid": "demo_resource_128",
+       "still_active": false
+      },
+      {
+       "amount_micros": 40,
+       "last_period_end": "last period end",
+       "plan_slug": "acme",
+       "quantity": 21,
+       "resource_name": "web-frontend",
+       "resource_uid": "demo_resource_12e",
+       "still_active": false
+      }
+     ],
+     "unit": "unit",
+     "usage_record_count": 72
+    }
+   ],
+   "currency": "USD",
+   "current_cycle": {
+    "ends_at": "2026-10-21T06:00:00.000Z",
+    "mode": "calendar_month",
+    "starts_at": "2026-10-21T05:00:00.000Z"
+   },
+   "current_hourly_amount_micros": 37,
+   "current_monthly_amount_cents": 4,
+   "current_resource_count": 12,
+   "current_resources": [
+    {
+     "currency": "USD",
+     "cycle_runtime_hours": 25,
+     "hourly_amount_micros": 32,
+     "monthly_amount_cents": 39,
+     "plan_name": "analytics",
+     "plan_slug": "acme",
+     "resource_count": 12,
+     "resource_type": "resource type",
+     "resources": [
+      {
+       "billing_started_at": "2026-10-20T17:00:00.000Z",
+       "cycle_amount_micros": 1,
+       "cycle_runtime_hours": 8,
+       "free_allowance": false,
+       "hourly_amount_micros": 15,
+       "monthly_amount_cents": 22,
+       "resource_name": "api-gateway",
+       "resource_uid": "demo_resource_131",
+       "status": "status",
+       "storage_bytes": 10
+      },
+      {
+       "billing_started_at": "2026-10-20T08:00:00.000Z",
+       "cycle_amount_micros": 24,
+       "cycle_runtime_hours": 31,
+       "free_allowance": false,
+       "hourly_amount_micros": 38,
+       "monthly_amount_cents": 5,
+       "resource_name": "analytics",
+       "resource_uid": "demo_resource_13a",
+       "status": "status",
+       "storage_bytes": 33
+      },
+      {
+       "billing_started_at": "2026-10-19T23:00:00.000Z",
+       "cycle_amount_micros": 7,
+       "cycle_runtime_hours": 14,
+       "free_allowance": false,
+       "hourly_amount_micros": 21,
+       "monthly_amount_cents": 28,
+       "resource_name": "api-gateway",
+       "resource_uid": "demo_resource_13j",
+       "status": "status",
+       "storage_bytes": 16
+      }
+     ]
+    },
+    {
+     "currency": "USD",
+     "cycle_runtime_hours": 30,
+     "hourly_amount_micros": 37,
+     "monthly_amount_cents": 4,
+     "plan_name": "billing-worker",
+     "plan_slug": "acme",
+     "resource_count": 12,
+     "resource_type": "resource type",
+     "resources": [
+      {
+       "billing_started_at": "2026-10-19T06:00:00.000Z",
+       "cycle_amount_micros": 6,
+       "cycle_runtime_hours": 13,
+       "free_allowance": false,
+       "hourly_amount_micros": 20,
+       "monthly_amount_cents": 27,
+       "resource_name": "auth-service",
+       "resource_uid": "demo_resource_140",
+       "status": "status",
+       "storage_bytes": 15
+      },
+      {
+       "billing_started_at": "2026-10-18T21:00:00.000Z",
+       "cycle_amount_micros": 29,
+       "cycle_runtime_hours": 36,
+       "free_allowance": false,
+       "hourly_amount_micros": 3,
+       "monthly_amount_cents": 10,
+       "resource_name": "billing-worker",
+       "resource_uid": "demo_resource_149",
+       "status": "status",
+       "storage_bytes": 38
+      },
+      {
+       "billing_started_at": "2026-10-18T12:00:00.000Z",
+       "cycle_amount_micros": 12,
+       "cycle_runtime_hours": 19,
+       "free_allowance": false,
+       "hourly_amount_micros": 26,
+       "monthly_amount_cents": 33,
+       "resource_name": "auth-service",
+       "resource_uid": "demo_resource_14i",
+       "status": "status",
+       "storage_bytes": 21
+      }
+     ]
+    },
+    {
+     "currency": "USD",
+     "cycle_runtime_hours": 35,
+     "hourly_amount_micros": 2,
+     "monthly_amount_cents": 9,
+     "plan_name": "web-frontend",
+     "plan_slug": "acme",
+     "resource_count": 12,
+     "resource_type": "resource type",
+     "resources": [
+      {
+       "billing_started_at": "2026-10-17T19:00:00.000Z",
+       "cycle_amount_micros": 11,
+       "cycle_runtime_hours": 18,
+       "free_allowance": false,
+       "hourly_amount_micros": 25,
+       "monthly_amount_cents": 32,
+       "resource_name": "media-cdn",
+       "resource_uid": "demo_resource_14z",
+       "status": "status",
+       "storage_bytes": 20
+      },
+      {
+       "billing_started_at": "2026-10-17T10:00:00.000Z",
+       "cycle_amount_micros": 34,
+       "cycle_runtime_hours": 1,
+       "free_allowance": false,
+       "hourly_amount_micros": 8,
+       "monthly_amount_cents": 15,
+       "resource_name": "web-frontend",
+       "resource_uid": "demo_resource_158",
+       "status": "status",
+       "storage_bytes": 3
+      },
+      {
+       "billing_started_at": "2026-10-17T01:00:00.000Z",
+       "cycle_amount_micros": 17,
+       "cycle_runtime_hours": 24,
+       "free_allowance": false,
+       "hourly_amount_micros": 31,
+       "monthly_amount_cents": 38,
+       "resource_name": "media-cdn",
+       "resource_uid": "demo_resource_15h",
+       "status": "status",
+       "storage_bytes": 26
+      }
+     ]
+    }
+   ],
+   "display_currency": "USD",
+   "exchange_rate": 33,
+   "free_allowances": [
+    {
+     "included": 40,
+     "plan_name": "media-cdn",
+     "plan_slug": "acme",
+     "remaining": 21,
+     "resource_type": "resource type",
+     "used": 35
+    },
+    {
+     "included": 2,
+     "plan_name": "media-cdn",
+     "plan_slug": "acme",
+     "remaining": 23,
+     "resource_type": "resource type",
+     "used": 37
+    },
+    {
+     "included": 4,
+     "plan_name": "media-cdn",
+     "plan_slug": "acme",
+     "remaining": 25,
+     "resource_type": "resource type",
+     "used": 39
+    }
+   ],
+   "resource_count": 12,
+   "total_amount_cents": 12,
+   "total_amount_micros": 12,
+   "usage_quantity": 74,
+   "usage_record_count": 27
+  }
+ },
+ "/v1/billing/usage/daily": {
+  "message": "All systems normal",
+  "success": false,
+  "data": {
+   "currency": "USD",
+   "cycle": {
+    "ends_at": "2026-10-23T08:00:00.000Z",
+    "mode": "mode",
+    "starts_at": "2026-10-23T06:00:00.000Z"
+   },
+   "days": [
+    {
+     "amount_cents": 14,
+     "amount_micros": 21,
+     "by_resource_type": {
+      "by_resource_type_a": {
+       "amount_cents": 28,
+       "amount_micros": 35
+      }
+     },
+     "date": "2026-10-23T01:00:00.000Z"
+    },
+    {
+     "amount_cents": 9,
+     "amount_micros": 16,
+     "by_resource_type": {
+      "by_resource_type_a": {
+       "amount_cents": 23,
+       "amount_micros": 30
+      }
+     },
+     "date": "2026-10-22T20:00:00.000Z"
+    },
+    {
+     "amount_cents": 4,
+     "amount_micros": 11,
+     "by_resource_type": {
+      "by_resource_type_a": {
+       "amount_cents": 18,
+       "amount_micros": 25
+      }
+     },
+     "date": "2026-10-22T15:00:00.000Z"
+    }
+   ],
+   "display_currency": "USD",
+   "exchange_rate": 39,
+   "timezone": "timezone",
+   "total_amount_cents": 12,
+   "total_amount_micros": 12
+  }
+ },
+ "/v1/compute/plans": {
+  "message": "All systems normal",
+  "success": false,
+  "data": [
+   {
+    "available": false,
+    "currency": "USD",
+    "default_runtime_mins": 10,
+    "ephemeral_eligible": false,
+    "free_allowance_count": 12,
+    "hourly_price_cents": 24,
+    "hourly_price_micros": 31,
+    "included_disk_gib": 38,
+    "included_egress_gib": 5,
+    "kind": "persistent",
+    "memory_mib": 12,
+    "monthly_price_cents": 19,
+    "name": "web-frontend",
+    "network_egress_mbit": 33,
+    "network_ingress_mbit": 40,
+    "product": "product",
+    "slug": "acme",
+    "uid": "demo_x_12c",
+    "vcpu": 28,
+    "zone_slug": "acme"
+   },
+   {
+    "available": false,
+    "currency": "USD",
+    "default_runtime_mins": 9,
+    "ephemeral_eligible": false,
+    "free_allowance_count": 12,
+    "hourly_price_cents": 23,
+    "hourly_price_micros": 30,
+    "included_disk_gib": 37,
+    "included_egress_gib": 4,
+    "kind": "persistent",
+    "memory_mib": 11,
+    "monthly_price_cents": 18,
+    "name": "api-gateway",
+    "network_egress_mbit": 32,
+    "network_ingress_mbit": 39,
+    "product": "product",
+    "slug": "acme",
+    "uid": "demo_x_12t",
+    "vcpu": 27,
+    "zone_slug": "acme"
+   },
+   {
+    "available": false,
+    "currency": "USD",
+    "default_runtime_mins": 8,
+    "ephemeral_eligible": false,
+    "free_allowance_count": 12,
+    "hourly_price_cents": 22,
+    "hourly_price_micros": 29,
+    "included_disk_gib": 36,
+    "included_egress_gib": 3,
+    "kind": "persistent",
+    "memory_mib": 10,
+    "monthly_price_cents": 17,
+    "name": "auth-service",
+    "network_egress_mbit": 31,
+    "network_ingress_mbit": 38,
+    "product": "product",
+    "slug": "acme",
+    "uid": "demo_x_13a",
+    "vcpu": 26,
+    "zone_slug": "acme"
+   }
+  ]
+ },
+ "/v1/dashboard": {
+  "message": "All systems normal",
+  "success": false,
+  "data": {
+   "action_queue": [
+    {
+     "detail": "detail",
+     "href": "https://example.com",
+     "scope": "compute",
+     "title": "web-frontend",
+     "tone": "cyan"
+    },
+    {
+     "detail": "detail",
+     "href": "https://example.com",
+     "scope": "compute",
+     "title": "media-cdn",
+     "tone": "cyan"
+    },
+    {
+     "detail": "detail",
+     "href": "https://example.com",
+     "scope": "compute",
+     "title": "web-frontend",
+     "tone": "cyan"
+    }
+   ],
+   "operations": [
+    {
+     "endpoint": "endpoint",
+     "href": "https://example.com",
+     "meta": "meta",
+     "name": "auth-service",
+     "status": "status",
+     "type": "Bucket",
+     "uid": "demo_x_137",
+     "zone": "zone"
+    },
+    {
+     "endpoint": "endpoint",
+     "href": "https://example.com",
+     "meta": "meta",
+     "name": "api-gateway",
+     "status": "status",
+     "type": "Bucket",
+     "uid": "demo_x_13e",
+     "zone": "zone"
+    },
+    {
+     "endpoint": "endpoint",
+     "href": "https://example.com",
+     "meta": "meta",
+     "name": "web-frontend",
+     "status": "status",
+     "type": "Bucket",
+     "uid": "demo_x_13l",
+     "zone": "zone"
+    }
+   ],
+   "overview": {
+    "active_deployments": 30,
+    "asset_storage_used_gib": 37,
+    "ready_buckets": 4,
+    "ready_databases": 11,
+    "running_vms": 18,
+    "stopped_vms": 25,
+    "storage_allocated_gib": 32,
+    "storage_used_gib": 39,
+    "total_buckets": 12,
+    "total_databases": 12,
+    "total_deployments": 12,
+    "total_vms": 12,
+    "total_volumes": 12,
+    "usage_due_cents": 20
+   },
+   "trends": {
+    "bucket_seconds": 8,
+    "current": {
+     "buckets": [
+      {
+       "deployment_runs_failed": 15,
+       "deployment_runs_started": 22,
+       "deployment_runs_succeeded": 29,
+       "inbound_bytes": 36,
+       "outbound_bytes": 3,
+       "running_vms": 10,
+       "spend_cents": 17,
+       "starts_at": "2026-10-18T15:00:00.000Z"
+      },
+      {
+       "deployment_runs_failed": 31,
+       "deployment_runs_started": 38,
+       "deployment_runs_succeeded": 5,
+       "inbound_bytes": 12,
+       "outbound_bytes": 19,
+       "running_vms": 26,
+       "spend_cents": 33,
+       "starts_at": "2026-10-18T07:00:00.000Z"
+      },
+      {
+       "deployment_runs_failed": 7,
+       "deployment_runs_started": 14,
+       "deployment_runs_succeeded": 21,
+       "inbound_bytes": 28,
+       "outbound_bytes": 35,
+       "running_vms": 2,
+       "spend_cents": 9,
+       "starts_at": "2026-10-17T23:00:00.000Z"
+      }
+     ],
+     "ends_at": "2026-10-17T22:00:00.000Z",
+     "starts_at": "2026-10-17T21:00:00.000Z"
+    },
+    "generated_at": "2026-10-17T20:00:00.000Z",
+    "metrics": {
+     "deployment_runs": {
+      "available": false,
+      "history_starts_at": "2026-10-17T19:00:00.000Z",
+      "reason": "All systems normal"
+     },
+     "running_vms": {
+      "available": false,
+      "history_starts_at": "2026-10-17T17:00:00.000Z",
+      "reason": "All systems normal"
+     },
+     "spend": {
+      "available": false,
+      "history_starts_at": "2026-10-17T15:00:00.000Z",
+      "reason": "All systems normal"
+     },
+     "traffic": {
+      "available": false,
+      "history_starts_at": "2026-10-17T13:00:00.000Z",
+      "reason": "All systems normal"
+     }
+    },
+    "previous": {
+     "buckets": [
+      {
+       "deployment_runs_failed": 20,
+       "deployment_runs_started": 27,
+       "deployment_runs_succeeded": 34,
+       "inbound_bytes": 1,
+       "outbound_bytes": 8,
+       "running_vms": 15,
+       "spend_cents": 22,
+       "starts_at": "2026-10-17T04:00:00.000Z"
+      },
+      {
+       "deployment_runs_failed": 36,
+       "deployment_runs_started": 3,
+       "deployment_runs_succeeded": 10,
+       "inbound_bytes": 17,
+       "outbound_bytes": 24,
+       "running_vms": 31,
+       "spend_cents": 38,
+       "starts_at": "2026-10-16T20:00:00.000Z"
+      },
+      {
+       "deployment_runs_failed": 12,
+       "deployment_runs_started": 19,
+       "deployment_runs_succeeded": 26,
+       "inbound_bytes": 33,
+       "outbound_bytes": 40,
+       "running_vms": 7,
+       "spend_cents": 14,
+       "starts_at": "2026-10-16T12:00:00.000Z"
+      }
+     ],
+     "ends_at": "2026-10-16T11:00:00.000Z",
+     "starts_at": "2026-10-16T10:00:00.000Z"
+    },
+    "range": "24h"
+   },
+   "warnings": [
+    "warning",
+    "warning",
+    "warning"
+   ]
+  }
+ },
+ "/v1/database-snapshots": {
+  "message": "All systems normal",
+  "success": false,
+  "data": [
+   {
+    "automatic": false,
+    "consumed_bytes": 37,
+    "created_at": "2026-10-19T11:00:00.000Z",
+    "database_uid": "demo_database_13q",
+    "detached": false,
+    "expires_at": "2026-10-19T09:00:00.000Z",
+    "name": "media-cdn",
+    "slug": "acme",
+    "source_database_name": "api-gateway",
+    "source_engine": "postgres",
+    "source_version": "source version",
+    "status": "failed",
+    "uid": "demo_x_13w",
+    "updated_at": "2026-10-19T03:00:00.000Z"
+   },
+   {
+    "automatic": false,
+    "consumed_bytes": 27,
+    "created_at": "2026-10-19T01:00:00.000Z",
+    "database_uid": "demo_database_140",
+    "detached": false,
+    "expires_at": "2026-10-18T23:00:00.000Z",
+    "name": "billing-worker",
+    "slug": "acme",
+    "source_database_name": "media-cdn",
+    "source_engine": "postgres",
+    "source_version": "source version",
+    "status": "failed",
+    "uid": "demo_x_146",
+    "updated_at": "2026-10-18T17:00:00.000Z"
+   },
+   {
+    "automatic": false,
+    "consumed_bytes": 17,
+    "created_at": "2026-10-18T15:00:00.000Z",
+    "database_uid": "demo_database_14a",
+    "detached": false,
+    "expires_at": "2026-10-18T13:00:00.000Z",
+    "name": "api-gateway",
+    "slug": "acme",
+    "source_database_name": "billing-worker",
+    "source_engine": "postgres",
+    "source_version": "source version",
+    "status": "failed",
+    "uid": "demo_x_14g",
+    "updated_at": "2026-10-18T07:00:00.000Z"
+   }
+  ]
+ },
+ "/v1/database-snapshots/{snapshot_uid}": {
+  "message": "All systems normal",
+  "success": false,
+  "data": {
+   "automatic": false,
+   "consumed_bytes": 14,
+   "created_at": "2026-10-18T04:00:00.000Z",
+   "database_uid": "demo_database_14l",
+   "detached": false,
+   "expires_at": "2026-10-18T02:00:00.000Z",
+   "name": "auth-service",
+   "slug": "acme",
+   "source_database_name": "web-frontend",
+   "source_engine": "postgres",
+   "source_version": "source version",
+   "status": "failed",
+   "uid": "demo_x_14r",
+   "updated_at": "2026-10-17T20:00:00.000Z"
+  }
+ },
+ "/v1/databases": {
+  "message": "All systems normal",
+  "success": false,
+  "data": [
+   {
+    "connection_string": "connection string",
+    "cpu_limit_millis": 50,
+    "created_at": "2026-10-16T20:00:00.000Z",
+    "database_name": "auth-service",
+    "display_status": "display status",
+    "engine": "postgres",
+    "host": "app.acme.dev",
+    "internal_connection_string": "internal connection string",
+    "internal_host": "internal host",
+    "memory_mib": 7,
+    "name": "auth-service",
+    "password": "password",
+    "plan_slug": "acme",
+    "port": 35,
+    "public_access": false,
+    "public_port": 2,
+    "slug": "acme",
+    "status": "failed",
+    "storage_gib": 16,
+    "uid": "demo_x_15u",
+    "username": "ada",
+    "vcpu": 37,
+    "version": "version",
+    "zone_slug": "acme"
+   },
+   {
+    "connection_string": "connection string",
+    "cpu_limit_millis": 50,
+    "created_at": "2026-10-15T23:00:00.000Z",
+    "database_name": "billing-worker",
+    "display_status": "display status",
+    "engine": "postgres",
+    "host": "app.acme.dev",
+    "internal_connection_string": "internal connection string",
+    "internal_host": "internal host",
+    "memory_mib": 34,
+    "name": "billing-worker",
+    "password": "password",
+    "plan_slug": "acme",
+    "port": 22,
+    "public_access": false,
+    "public_port": 29,
+    "slug": "acme",
+    "status": "failed",
+    "storage_gib": 3,
+    "uid": "demo_x_16f",
+    "username": "ada",
+    "vcpu": 24,
+    "version": "version",
+    "zone_slug": "acme"
+   },
+   {
+    "connection_string": "connection string",
+    "cpu_limit_millis": 50,
+    "created_at": "2026-10-15T02:00:00.000Z",
+    "database_name": "auth-service",
+    "display_status": "display status",
+    "engine": "postgres",
+    "host": "app.acme.dev",
+    "internal_connection_string": "internal connection string",
+    "internal_host": "internal host",
+    "memory_mib": 21,
+    "name": "auth-service",
+    "password": "password",
+    "plan_slug": "acme",
+    "port": 9,
+    "public_access": false,
+    "public_port": 16,
+    "slug": "acme",
+    "status": "failed",
+    "storage_gib": 30,
+    "uid": "demo_x_170",
+    "username": "ada",
+    "vcpu": 11,
+    "version": "version",
+    "zone_slug": "acme"
+   }
+  ],
+  "pagination": {
+   "page": 1,
+   "page_size": 1,
+   "total": 12,
+   "total_pages": 1
+  }
+ },
+ "/v1/databases/free-quota": {
+  "message": "All systems normal",
+  "success": false,
+  "data": {
+   "limit": 50,
+   "remaining": 15,
+   "used": 22
+  }
+ },
+ "/v1/databases/plans": {
+  "message": "All systems normal",
+  "success": false,
+  "data": [
+   {
+    "available": false,
+    "cpu_limit_millis": 50,
+    "cpu_request_millis": 32,
+    "currency": "USD",
+    "engine": "postgres",
+    "hourly_price_cents": 6,
+    "hourly_price_micros": 13,
+    "included_disk_gib": 20,
+    "included_egress_gib": 27,
+    "memory_mib": 34,
+    "monthly_price_cents": 1,
+    "name": "web-frontend",
+    "network_egress_mbit": 15,
+    "network_ingress_mbit": 22,
+    "product": "product",
+    "slug": "acme",
+    "uid": "demo_x_17i",
+    "vcpu": 10,
+    "zone_slug": "acme"
+   },
+   {
+    "available": false,
+    "cpu_limit_millis": 50,
+    "cpu_request_millis": 31,
+    "currency": "USD",
+    "engine": "postgres",
+    "hourly_price_cents": 5,
+    "hourly_price_micros": 12,
+    "included_disk_gib": 19,
+    "included_egress_gib": 26,
+    "memory_mib": 33,
+    "monthly_price_cents": 40,
+    "name": "api-gateway",
+    "network_egress_mbit": 14,
+    "network_ingress_mbit": 21,
+    "product": "product",
+    "slug": "acme",
+    "uid": "demo_x_17z",
+    "vcpu": 9,
+    "zone_slug": "acme"
+   },
+   {
+    "available": false,
+    "cpu_limit_millis": 50,
+    "cpu_request_millis": 30,
+    "currency": "USD",
+    "engine": "postgres",
+    "hourly_price_cents": 4,
+    "hourly_price_micros": 11,
+    "included_disk_gib": 18,
+    "included_egress_gib": 25,
+    "memory_mib": 32,
+    "monthly_price_cents": 39,
+    "name": "auth-service",
+    "network_egress_mbit": 13,
+    "network_ingress_mbit": 20,
+    "product": "product",
+    "slug": "acme",
+    "uid": "demo_x_18g",
+    "vcpu": 8,
+    "zone_slug": "acme"
+   }
+  ]
+ },
+ "/v1/databases/versions": {
+  "message": "All systems normal",
+  "success": false,
+  "data": [
+   {
+    "architecture": "architecture",
+    "available": false,
+    "engine": "postgres",
+    "uid": "demo_x_180",
+    "version": "version"
+   },
+   {
+    "architecture": "architecture",
+    "available": false,
+    "engine": "postgres",
+    "uid": "demo_x_183",
+    "version": "version"
+   },
+   {
+    "architecture": "architecture",
+    "available": false,
+    "engine": "postgres",
+    "uid": "demo_x_186",
+    "version": "version"
+   }
+  ]
+ },
+ "/v1/databases/{uid}": {
+  "message": "All systems normal",
+  "success": false,
+  "data": {
+   "connection_string": "connection string",
+   "cpu_limit_millis": 50,
+   "created_at": "2026-10-11T16:00:00.000Z",
+   "database_name": "analytics",
+   "display_status": "display status",
+   "engine": "postgres",
+   "host": "app.acme.dev",
+   "internal_connection_string": "internal connection string",
+   "internal_host": "internal host",
+   "memory_mib": 35,
+   "name": "analytics",
+   "password": "password",
+   "plan_slug": "acme",
+   "port": 23,
+   "public_access": false,
+   "public_port": 30,
+   "slug": "acme",
+   "status": "failed",
+   "storage_gib": 4,
+   "uid": "demo_x_19a",
+   "username": "ada",
+   "vcpu": 25,
+   "version": "version",
+   "zone_slug": "acme"
+  }
+ },
+ "/v1/databases/{uid}/credentials": {
+  "message": "All systems normal",
+  "success": false,
+  "data": {
+   "ca_certificate": "ca certificate",
+   "connection_string": "connection string",
+   "internal_connection_string": "internal connection string",
+   "password": "password",
+   "username": "ada"
+  }
+ },
+ "/v1/databases/{uid}/data/key": {
+  "message": "All systems normal",
+  "success": false,
+  "data": {
+   "items": {
+    "columns": [
+     {
+      "name": "billing-worker",
+      "type": "type"
+     },
+     {
+      "name": "media-cdn",
+      "type": "type"
+     },
+     {
+      "name": "api-gateway",
+      "type": "type"
+     }
+    ],
+    "command": "command",
+    "duration_ms": 22,
+    "row_count": 12,
+    "rows": [
+     [
+      "row",
+      "row",
+      "row"
+     ],
+     [
+      "row",
+      "row",
+      "row"
+     ],
+     [
+      "row",
+      "row",
+      "row"
+     ]
+    ],
+    "truncated": false
+   },
+   "key": "key",
+   "length": 26,
+   "next": "next",
+   "raw_b64": "raw b64",
+   "truncated": false,
+   "ttl_ms": 7,
+   "type": "type",
+   "value": "value"
+  }
+ },
+ "/v1/databases/{uid}/data/keys": {
+  "message": "All systems normal",
+  "success": false,
+  "data": {
+   "cursor": "cursor",
+   "db": 37,
+   "keys": [
+    {
+     "key": "key",
+     "raw_b64": "raw b64",
+     "ttl_ms": 18,
+     "type": "type"
+    },
+    {
+     "key": "key",
+     "raw_b64": "raw b64",
+     "ttl_ms": 6,
+     "type": "type"
+    },
+    {
+     "key": "key",
+     "raw_b64": "raw b64",
+     "ttl_ms": 34,
+     "type": "type"
+    }
+   ],
+   "keyspaces": [
+    {
+     "db": 8,
+     "keys": 15
+    },
+    {
+     "db": 22,
+     "keys": 29
+    },
+    {
+     "db": 36,
+     "keys": 3
+    }
+   ]
+  }
+ },
+ "/v1/databases/{uid}/data/rows": {
+  "message": "All systems normal",
+  "success": false,
+  "data": {
+   "columns": [
+    {
+     "name": "auth-service",
+     "type": "type"
+    },
+    {
+     "name": "web-frontend",
+     "type": "type"
+    },
+    {
+     "name": "analytics",
+     "type": "type"
+    }
+   ],
+   "command": "command",
+   "duration_ms": 33,
+   "row_count": 12,
+   "rows": [
+    [
+     "row",
+     "row",
+     "row"
+    ],
+    [
+     "row",
+     "row",
+     "row"
+    ],
+    [
+     "row",
+     "row",
+     "row"
+    ]
+   ],
+   "truncated": false
+  }
+ },
+ "/v1/databases/{uid}/data/tables": {
+  "message": "All systems normal",
+  "success": false,
+  "data": [
+   {
+    "estimated_rows": 1,
+    "kind": "kind",
+    "name": "billing-worker",
+    "schema": "schema"
+   },
+   {
+    "estimated_rows": 29,
+    "kind": "kind",
+    "name": "api-gateway",
+    "schema": "schema"
+   },
+   {
+    "estimated_rows": 17,
+    "kind": "kind",
+    "name": "media-cdn",
+    "schema": "schema"
+   }
+  ]
+ },
+ "/v1/databases/{uid}/firewall-policies": {
+  "message": "All systems normal",
+  "success": false,
+  "data": [
+   {
+    "attached_resources": [
+     {
+      "operation_id": "demo_operation_1ev",
+      "resource": {
+       "name": "billing-worker",
+       "slug": "acme",
+       "status": "status",
+       "uid": "demo_x_1ez"
+      },
+      "resource_type": "database",
+      "uid": "demo_x_1f0"
+     },
+     {
+      "operation_id": "demo_operation_1f1",
+      "resource": {
+       "name": "billing-worker",
+       "slug": "acme",
+       "status": "status",
+       "uid": "demo_x_1f5"
+      },
+      "resource_type": "database",
+      "uid": "demo_x_1f6"
+     },
+     {
+      "operation_id": "demo_operation_1f7",
+      "resource": {
+       "name": "billing-worker",
+       "slug": "acme",
+       "status": "status",
+       "uid": "demo_x_1fb"
+      },
+      "resource_type": "database",
+      "uid": "demo_x_1fc"
+     }
+    ],
+    "created_at": "2026-10-01T23:00:00.000Z",
+    "description": "10.0.100.200",
+    "is_default": false,
+    "name": "analytics",
+    "rules": [
+     {
+      "action": "allow",
+      "cidr": "cidr",
+      "description": "10.0.103.221",
+      "direction": "inbound",
+      "is_default": false,
+      "operation_id": "demo_operation_1fi",
+      "port_end": 26,
+      "port_start": 33,
+      "protocol": "tcp",
+      "uid": "demo_x_1fl"
+     },
+     {
+      "action": "allow",
+      "cidr": "cidr",
+      "description": "10.0.109.13",
+      "direction": "inbound",
+      "is_default": false,
+      "operation_id": "demo_operation_1fo",
+      "port_end": 28,
+      "port_start": 35,
+      "protocol": "tcp",
+      "uid": "demo_x_1fr"
+     },
+     {
+      "action": "allow",
+      "cidr": "cidr",
+      "description": "10.0.115.55",
+      "direction": "inbound",
+      "is_default": false,
+      "operation_id": "demo_operation_1fu",
+      "port_end": 30,
+      "port_start": 37,
+      "protocol": "tcp",
+      "uid": "demo_x_1fx"
+     }
+    ],
+    "slug": "acme",
+    "uid": "demo_x_1fz",
+    "updated_at": "2026-10-01T00:00:00.000Z"
+   },
+   {
+    "attached_resources": [
+     {
+      "operation_id": "demo_operation_1g1",
+      "resource": {
+       "name": "billing-worker",
+       "slug": "acme",
+       "status": "status",
+       "uid": "demo_x_1g5"
+      },
+      "resource_type": "database",
+      "uid": "demo_x_1g6"
+     },
+     {
+      "operation_id": "demo_operation_1g7",
+      "resource": {
+       "name": "billing-worker",
+       "slug": "acme",
+       "status": "status",
+       "uid": "demo_x_1gb"
+      },
+      "resource_type": "database",
+      "uid": "demo_x_1gc"
+     },
+     {
+      "operation_id": "demo_operation_1gd",
+      "resource": {
+       "name": "billing-worker",
+       "slug": "acme",
+       "status": "status",
+       "uid": "demo_x_1gh"
+      },
+      "resource_type": "database",
+      "uid": "demo_x_1gi"
+     }
+    ],
+    "created_at": "2026-09-30T05:00:00.000Z",
+    "description": "10.0.142.244",
+    "is_default": false,
+    "name": "analytics",
+    "rules": [
+     {
+      "action": "allow",
+      "cidr": "cidr",
+      "description": "10.0.145.15",
+      "direction": "inbound",
+      "is_default": false,
+      "operation_id": "demo_operation_1go",
+      "port_end": 40,
+      "port_start": 7,
+      "protocol": "tcp",
+      "uid": "demo_x_1gr"
+     },
+     {
+      "action": "allow",
+      "cidr": "cidr",
+      "description": "10.0.151.57",
+      "direction": "inbound",
+      "is_default": false,
+      "operation_id": "demo_operation_1gu",
+      "port_end": 2,
+      "port_start": 9,
+      "protocol": "tcp",
+      "uid": "demo_x_1gx"
+     },
+     {
+      "action": "allow",
+      "cidr": "cidr",
+      "description": "10.0.157.99",
+      "direction": "inbound",
+      "is_default": false,
+      "operation_id": "demo_operation_1h0",
+      "port_end": 4,
+      "port_start": 11,
+      "protocol": "tcp",
+      "uid": "demo_x_1h3"
+     }
+    ],
+    "slug": "acme",
+    "uid": "demo_x_1h5",
+    "updated_at": "2026-09-29T06:00:00.000Z"
+   },
+   {
+    "attached_resources": [
+     {
+      "operation_id": "demo_operation_1h7",
+      "resource": {
+       "name": "billing-worker",
+       "slug": "acme",
+       "status": "status",
+       "uid": "demo_x_1hb"
+      },
+      "resource_type": "database",
+      "uid": "demo_x_1hc"
+     },
+     {
+      "operation_id": "demo_operation_1hd",
+      "resource": {
+       "name": "billing-worker",
+       "slug": "acme",
+       "status": "status",
+       "uid": "demo_x_1hh"
+      },
+      "resource_type": "database",
+      "uid": "demo_x_1hi"
+     },
+     {
+      "operation_id": "demo_operation_1hj",
+      "resource": {
+       "name": "billing-worker",
+       "slug": "acme",
+       "status": "status",
+       "uid": "demo_x_1hn"
+      },
+      "resource_type": "database",
+      "uid": "demo_x_1ho"
+     }
+    ],
+    "created_at": "2026-09-28T11:00:00.000Z",
+    "description": "10.0.184.38",
+    "is_default": false,
+    "name": "analytics",
+    "rules": [
+     {
+      "action": "allow",
+      "cidr": "cidr",
+      "description": "10.0.187.59",
+      "direction": "inbound",
+      "is_default": false,
+      "operation_id": "demo_operation_1hu",
+      "port_end": 14,
+      "port_start": 21,
+      "protocol": "tcp",
+      "uid": "demo_x_1hx"
+     },
+     {
+      "action": "allow",
+      "cidr": "cidr",
+      "description": "10.0.193.101",
+      "direction": "inbound",
+      "is_default": false,
+      "operation_id": "demo_operation_1i0",
+      "port_end": 16,
+      "port_start": 23,
+      "protocol": "tcp",
+      "uid": "demo_x_1i3"
+     },
+     {
+      "action": "allow",
+      "cidr": "cidr",
+      "description": "10.0.199.143",
+      "direction": "inbound",
+      "is_default": false,
+      "operation_id": "demo_operation_1i6",
+      "port_end": 18,
+      "port_start": 25,
+      "protocol": "tcp",
+      "uid": "demo_x_1i9"
+     }
+    ],
+    "slug": "acme",
+    "uid": "demo_x_1ib",
+    "updated_at": "2026-09-27T12:00:00.000Z"
+   }
+  ]
+ },
+ "/v1/databases/{uid}/metrics/current": {
+  "message": "All systems normal",
+  "success": false,
+  "data": {
+   "available": false,
+   "cpu_percent": 46,
+   "disk_percent": 59,
+   "memory_percent": 72,
+   "network_rx_bytes": 16,
+   "network_tx_bytes": 23,
+   "sampled_at": "2026-10-01T05:00:00.000Z",
+   "stale": false,
+   "unavailable_reason": "All systems normal",
+   "vm_uid": "demo_vm_1fx"
+  }
+ },
+ "/v1/databases/{uid}/metrics/history": {
+  "message": "All systems normal",
+  "success": false,
+  "data": {
+   "available": false,
+   "latest": {
+    "cpu_percent": 29,
+    "disk_percent": 42,
+    "memory_percent": 55,
+    "network_rx_bytes": 33,
+    "network_tx_bytes": 40,
+    "timestamp": "2026-09-29T22:00:00.000Z"
+   },
+   "points": [
+    {
+     "cpu_percent": 47,
+     "disk_percent": 60,
+     "memory_percent": 73,
+     "network_rx_bytes": 35,
+     "network_tx_bytes": 2,
+     "timestamp": "2026-09-29T16:00:00.000Z"
+    },
+    {
+     "cpu_percent": 65,
+     "disk_percent": 78,
+     "memory_percent": 31,
+     "network_rx_bytes": 37,
+     "network_tx_bytes": 4,
+     "timestamp": "2026-09-29T10:00:00.000Z"
+    },
+    {
+     "cpu_percent": 23,
+     "disk_percent": 36,
+     "memory_percent": 49,
+     "network_rx_bytes": 39,
+     "network_tx_bytes": 6,
+     "timestamp": "2026-09-29T04:00:00.000Z"
+    }
+   ],
+   "range": "24h",
+   "stale": false,
+   "step_seconds": 20,
+   "unavailable_reason": "All systems normal",
+   "vm_uid": "demo_vm_1hb"
+  }
+ },
+ "/v1/databases/{uid}/snapshots": {
+  "message": "All systems normal",
+  "success": false,
+  "data": [
+   {
+    "automatic": false,
+    "consumed_bytes": 23,
+    "created_at": "2026-09-26T05:00:00.000Z",
+    "database_uid": "demo_database_1j8",
+    "detached": false,
+    "expires_at": "2026-09-26T03:00:00.000Z",
+    "name": "media-cdn",
+    "slug": "acme",
+    "source_database_name": "api-gateway",
+    "source_engine": "postgres",
+    "source_version": "source version",
+    "status": "failed",
+    "uid": "demo_x_1je",
+    "updated_at": "2026-09-25T21:00:00.000Z"
+   },
+   {
+    "automatic": false,
+    "consumed_bytes": 13,
+    "created_at": "2026-09-25T19:00:00.000Z",
+    "database_uid": "demo_database_1ji",
+    "detached": false,
+    "expires_at": "2026-09-25T17:00:00.000Z",
+    "name": "billing-worker",
+    "slug": "acme",
+    "source_database_name": "media-cdn",
+    "source_engine": "postgres",
+    "source_version": "source version",
+    "status": "failed",
+    "uid": "demo_x_1jo",
+    "updated_at": "2026-09-25T11:00:00.000Z"
+   },
+   {
+    "automatic": false,
+    "consumed_bytes": 3,
+    "created_at": "2026-09-25T09:00:00.000Z",
+    "database_uid": "demo_database_1js",
+    "detached": false,
+    "expires_at": "2026-09-25T07:00:00.000Z",
+    "name": "api-gateway",
+    "slug": "acme",
+    "source_database_name": "billing-worker",
+    "source_engine": "postgres",
+    "source_version": "source version",
+    "status": "failed",
+    "uid": "demo_x_1jy",
+    "updated_at": "2026-09-25T01:00:00.000Z"
+   }
+  ]
+ },
+ "/v1/deployments": {
+  "message": "All systems normal",
+  "success": false,
+  "data": [
+   {
+    "app_type": "service",
+    "app_uid": "demo_app_1lr",
+    "artifact_retention": 1,
+    "auto_deploy_enabled": false,
+    "branch": "branch",
+    "build_command": "build command",
+    "build_method": "railpack",
+    "config_managed_fields": {
+     "env": [
+      "env",
+      "env",
+      "env"
+     ],
+     "settings": [
+      "setting",
+      "setting",
+      "setting"
+     ]
+    },
+    "cpu_limit_millis": 50,
+    "crashloop": {
+     "next_retry_at": "2026-09-21T22:00:00.000Z",
+     "reason": "All systems normal",
+     "since": "2026-09-21T20:00:00.000Z",
+     "state": "stopped"
+    },
+    "created_at": "2026-09-21T19:00:00.000Z",
+    "currency": "USD",
+    "current_replicas": 26,
+    "custom_domain": "app.acme.dev",
+    "default_public_url": "https://example.com",
+    "display_status": "display status",
+    "dockerfile_path": "dockerfile path",
+    "env_changes_pending": false,
+    "env_changes_require_build": false,
+    "free_allowance_count": 12,
+    "git_provider": "git provider",
+    "git_repo_full_name": "billing-worker",
+    "git_repo_id": "demo_git_repo_1mf",
+    "health_check_path": "health check path",
+    "hourly_price_cents": 16,
+    "hourly_price_micros": 23,
+    "last_failure": "last failure",
+    "last_run_status": "failed",
+    "last_run_uid": "demo_last_run_1mk",
+    "max_replicas": 4,
+    "memory_mib": 11,
+    "min_replicas": 18,
+    "monthly_price_cents": 25,
+    "name": "web-frontend",
+    "plan_name": "billing-worker",
+    "plan_slug": "acme",
+    "port": 13,
+    "preview_apps_enabled": false,
+    "previews": [
+     {
+      "branch": "branch",
+      "commit_sha": "commit sha",
+      "expires_at": "2026-09-20T17:00:00.000Z",
+      "pr_number": 1,
+      "public_url": "https://example.com",
+      "status": "status",
+      "uid": "demo_x_1mz"
+     },
+     {
+      "branch": "branch",
+      "commit_sha": "commit sha",
+      "expires_at": "2026-09-20T10:00:00.000Z",
+      "pr_number": 10,
+      "public_url": "https://example.com",
+      "status": "status",
+      "uid": "demo_x_1n6"
+     },
+     {
+      "branch": "branch",
+      "commit_sha": "commit sha",
+      "expires_at": "2026-09-20T03:00:00.000Z",
+      "pr_number": 19,
+      "public_url": "https://example.com",
+      "status": "status",
+      "uid": "demo_x_1nd"
+     }
+    ],
+    "public_url": "https://example.com",
+    "repo_url": "https://example.com",
+    "root_directory": "root directory",
+    "running_replicas": 28,
+    "scale_to_zero_enabled": false,
+    "scale_to_zero_idle_minutes": 35,
+    "security_scan_enabled": false,
+    "slug": "acme",
+    "source_type": "archive",
+    "start_command": "start command",
+    "status": "active",
+    "target_request_rate": 16,
+    "uid": "demo_x_1nm",
+    "vcpu": 30,
+    "volume_mount_path": "volume mount path",
+    "volume_size_gib": 4
+   },
+   {
+    "app_type": "service",
+    "app_uid": "demo_app_1nq",
+    "artifact_retention": 18,
+    "auto_deploy_enabled": false,
+    "branch": "branch",
+    "build_command": "build command",
+    "build_method": "railpack",
+    "config_managed_fields": {
+     "env": [
+      "env",
+      "env",
+      "env"
+     ],
+     "settings": [
+      "setting",
+      "setting",
+      "setting"
+     ]
+    },
+    "cpu_limit_millis": 50,
+    "crashloop": {
+     "next_retry_at": "2026-09-18T23:00:00.000Z",
+     "reason": "All systems normal",
+     "since": "2026-09-18T21:00:00.000Z",
+     "state": "stopped"
+    },
+    "created_at": "2026-09-18T20:00:00.000Z",
+    "currency": "USD",
+    "current_replicas": 3,
+    "custom_domain": "app.acme.dev",
+    "default_public_url": "https://example.com",
+    "display_status": "display status",
+    "dockerfile_path": "dockerfile path",
+    "env_changes_pending": false,
+    "env_changes_require_build": false,
+    "free_allowance_count": 12,
+    "git_provider": "git provider",
+    "git_repo_full_name": "web-frontend",
+    "git_repo_id": "demo_git_repo_1oe",
+    "health_check_path": "health check path",
+    "hourly_price_cents": 33,
+    "hourly_price_micros": 40,
+    "last_failure": "last failure",
+    "last_run_status": "failed",
+    "last_run_uid": "demo_last_run_1oj",
+    "max_replicas": 21,
+    "memory_mib": 28,
+    "min_replicas": 35,
+    "monthly_price_cents": 2,
+    "name": "api-gateway",
+    "plan_name": "web-frontend",
+    "plan_slug": "acme",
+    "port": 30,
+    "preview_apps_enabled": false,
+    "previews": [
+     {
+      "branch": "branch",
+      "commit_sha": "commit sha",
+      "expires_at": "2026-09-17T18:00:00.000Z",
+      "pr_number": 18,
+      "public_url": "https://example.com",
+      "status": "status",
+      "uid": "demo_x_1oy"
+     },
+     {
+      "branch": "branch",
+      "commit_sha": "commit sha",
+      "expires_at": "2026-09-17T11:00:00.000Z",
+      "pr_number": 27,
+      "public_url": "https://example.com",
+      "status": "status",
+      "uid": "demo_x_1p5"
+     },
+     {
+      "branch": "branch",
+      "commit_sha": "commit sha",
+      "expires_at": "2026-09-17T04:00:00.000Z",
+      "pr_number": 36,
+      "public_url": "https://example.com",
+      "status": "status",
+      "uid": "demo_x_1pc"
+     }
+    ],
+    "public_url": "https://example.com",
+    "repo_url": "https://example.com",
+    "root_directory": "root directory",
+    "running_replicas": 5,
+    "scale_to_zero_enabled": false,
+    "scale_to_zero_idle_minutes": 12,
+    "security_scan_enabled": false,
+    "slug": "acme",
+    "source_type": "archive",
+    "start_command": "start command",
+    "status": "active",
+    "target_request_rate": 33,
+    "uid": "demo_x_1pl",
+    "vcpu": 7,
+    "volume_mount_path": "volume mount path",
+    "volume_size_gib": 21
+   },
+   {
+    "app_type": "service",
+    "app_uid": "demo_app_1pp",
+    "artifact_retention": 35,
+    "auto_deploy_enabled": false,
+    "branch": "branch",
+    "build_command": "build command",
+    "build_method": "railpack",
+    "config_managed_fields": {
+     "env": [
+      "env",
+      "env",
+      "env"
+     ],
+     "settings": [
+      "setting",
+      "setting",
+      "setting"
+     ]
+    },
+    "cpu_limit_millis": 50,
+    "crashloop": {
+     "next_retry_at": "2026-09-16T00:00:00.000Z",
+     "reason": "All systems normal",
+     "since": "2026-09-15T22:00:00.000Z",
+     "state": "stopped"
+    },
+    "created_at": "2026-09-15T21:00:00.000Z",
+    "currency": "USD",
+    "current_replicas": 20,
+    "custom_domain": "app.acme.dev",
+    "default_public_url": "https://example.com",
+    "display_status": "display status",
+    "dockerfile_path": "dockerfile path",
+    "env_changes_pending": false,
+    "env_changes_require_build": false,
+    "free_allowance_count": 12,
+    "git_provider": "git provider",
+    "git_repo_full_name": "api-gateway",
+    "git_repo_id": "demo_git_repo_1qd",
+    "health_check_path": "health check path",
+    "hourly_price_cents": 10,
+    "hourly_price_micros": 17,
+    "last_failure": "last failure",
+    "last_run_status": "failed",
+    "last_run_uid": "demo_last_run_1qi",
+    "max_replicas": 38,
+    "memory_mib": 5,
+    "min_replicas": 12,
+    "monthly_price_cents": 19,
+    "name": "auth-service",
+    "plan_name": "api-gateway",
+    "plan_slug": "acme",
+    "port": 7,
+    "preview_apps_enabled": false,
+    "previews": [
+     {
+      "branch": "branch",
+      "commit_sha": "commit sha",
+      "expires_at": "2026-09-14T19:00:00.000Z",
+      "pr_number": 35,
+      "public_url": "https://example.com",
+      "status": "status",
+      "uid": "demo_x_1qx"
+     },
+     {
+      "branch": "branch",
+      "commit_sha": "commit sha",
+      "expires_at": "2026-09-14T12:00:00.000Z",
+      "pr_number": 4,
+      "public_url": "https://example.com",
+      "status": "status",
+      "uid": "demo_x_1r4"
+     },
+     {
+      "branch": "branch",
+      "commit_sha": "commit sha",
+      "expires_at": "2026-09-14T05:00:00.000Z",
+      "pr_number": 13,
+      "public_url": "https://example.com",
+      "status": "status",
+      "uid": "demo_x_1rb"
+     }
+    ],
+    "public_url": "https://example.com",
+    "repo_url": "https://example.com",
+    "root_directory": "root directory",
+    "running_replicas": 22,
+    "scale_to_zero_enabled": false,
+    "scale_to_zero_idle_minutes": 29,
+    "security_scan_enabled": false,
+    "slug": "acme",
+    "source_type": "archive",
+    "start_command": "start command",
+    "status": "active",
+    "target_request_rate": 10,
+    "uid": "demo_x_1rk",
+    "vcpu": 24,
+    "volume_mount_path": "volume mount path",
+    "volume_size_gib": 38
+   }
+  ],
+  "pagination": {
+   "page": 1,
+   "page_size": 1,
+   "total": 12,
+   "total_pages": 1
+  }
+ },
+ "/v1/deployments/activity": {
+  "message": "All systems normal",
+  "success": false,
+  "data": [
+   {
+    "count": 12,
+    "date": "2026-09-21T01:00:00.000Z",
+    "failed": 25,
+    "succeeded": 32
+   },
+   {
+    "count": 12,
+    "date": "2026-09-20T21:00:00.000Z",
+    "failed": 13,
+    "succeeded": 20
+   },
+   {
+    "count": 12,
+    "date": "2026-09-20T17:00:00.000Z",
+    "failed": 1,
+    "succeeded": 8
+   }
+  ]
+ },
+ "/v1/deployments/free-quota": {
+  "message": "All systems normal",
+  "success": false,
+  "data": {
+   "limit": 50,
+   "remaining": 35,
+   "used": 2
+  }
+ },
+ "/v1/deployments/plans": {
+  "message": "All systems normal",
+  "success": false,
+  "data": [
+   {
+    "available": false,
+    "cpu_limit_millis": 50,
+    "cpu_request_millis": 12,
+    "currency": "USD",
+    "free_allowance_count": 12,
+    "hourly_price_cents": 33,
+    "hourly_price_micros": 40,
+    "included_disk_gib": 7,
+    "included_egress_gib": 14,
+    "memory_mib": 21,
+    "monthly_price_cents": 28,
+    "name": "media-cdn",
+    "network_egress_mbit": 2,
+    "network_ingress_mbit": 9,
+    "product": "product",
+    "slug": "acme",
+    "uid": "demo_x_1or",
+    "vcpu": 37,
+    "zone_slug": "acme"
+   },
+   {
+    "available": false,
+    "cpu_limit_millis": 50,
+    "cpu_request_millis": 18,
+    "currency": "USD",
+    "free_allowance_count": 12,
+    "hourly_price_cents": 39,
+    "hourly_price_micros": 6,
+    "included_disk_gib": 13,
+    "included_egress_gib": 20,
+    "memory_mib": 27,
+    "monthly_price_cents": 34,
+    "name": "media-cdn",
+    "network_egress_mbit": 8,
+    "network_ingress_mbit": 15,
+    "product": "product",
+    "slug": "acme",
+    "uid": "demo_x_1p9",
+    "vcpu": 3,
+    "zone_slug": "acme"
+   },
+   {
+    "available": false,
+    "cpu_limit_millis": 50,
+    "cpu_request_millis": 24,
+    "currency": "USD",
+    "free_allowance_count": 12,
+    "hourly_price_cents": 5,
+    "hourly_price_micros": 12,
+    "included_disk_gib": 19,
+    "included_egress_gib": 26,
+    "memory_mib": 33,
+    "monthly_price_cents": 40,
+    "name": "media-cdn",
+    "network_egress_mbit": 14,
+    "network_ingress_mbit": 21,
+    "product": "product",
+    "slug": "acme",
+    "uid": "demo_x_1pr",
+    "vcpu": 9,
+    "zone_slug": "acme"
+   }
+  ]
+ },
+ "/v1/deployments/sources/{source_uid}/download": {
+  "message": "All systems normal",
+  "success": false,
+  "data": {
+   "expires_at": "2026-09-14T15:00:00.000Z",
+   "format": "tar.gz",
+   "sha256": "sha256",
+   "size_bytes": 30,
+   "url": "https://example.com"
+  }
+ },
+ "/v1/deployments/summary": {
+  "message": "All systems normal",
+  "success": false,
+  "data": {
+   "active": 10,
+   "building": 17,
+   "needs_attention": 24,
+   "total": 12
+  }
+ },
+ "/v1/deployments/{uid}": {
+  "message": "All systems normal",
+  "success": false,
+  "data": {
+   "app_type": "service",
+   "app_uid": "demo_app_1ti",
+   "artifact_retention": 34,
+   "auto_deploy_enabled": false,
+   "branch": "branch",
+   "build_command": "build command",
+   "build_method": "railpack",
+   "config_managed_fields": {
+    "env": [
+     "env",
+     "env",
+     "env"
+    ],
+    "settings": [
+     "setting",
+     "setting",
+     "setting"
+    ]
+   },
+   "cpu_limit_millis": 50,
+   "crashloop": {
+    "next_retry_at": "2026-09-10T07:00:00.000Z",
+    "reason": "All systems normal",
+    "since": "2026-09-10T05:00:00.000Z",
+    "state": "stopped"
+   },
+   "created_at": "2026-09-10T04:00:00.000Z",
+   "currency": "USD",
+   "current_replicas": 19,
+   "custom_domain": "app.acme.dev",
+   "default_public_url": "https://example.com",
+   "display_status": "display status",
+   "dockerfile_path": "dockerfile path",
+   "env_changes_pending": false,
+   "env_changes_require_build": false,
+   "free_allowance_count": 12,
+   "git_provider": "git provider",
+   "git_repo_full_name": "auth-service",
+   "git_repo_id": "demo_git_repo_1u6",
+   "health_check_path": "health check path",
+   "hourly_price_cents": 9,
+   "hourly_price_micros": 16,
+   "last_failure": "last failure",
+   "last_run_status": "failed",
+   "last_run_uid": "demo_last_run_1ub",
+   "max_replicas": 37,
+   "memory_mib": 4,
+   "min_replicas": 11,
+   "monthly_price_cents": 18,
+   "name": "media-cdn",
+   "plan_name": "auth-service",
+   "plan_slug": "acme",
+   "port": 6,
+   "preview_apps_enabled": false,
+   "previews": [
+    {
+     "branch": "branch",
+     "commit_sha": "commit sha",
+     "expires_at": "2026-09-09T02:00:00.000Z",
+     "pr_number": 34,
+     "public_url": "https://example.com",
+     "status": "status",
+     "uid": "demo_x_1uq"
+    },
+    {
+     "branch": "branch",
+     "commit_sha": "commit sha",
+     "expires_at": "2026-09-08T19:00:00.000Z",
+     "pr_number": 3,
+     "public_url": "https://example.com",
+     "status": "status",
+     "uid": "demo_x_1ux"
+    },
+    {
+     "branch": "branch",
+     "commit_sha": "commit sha",
+     "expires_at": "2026-09-08T12:00:00.000Z",
+     "pr_number": 12,
+     "public_url": "https://example.com",
+     "status": "status",
+     "uid": "demo_x_1v4"
+    }
+   ],
+   "public_url": "https://example.com",
+   "repo_url": "https://example.com",
+   "root_directory": "root directory",
+   "running_replicas": 21,
+   "scale_to_zero_enabled": false,
+   "scale_to_zero_idle_minutes": 28,
+   "security_scan_enabled": false,
+   "slug": "acme",
+   "source_type": "archive",
+   "start_command": "start command",
+   "status": "active",
+   "target_request_rate": 9,
+   "uid": "demo_x_1vd",
+   "vcpu": 23,
+   "volume_mount_path": "volume mount path",
+   "volume_size_gib": 37
+  }
+ },
+ "/v1/deployments/{uid}/activity": {
+  "message": "All systems normal",
+  "success": false,
+  "data": [
+   {
+    "count": 12,
+    "date": "2026-09-09T10:00:00.000Z",
+    "failed": 18,
+    "succeeded": 25
+   },
+   {
+    "count": 12,
+    "date": "2026-09-09T06:00:00.000Z",
+    "failed": 6,
+    "succeeded": 13
+   },
+   {
+    "count": 12,
+    "date": "2026-09-09T02:00:00.000Z",
+    "failed": 34,
+    "succeeded": 1
+   }
+  ]
+ },
+ "/v1/deployments/{uid}/custom-domains": {
+  "message": "All systems normal",
+  "success": false,
+  "data": [
+   {
+    "created_at": "2026-09-06T21:00:00.000Z",
+    "deployment_uid": "demo_deployment_1w4",
+    "domain_name": "app.acme.dev",
+    "last_error": "last error",
+    "status": "active",
+    "uid": "demo_x_1w7",
+    "verification_txt": "verification txt"
+   },
+   {
+    "created_at": "2026-09-06T15:00:00.000Z",
+    "deployment_uid": "demo_deployment_1wa",
+    "domain_name": "app.acme.dev",
+    "last_error": "last error",
+    "status": "active",
+    "uid": "demo_x_1wd",
+    "verification_txt": "verification txt"
+   },
+   {
+    "created_at": "2026-09-06T09:00:00.000Z",
+    "deployment_uid": "demo_deployment_1wg",
+    "domain_name": "app.acme.dev",
+    "last_error": "last error",
+    "status": "active",
+    "uid": "demo_x_1wj",
+    "verification_txt": "verification txt"
+   }
+  ]
+ },
+ "/v1/deployments/{uid}/env-vars": {
+  "message": "All systems normal",
+  "success": false,
+  "data": [
+   {
+    "created_at": "2026-09-01T17:00:00.000Z",
+    "is_secret": false,
+    "key": "key",
+    "masked_value": "masked value",
+    "scope": "scope",
+    "uid": "demo_x_1zn",
+    "updated_at": "2026-09-01T12:00:00.000Z"
+   },
+   {
+    "created_at": "2026-09-01T11:00:00.000Z",
+    "is_secret": false,
+    "key": "key",
+    "masked_value": "masked value",
+    "scope": "scope",
+    "uid": "demo_x_1zt",
+    "updated_at": "2026-09-01T06:00:00.000Z"
+   },
+   {
+    "created_at": "2026-09-01T05:00:00.000Z",
+    "is_secret": false,
+    "key": "key",
+    "masked_value": "masked value",
+    "scope": "scope",
+    "uid": "demo_x_1zz",
+    "updated_at": "2026-09-01T00:00:00.000Z"
+   }
+  ]
+ },
+ "/v1/deployments/{uid}/firewall-policies": {
+  "message": "All systems normal",
+  "success": false,
+  "data": [
+   {
+    "attached_resources": [
+     {
+      "operation_id": "demo_operation_224",
+      "resource": {
+       "name": "auth-service",
+       "slug": "acme",
+       "status": "status",
+       "uid": "demo_x_228"
+      },
+      "resource_type": "database",
+      "uid": "demo_x_229"
+     },
+     {
+      "operation_id": "demo_operation_22a",
+      "resource": {
+       "name": "auth-service",
+       "slug": "acme",
+       "status": "status",
+       "uid": "demo_x_22e"
+      },
+      "resource_type": "database",
+      "uid": "demo_x_22f"
+     },
+     {
+      "operation_id": "demo_operation_22g",
+      "resource": {
+       "name": "auth-service",
+       "slug": "acme",
+       "status": "status",
+       "uid": "demo_x_22k"
+      },
+      "resource_type": "database",
+      "uid": "demo_x_22l"
+     }
+    ],
+    "created_at": "2026-08-28T02:00:00.000Z",
+    "description": "10.0.187.59",
+    "is_default": false,
+    "name": "api-gateway",
+    "rules": [
+     {
+      "action": "allow",
+      "cidr": "cidr",
+      "description": "10.0.190.80",
+      "direction": "inbound",
+      "is_default": false,
+      "operation_id": "demo_operation_22r",
+      "port_end": 5,
+      "port_start": 12,
+      "protocol": "tcp",
+      "uid": "demo_x_22u"
+     },
+     {
+      "action": "allow",
+      "cidr": "cidr",
+      "description": "10.0.196.122",
+      "direction": "inbound",
+      "is_default": false,
+      "operation_id": "demo_operation_22x",
+      "port_end": 7,
+      "port_start": 14,
+      "protocol": "tcp",
+      "uid": "demo_x_230"
+     },
+     {
+      "action": "allow",
+      "cidr": "cidr",
+      "description": "10.0.202.164",
+      "direction": "inbound",
+      "is_default": false,
+      "operation_id": "demo_operation_233",
+      "port_end": 9,
+      "port_start": 16,
+      "protocol": "tcp",
+      "uid": "demo_x_236"
+     }
+    ],
+    "slug": "acme",
+    "uid": "demo_x_238",
+    "updated_at": "2026-08-27T03:00:00.000Z"
+   },
+   {
+    "attached_resources": [
+     {
+      "operation_id": "demo_operation_23a",
+      "resource": {
+       "name": "auth-service",
+       "slug": "acme",
+       "status": "status",
+       "uid": "demo_x_23e"
+      },
+      "resource_type": "database",
+      "uid": "demo_x_23f"
+     },
+     {
+      "operation_id": "demo_operation_23g",
+      "resource": {
+       "name": "auth-service",
+       "slug": "acme",
+       "status": "status",
+       "uid": "demo_x_23k"
+      },
+      "resource_type": "database",
+      "uid": "demo_x_23l"
+     },
+     {
+      "operation_id": "demo_operation_23m",
+      "resource": {
+       "name": "auth-service",
+       "slug": "acme",
+       "status": "status",
+       "uid": "demo_x_23q"
+      },
+      "resource_type": "database",
+      "uid": "demo_x_23r"
+     }
+    ],
+    "created_at": "2026-08-26T08:00:00.000Z",
+    "description": "10.0.229.103",
+    "is_default": false,
+    "name": "api-gateway",
+    "rules": [
+     {
+      "action": "allow",
+      "cidr": "cidr",
+      "description": "10.0.232.124",
+      "direction": "inbound",
+      "is_default": false,
+      "operation_id": "demo_operation_23x",
+      "port_end": 19,
+      "port_start": 26,
+      "protocol": "tcp",
+      "uid": "demo_x_240"
+     },
+     {
+      "action": "allow",
+      "cidr": "cidr",
+      "description": "10.0.238.166",
+      "direction": "inbound",
+      "is_default": false,
+      "operation_id": "demo_operation_243",
+      "port_end": 21,
+      "port_start": 28,
+      "protocol": "tcp",
+      "uid": "demo_x_246"
+     },
+     {
+      "action": "allow",
+      "cidr": "cidr",
+      "description": "10.0.244.208",
+      "direction": "inbound",
+      "is_default": false,
+      "operation_id": "demo_operation_249",
+      "port_end": 23,
+      "port_start": 30,
+      "protocol": "tcp",
+      "uid": "demo_x_24c"
+     }
+    ],
+    "slug": "acme",
+    "uid": "demo_x_24e",
+    "updated_at": "2026-08-25T09:00:00.000Z"
+   },
+   {
+    "attached_resources": [
+     {
+      "operation_id": "demo_operation_24g",
+      "resource": {
+       "name": "auth-service",
+       "slug": "acme",
+       "status": "status",
+       "uid": "demo_x_24k"
+      },
+      "resource_type": "database",
+      "uid": "demo_x_24l"
+     },
+     {
+      "operation_id": "demo_operation_24m",
+      "resource": {
+       "name": "auth-service",
+       "slug": "acme",
+       "status": "status",
+       "uid": "demo_x_24q"
+      },
+      "resource_type": "database",
+      "uid": "demo_x_24r"
+     },
+     {
+      "operation_id": "demo_operation_24s",
+      "resource": {
+       "name": "auth-service",
+       "slug": "acme",
+       "status": "status",
+       "uid": "demo_x_24w"
+      },
+      "resource_type": "database",
+      "uid": "demo_x_24x"
+     }
+    ],
+    "created_at": "2026-08-24T14:00:00.000Z",
+    "description": "10.0.21.147",
+    "is_default": false,
+    "name": "api-gateway",
+    "rules": [
+     {
+      "action": "allow",
+      "cidr": "cidr",
+      "description": "10.0.24.168",
+      "direction": "inbound",
+      "is_default": false,
+      "operation_id": "demo_operation_253",
+      "port_end": 33,
+      "port_start": 40,
+      "protocol": "tcp",
+      "uid": "demo_x_256"
+     },
+     {
+      "action": "allow",
+      "cidr": "cidr",
+      "description": "10.0.30.210",
+      "direction": "inbound",
+      "is_default": false,
+      "operation_id": "demo_operation_259",
+      "port_end": 35,
+      "port_start": 2,
+      "protocol": "tcp",
+      "uid": "demo_x_25c"
+     },
+     {
+      "action": "allow",
+      "cidr": "cidr",
+      "description": "10.0.36.2",
+      "direction": "inbound",
+      "is_default": false,
+      "operation_id": "demo_operation_25f",
+      "port_end": 37,
+      "port_start": 4,
+      "protocol": "tcp",
+      "uid": "demo_x_25i"
+     }
+    ],
+    "slug": "acme",
+    "uid": "demo_x_25k",
+    "updated_at": "2026-08-23T15:00:00.000Z"
+   }
+  ]
+ },
+ "/v1/deployments/{uid}/metrics/current": {
+  "message": "All systems normal",
+  "success": false,
+  "data": {
+   "available": false,
+   "cpu_cores": 31,
+   "cpu_limit_cores": 50,
+   "cpu_percent": 76,
+   "deployment_uid": "demo_deployment_23x",
+   "memory_bytes": 19,
+   "memory_limit_bytes": 50,
+   "memory_percent": 68,
+   "network_rx_bytes_per_sec": 40,
+   "network_tx_bytes_per_sec": 7,
+   "ready_replica_count": 12,
+   "replica_count": 12,
+   "sampled_at": "2026-08-25T19:00:00.000Z",
+   "stale": false,
+   "storage_capacity_bytes": 35,
+   "storage_percent": 39,
+   "storage_used_bytes": 9,
+   "unavailable_reason": "All systems normal"
+  }
+ },
+ "/v1/deployments/{uid}/metrics/history": {
+  "message": "All systems normal",
+  "success": false,
+  "data": {
+   "available": false,
+   "deployment_uid": "demo_deployment_24p",
+   "latest": {
+    "cpu_cores": 15,
+    "memory_bytes": 22,
+    "network_rx_bytes_per_sec": 29,
+    "network_tx_bytes_per_sec": 36,
+    "ready_replica_count": 12,
+    "replica_count": 12,
+    "storage_capacity_bytes": 17,
+    "storage_used_bytes": 24,
+    "timestamp": "2026-08-24T14:00:00.000Z"
+   },
+   "points": [
+    {
+     "cpu_cores": 38,
+     "memory_bytes": 5,
+     "network_rx_bytes_per_sec": 12,
+     "network_tx_bytes_per_sec": 19,
+     "ready_replica_count": 12,
+     "replica_count": 12,
+     "storage_capacity_bytes": 40,
+     "storage_used_bytes": 7,
+     "timestamp": "2026-08-24T05:00:00.000Z"
+    },
+    {
+     "cpu_cores": 21,
+     "memory_bytes": 28,
+     "network_rx_bytes_per_sec": 35,
+     "network_tx_bytes_per_sec": 2,
+     "ready_replica_count": 12,
+     "replica_count": 12,
+     "storage_capacity_bytes": 23,
+     "storage_used_bytes": 30,
+     "timestamp": "2026-08-23T20:00:00.000Z"
+    },
+    {
+     "cpu_cores": 4,
+     "memory_bytes": 11,
+     "network_rx_bytes_per_sec": 18,
+     "network_tx_bytes_per_sec": 25,
+     "ready_replica_count": 12,
+     "replica_count": 12,
+     "storage_capacity_bytes": 6,
+     "storage_used_bytes": 13,
+     "timestamp": "2026-08-23T11:00:00.000Z"
+    }
+   ],
+   "range": "range",
+   "stale": false,
+   "step_seconds": 34,
+   "unavailable_reason": "All systems normal"
+  }
+ },
+ "/v1/deployments/{uid}/runs": {
+  "message": "All systems normal",
+  "success": false,
+  "data": [
+   {
+    "artifact_size_bytes": 19,
+    "branch": "branch",
+    "commit_message": "All systems normal",
+    "commit_sha": "commit sha",
+    "created_at": "2026-08-20T22:00:00.000Z",
+    "deployment_uid": "demo_deployment_27f",
+    "finished_at": "2026-08-20T20:00:00.000Z",
+    "image_digest": "image digest",
+    "last_failure": "last failure",
+    "operation_id": "demo_operation_27j",
+    "security_scan": {
+     "critical_count": 12,
+     "finished_at": "2026-08-20T15:00:00.000Z",
+     "high_count": 12,
+     "low_count": 12,
+     "medium_count": 12,
+     "scanned_at": "2026-08-20T11:00:00.000Z",
+     "scanner": "scanner",
+     "started_at": "2026-08-20T09:00:00.000Z",
+     "status": "failed",
+     "uid": "demo_x_27s",
+     "unknown_count": 12,
+     "vulnerabilities": [
+      {
+       "advisory_url": null,
+       "description": null,
+       "fixed_version": null,
+       "id": "demo_x_27u",
+       "installed_version": null,
+       "package_name": "web-frontend",
+       "severity": "severity",
+       "source": null,
+       "title": null
+      },
+      {
+       "advisory_url": null,
+       "description": null,
+       "fixed_version": null,
+       "id": "demo_x_27x",
+       "installed_version": null,
+       "package_name": "media-cdn",
+       "severity": "severity",
+       "source": null,
+       "title": null
+      },
+      {
+       "advisory_url": null,
+       "description": null,
+       "fixed_version": null,
+       "id": "demo_x_280",
+       "installed_version": null,
+       "package_name": "web-frontend",
+       "severity": "severity",
+       "source": null,
+       "title": null
+      }
+     ]
+    },
+    "source_uid": "demo_source_283",
+    "started_at": "2026-08-19T20:00:00.000Z",
+    "status": "failed",
+    "trigger": "manual",
+    "trigger_actor": "trigger actor",
+    "trigger_actor_url": "https://example.com",
+    "uid": "demo_x_287"
+   },
+   {
+    "artifact_size_bytes": 17,
+    "branch": "branch",
+    "commit_message": "All systems normal",
+    "commit_sha": "commit sha",
+    "created_at": "2026-08-19T12:00:00.000Z",
+    "deployment_uid": "demo_deployment_28d",
+    "finished_at": "2026-08-19T10:00:00.000Z",
+    "image_digest": "image digest",
+    "last_failure": "last failure",
+    "operation_id": "demo_operation_28h",
+    "security_scan": {
+     "critical_count": 12,
+     "finished_at": "2026-08-19T05:00:00.000Z",
+     "high_count": 12,
+     "low_count": 12,
+     "medium_count": 12,
+     "scanned_at": "2026-08-19T01:00:00.000Z",
+     "scanner": "scanner",
+     "started_at": "2026-08-18T23:00:00.000Z",
+     "status": "failed",
+     "uid": "demo_x_28q",
+     "unknown_count": 12,
+     "vulnerabilities": [
+      {
+       "advisory_url": null,
+       "description": null,
+       "fixed_version": null,
+       "id": "demo_x_28s",
+       "installed_version": null,
+       "package_name": "auth-service",
+       "severity": "severity",
+       "source": null,
+       "title": null
+      },
+      {
+       "advisory_url": null,
+       "description": null,
+       "fixed_version": null,
+       "id": "demo_x_28v",
+       "installed_version": null,
+       "package_name": "billing-worker",
+       "severity": "severity",
+       "source": null,
+       "title": null
+      },
+      {
+       "advisory_url": null,
+       "description": null,
+       "fixed_version": null,
+       "id": "demo_x_28y",
+       "installed_version": null,
+       "package_name": "auth-service",
+       "severity": "severity",
+       "source": null,
+       "title": null
+      }
+     ]
+    },
+    "source_uid": "demo_source_291",
+    "started_at": "2026-08-18T10:00:00.000Z",
+    "status": "failed",
+    "trigger": "manual",
+    "trigger_actor": "trigger actor",
+    "trigger_actor_url": "https://example.com",
+    "uid": "demo_x_295"
+   },
+   {
+    "artifact_size_bytes": 15,
+    "branch": "branch",
+    "commit_message": "All systems normal",
+    "commit_sha": "commit sha",
+    "created_at": "2026-08-18T02:00:00.000Z",
+    "deployment_uid": "demo_deployment_29b",
+    "finished_at": "2026-08-18T00:00:00.000Z",
+    "image_digest": "image digest",
+    "last_failure": "last failure",
+    "operation_id": "demo_operation_29f",
+    "security_scan": {
+     "critical_count": 12,
+     "finished_at": "2026-08-17T19:00:00.000Z",
+     "high_count": 12,
+     "low_count": 12,
+     "medium_count": 12,
+     "scanned_at": "2026-08-17T15:00:00.000Z",
+     "scanner": "scanner",
+     "started_at": "2026-08-17T13:00:00.000Z",
+     "status": "failed",
+     "uid": "demo_x_29o",
+     "unknown_count": 12,
+     "vulnerabilities": [
+      {
+       "advisory_url": null,
+       "description": null,
+       "fixed_version": null,
+       "id": "demo_x_29q",
+       "installed_version": null,
+       "package_name": "analytics",
+       "severity": "severity",
+       "source": null,
+       "title": null
+      },
+      {
+       "advisory_url": null,
+       "description": null,
+       "fixed_version": null,
+       "id": "demo_x_29t",
+       "installed_version": null,
+       "package_name": "api-gateway",
+       "severity": "severity",
+       "source": null,
+       "title": null
+      },
+      {
+       "advisory_url": null,
+       "description": null,
+       "fixed_version": null,
+       "id": "demo_x_29w",
+       "installed_version": null,
+       "package_name": "analytics",
+       "severity": "severity",
+       "source": null,
+       "title": null
+      }
+     ]
+    },
+    "source_uid": "demo_source_29z",
+    "started_at": "2026-08-17T00:00:00.000Z",
+    "status": "failed",
+    "trigger": "manual",
+    "trigger_actor": "trigger actor",
+    "trigger_actor_url": "https://example.com",
+    "uid": "demo_x_2a3"
+   }
+  ],
+  "pagination": {
+   "page": 1,
+   "page_size": 1,
+   "total": 12,
+   "total_pages": 1
+  }
+ },
+ "/v1/deployments/{uid}/runs/{run_uid}": {
+  "message": "All systems normal",
+  "success": false,
+  "data": {
+   "artifact_size_bytes": 36,
+   "branch": "branch",
+   "commit_message": "All systems normal",
+   "commit_sha": "commit sha",
+   "created_at": "2026-08-19T15:00:00.000Z",
+   "deployment_uid": "demo_deployment_28a",
+   "finished_at": "2026-08-19T13:00:00.000Z",
+   "image_digest": "image digest",
+   "last_failure": "last failure",
+   "operation_id": "demo_operation_28e",
+   "security_scan": {
+    "critical_count": 12,
+    "finished_at": "2026-08-19T08:00:00.000Z",
+    "high_count": 12,
+    "low_count": 12,
+    "medium_count": 12,
+    "scanned_at": "2026-08-19T04:00:00.000Z",
+    "scanner": "scanner",
+    "started_at": "2026-08-19T02:00:00.000Z",
+    "status": "failed",
+    "uid": "demo_x_28n",
+    "unknown_count": 12,
+    "vulnerabilities": [
+     {
+      "advisory_url": "https://example.com",
+      "description": "10.0.156.92",
+      "fixed_version": "fixed version",
+      "id": "demo_x_28s",
+      "installed_version": "installed version",
+      "package_name": "api-gateway",
+      "severity": "severity",
+      "source": "source",
+      "title": "analytics"
+     },
+     {
+      "advisory_url": "https://example.com",
+      "description": "10.0.165.155",
+      "fixed_version": "fixed version",
+      "id": "demo_x_291",
+      "installed_version": "installed version",
+      "package_name": "analytics",
+      "severity": "severity",
+      "source": "source",
+      "title": "api-gateway"
+     },
+     {
+      "advisory_url": "https://example.com",
+      "description": "10.0.174.218",
+      "fixed_version": "fixed version",
+      "id": "demo_x_29a",
+      "installed_version": "installed version",
+      "package_name": "api-gateway",
+      "severity": "severity",
+      "source": "source",
+      "title": "analytics"
+     }
+    ]
+   },
+   "source_uid": "demo_source_29g",
+   "started_at": "2026-08-17T19:00:00.000Z",
+   "status": "failed",
+   "trigger": "manual",
+   "trigger_actor": "trigger actor",
+   "trigger_actor_url": "https://example.com",
+   "uid": "demo_x_29k"
+  }
+ },
+ "/v1/deployments/{uid}/runs/{run_uid}/logs": {
+  "message": "All systems normal",
+  "success": false,
+  "data": [
+   {
+    "deployment_uid": "demo_deployment_2aq",
+    "instance": "instance",
+    "message": "All systems normal",
+    "occurred_at": "2026-08-15T19:00:00.000Z",
+    "operation_id": "demo_operation_2au",
+    "run_uid": "demo_run_2av",
+    "step": "step",
+    "stream": "stream",
+    "uid": "demo_x_2ay"
+   },
+   {
+    "deployment_uid": "demo_deployment_2az",
+    "instance": "instance",
+    "message": "All systems normal",
+    "occurred_at": "2026-08-15T10:00:00.000Z",
+    "operation_id": "demo_operation_2b3",
+    "run_uid": "demo_run_2b4",
+    "step": "step",
+    "stream": "stream",
+    "uid": "demo_x_2b7"
+   },
+   {
+    "deployment_uid": "demo_deployment_2b8",
+    "instance": "instance",
+    "message": "All systems normal",
+    "occurred_at": "2026-08-15T01:00:00.000Z",
+    "operation_id": "demo_operation_2bc",
+    "run_uid": "demo_run_2bd",
+    "step": "step",
+    "stream": "stream",
+    "uid": "demo_x_2bg"
+   }
+  ]
+ },
+ "/v1/deployments/{uid}/shell/instances": {
+  "message": "All systems normal",
+  "success": false,
+  "data": {
+   "instances": [
+    {
+     "name": "media-cdn",
+     "ready": false,
+     "restarts": 8,
+     "started_at": "2026-08-13T06:00:00.000Z"
+    },
+    {
+     "name": "web-frontend",
+     "ready": false,
+     "restarts": 29,
+     "started_at": "2026-08-13T03:00:00.000Z"
+    },
+    {
+     "name": "media-cdn",
+     "ready": false,
+     "restarts": 10,
+     "started_at": "2026-08-13T00:00:00.000Z"
+    }
+   ],
+   "state": "ready"
+  }
+ },
+ "/v1/deployments/{uid}/traffic": {
+  "message": "All systems normal",
+  "success": false,
+  "data": {
+   "available": false,
+   "avg_latency_ms": 12,
+   "client_errors_total": 12,
+   "deployment_uid": "demo_deployment_2f3",
+   "error_rate": 33,
+   "errors_total": 12,
+   "points": [
+    {
+     "errors": 7,
+     "requests": 14,
+     "timestamp": "2026-08-09T04:00:00.000Z"
+    },
+    {
+     "errors": 28,
+     "requests": 35,
+     "timestamp": "2026-08-09T01:00:00.000Z"
+    },
+    {
+     "errors": 9,
+     "requests": 16,
+     "timestamp": "2026-08-08T22:00:00.000Z"
+    }
+   ],
+   "range": "range",
+   "requests_total": 12,
+   "rx_bytes": 4,
+   "step_seconds": 11,
+   "tx_bytes": 18,
+   "unavailable_reason": "All systems normal"
+  }
+ },
+ "/v1/firewall-policies": {
+  "message": "All systems normal",
+  "success": false,
+  "data": [
+   {
+    "attached_resources": [
+     {
+      "operation_id": "demo_operation_2fw",
+      "resource": {
+       "name": "analytics",
+       "slug": "acme",
+       "status": "status",
+       "uid": "demo_x_2g0"
+      },
+      "resource_type": "database",
+      "uid": "demo_x_2g1"
+     },
+     {
+      "operation_id": "demo_operation_2g2",
+      "resource": {
+       "name": "analytics",
+       "slug": "acme",
+       "status": "status",
+       "uid": "demo_x_2g6"
+      },
+      "resource_type": "database",
+      "uid": "demo_x_2g7"
+     },
+     {
+      "operation_id": "demo_operation_2g8",
+      "resource": {
+       "name": "analytics",
+       "slug": "acme",
+       "status": "status",
+       "uid": "demo_x_2gc"
+      },
+      "resource_type": "database",
+      "uid": "demo_x_2gd"
+     }
+    ],
+    "created_at": "2026-08-07T10:00:00.000Z",
+    "description": "10.0.183.31",
+    "is_default": false,
+    "name": "media-cdn",
+    "rules": [
+     {
+      "action": "allow",
+      "cidr": "cidr",
+      "description": "10.0.186.52",
+      "direction": "inbound",
+      "is_default": false,
+      "operation_id": "demo_operation_2gj",
+      "port_end": 37,
+      "port_start": 4,
+      "protocol": "tcp",
+      "uid": "demo_x_2gm"
+     },
+     {
+      "action": "allow",
+      "cidr": "cidr",
+      "description": "10.0.192.94",
+      "direction": "inbound",
+      "is_default": false,
+      "operation_id": "demo_operation_2gp",
+      "port_end": 39,
+      "port_start": 6,
+      "protocol": "tcp",
+      "uid": "demo_x_2gs"
+     },
+     {
+      "action": "allow",
+      "cidr": "cidr",
+      "description": "10.0.198.136",
+      "direction": "inbound",
+      "is_default": false,
+      "operation_id": "demo_operation_2gv",
+      "port_end": 1,
+      "port_start": 8,
+      "protocol": "tcp",
+      "uid": "demo_x_2gy"
+     }
+    ],
+    "slug": "acme",
+    "uid": "demo_x_2h0",
+    "updated_at": "2026-08-06T11:00:00.000Z"
+   },
+   {
+    "attached_resources": [
+     {
+      "operation_id": "demo_operation_2h2",
+      "resource": {
+       "name": "analytics",
+       "slug": "acme",
+       "status": "status",
+       "uid": "demo_x_2h6"
+      },
+      "resource_type": "database",
+      "uid": "demo_x_2h7"
+     },
+     {
+      "operation_id": "demo_operation_2h8",
+      "resource": {
+       "name": "analytics",
+       "slug": "acme",
+       "status": "status",
+       "uid": "demo_x_2hc"
+      },
+      "resource_type": "database",
+      "uid": "demo_x_2hd"
+     },
+     {
+      "operation_id": "demo_operation_2he",
+      "resource": {
+       "name": "analytics",
+       "slug": "acme",
+       "status": "status",
+       "uid": "demo_x_2hi"
+      },
+      "resource_type": "database",
+      "uid": "demo_x_2hj"
+     }
+    ],
+    "created_at": "2026-08-05T16:00:00.000Z",
+    "description": "10.0.225.75",
+    "is_default": false,
+    "name": "media-cdn",
+    "rules": [
+     {
+      "action": "allow",
+      "cidr": "cidr",
+      "description": "10.0.228.96",
+      "direction": "inbound",
+      "is_default": false,
+      "operation_id": "demo_operation_2hp",
+      "port_end": 11,
+      "port_start": 18,
+      "protocol": "tcp",
+      "uid": "demo_x_2hs"
+     },
+     {
+      "action": "allow",
+      "cidr": "cidr",
+      "description": "10.0.234.138",
+      "direction": "inbound",
+      "is_default": false,
+      "operation_id": "demo_operation_2hv",
+      "port_end": 13,
+      "port_start": 20,
+      "protocol": "tcp",
+      "uid": "demo_x_2hy"
+     },
+     {
+      "action": "allow",
+      "cidr": "cidr",
+      "description": "10.0.240.180",
+      "direction": "inbound",
+      "is_default": false,
+      "operation_id": "demo_operation_2i1",
+      "port_end": 15,
+      "port_start": 22,
+      "protocol": "tcp",
+      "uid": "demo_x_2i4"
+     }
+    ],
+    "slug": "acme",
+    "uid": "demo_x_2i6",
+    "updated_at": "2026-08-04T17:00:00.000Z"
+   },
+   {
+    "attached_resources": [
+     {
+      "operation_id": "demo_operation_2i8",
+      "resource": {
+       "name": "analytics",
+       "slug": "acme",
+       "status": "status",
+       "uid": "demo_x_2ic"
+      },
+      "resource_type": "database",
+      "uid": "demo_x_2id"
+     },
+     {
+      "operation_id": "demo_operation_2ie",
+      "resource": {
+       "name": "analytics",
+       "slug": "acme",
+       "status": "status",
+       "uid": "demo_x_2ii"
+      },
+      "resource_type": "database",
+      "uid": "demo_x_2ij"
+     },
+     {
+      "operation_id": "demo_operation_2ik",
+      "resource": {
+       "name": "analytics",
+       "slug": "acme",
+       "status": "status",
+       "uid": "demo_x_2io"
+      },
+      "resource_type": "database",
+      "uid": "demo_x_2ip"
+     }
+    ],
+    "created_at": "2026-08-03T22:00:00.000Z",
+    "description": "10.0.17.119",
+    "is_default": false,
+    "name": "media-cdn",
+    "rules": [
+     {
+      "action": "allow",
+      "cidr": "cidr",
+      "description": "10.0.20.140",
+      "direction": "inbound",
+      "is_default": false,
+      "operation_id": "demo_operation_2iv",
+      "port_end": 25,
+      "port_start": 32,
+      "protocol": "tcp",
+      "uid": "demo_x_2iy"
+     },
+     {
+      "action": "allow",
+      "cidr": "cidr",
+      "description": "10.0.26.182",
+      "direction": "inbound",
+      "is_default": false,
+      "operation_id": "demo_operation_2j1",
+      "port_end": 27,
+      "port_start": 34,
+      "protocol": "tcp",
+      "uid": "demo_x_2j4"
+     },
+     {
+      "action": "allow",
+      "cidr": "cidr",
+      "description": "10.0.32.224",
+      "direction": "inbound",
+      "is_default": false,
+      "operation_id": "demo_operation_2j7",
+      "port_end": 29,
+      "port_start": 36,
+      "protocol": "tcp",
+      "uid": "demo_x_2ja"
+     }
+    ],
+    "slug": "acme",
+    "uid": "demo_x_2jc",
+    "updated_at": "2026-08-02T23:00:00.000Z"
+   }
+  ]
+ },
+ "/v1/firewall-policies/{uid}": {
+  "message": "All systems normal",
+  "success": false,
+  "data": {
+   "attached_resources": [
+    {
+     "operation_id": "demo_operation_2gr",
+     "resource": {
+      "name": "media-cdn",
+      "slug": "acme",
+      "status": "status",
+      "uid": "demo_x_2gv"
+     },
+     "resource_type": "database",
+     "uid": "demo_x_2gw"
+    },
+    {
+     "operation_id": "demo_operation_2gx",
+     "resource": {
+      "name": "media-cdn",
+      "slug": "acme",
+      "status": "status",
+      "uid": "demo_x_2h1"
+     },
+     "resource_type": "database",
+     "uid": "demo_x_2h2"
+    },
+    {
+     "operation_id": "demo_operation_2h3",
+     "resource": {
+      "name": "media-cdn",
+      "slug": "acme",
+      "status": "status",
+      "uid": "demo_x_2h7"
+     },
+     "resource_type": "database",
+     "uid": "demo_x_2h8"
+    }
+   ],
+   "created_at": "2026-08-06T03:00:00.000Z",
+   "description": "10.0.214.248",
+   "is_default": false,
+   "name": "auth-service",
+   "rules": [
+    {
+     "action": "allow",
+     "cidr": "cidr",
+     "description": "10.0.217.19",
+     "direction": "inbound",
+     "is_default": false,
+     "operation_id": "demo_operation_2he",
+     "port_end": 14,
+     "port_start": 21,
+     "protocol": "tcp",
+     "uid": "demo_x_2hh"
+    },
+    {
+     "action": "allow",
+     "cidr": "cidr",
+     "description": "10.0.223.61",
+     "direction": "inbound",
+     "is_default": false,
+     "operation_id": "demo_operation_2hk",
+     "port_end": 16,
+     "port_start": 23,
+     "protocol": "tcp",
+     "uid": "demo_x_2hn"
+    },
+    {
+     "action": "allow",
+     "cidr": "cidr",
+     "description": "10.0.229.103",
+     "direction": "inbound",
+     "is_default": false,
+     "operation_id": "demo_operation_2hq",
+     "port_end": 18,
+     "port_start": 25,
+     "protocol": "tcp",
+     "uid": "demo_x_2ht"
+    }
+   ],
+   "slug": "acme",
+   "uid": "demo_x_2hv",
+   "updated_at": "2026-08-05T04:00:00.000Z"
+  }
+ },
+ "/v1/git-connections/github-app/branches": {
+  "message": "All systems normal",
+  "success": false,
+  "data": [
+   {
+    "commit_sha": "commit sha",
+    "default": false,
+    "name": "analytics"
+   },
+   {
+    "commit_sha": "commit sha",
+    "default": false,
+    "name": "auth-service"
+   },
+   {
+    "commit_sha": "commit sha",
+    "default": false,
+    "name": "web-frontend"
+   }
+  ]
+ },
+ "/v1/git-connections/github-app/detect": {
+  "message": "All systems normal",
+  "success": false,
+  "data": {
+   "app_type": "service",
+   "build_command": "build command",
+   "candidates": [
+    {
+     "app_type": "service",
+     "build_command": "build command",
+     "dockerfile_path": "dockerfile path",
+     "framework": "framework",
+     "message": "All systems normal",
+     "monorepo": false,
+     "path": "path",
+     "recommended_build_method": "railpack",
+     "root_directory": "root directory",
+     "start_command": "start command",
+     "supported_build_methods": [
+      "railpack",
+      "railpack",
+      "railpack"
+     ],
+     "workspace_manager": "pnpm",
+     "workspace_package": "workspace package"
+    },
+    {
+     "app_type": "service",
+     "build_command": "build command",
+     "dockerfile_path": "dockerfile path",
+     "framework": "framework",
+     "message": "All systems normal",
+     "monorepo": false,
+     "path": "path",
+     "recommended_build_method": "railpack",
+     "root_directory": "root directory",
+     "start_command": "start command",
+     "supported_build_methods": [
+      "railpack",
+      "railpack",
+      "railpack"
+     ],
+     "workspace_manager": "pnpm",
+     "workspace_package": "workspace package"
+    },
+    {
+     "app_type": "service",
+     "build_command": "build command",
+     "dockerfile_path": "dockerfile path",
+     "framework": "framework",
+     "message": "All systems normal",
+     "monorepo": false,
+     "path": "path",
+     "recommended_build_method": "railpack",
+     "root_directory": "root directory",
+     "start_command": "start command",
+     "supported_build_methods": [
+      "railpack",
+      "railpack",
+      "railpack"
+     ],
+     "workspace_manager": "pnpm",
+     "workspace_package": "workspace package"
+    }
+   ],
+   "detected": false,
+   "dockerfile_path": "dockerfile path",
+   "framework": "framework",
+   "message": "All systems normal",
+   "monorepo": false,
+   "recommended_build_method": "railpack",
+   "root_directory": "root directory",
+   "start_command": "start command",
+   "supported_build_methods": [
+    "railpack",
+    "railpack",
+    "railpack"
+   ],
+   "workspace_manager": "pnpm",
+   "workspace_package": "workspace package"
+  }
+ },
+ "/v1/git-connections/github-app/install-url": {
+  "message": "All systems normal",
+  "success": false,
+  "data": {
+   "url": "https://example.com"
+  }
+ },
+ "/v1/git-connections/github-app/installations": {
+  "message": "All systems normal",
+  "success": false,
+  "data": [
+   {
+    "account_login": "account login",
+    "account_type": "account type",
+    "connected_at": "2026-07-27T11:00:00.000Z",
+    "connected_by": "connected by",
+    "connected_by_former_member": false,
+    "dependent_deployments": [
+     "dependent deployment",
+     "dependent deployment",
+     "dependent deployment"
+    ],
+    "installation_id": 31,
+    "provider": "github_app",
+    "repository_selection": "repository selection",
+    "uid": "demo_x_2nw"
+   },
+   {
+    "account_login": "account login",
+    "account_type": "account type",
+    "connected_at": "2026-07-27T01:00:00.000Z",
+    "connected_by": "connected by",
+    "connected_by_former_member": false,
+    "dependent_deployments": [
+     "dependent deployment",
+     "dependent deployment",
+     "dependent deployment"
+    ],
+    "installation_id": 21,
+    "provider": "github_app",
+    "repository_selection": "repository selection",
+    "uid": "demo_x_2o6"
+   },
+   {
+    "account_login": "account login",
+    "account_type": "account type",
+    "connected_at": "2026-07-26T15:00:00.000Z",
+    "connected_by": "connected by",
+    "connected_by_former_member": false,
+    "dependent_deployments": [
+     "dependent deployment",
+     "dependent deployment",
+     "dependent deployment"
+    ],
+    "installation_id": 11,
+    "provider": "github_app",
+    "repository_selection": "repository selection",
+    "uid": "demo_x_2og"
+   }
+  ]
+ },
+ "/v1/git-connections/github-app/installations/reusable": {
+  "message": "All systems normal",
+  "success": false,
+  "data": [
+   {
+    "account_login": "account login",
+    "account_type": "account type",
+    "uid": "demo_x_2ok",
+    "workspace_name": "analytics"
+   },
+   {
+    "account_login": "account login",
+    "account_type": "account type",
+    "uid": "demo_x_2oo",
+    "workspace_name": "web-frontend"
+   },
+   {
+    "account_login": "account login",
+    "account_type": "account type",
+    "uid": "demo_x_2os",
+    "workspace_name": "auth-service"
+   }
+  ]
+ },
+ "/v1/git-connections/github-app/repositories": {
+  "message": "All systems normal",
+  "success": false,
+  "data": [
+   {
+    "clone_url": "https://example.com",
+    "default_branch": "default branch",
+    "full_name": "Ada Obi",
+    "html_url": "https://example.com",
+    "id": 38,
+    "installation_account": "installation account",
+    "installation_id": 12,
+    "name": "media-cdn",
+    "owner": "owner",
+    "private": false,
+    "updated_at": "2026-07-22T00:00:00.000Z"
+   },
+   {
+    "clone_url": "https://example.com",
+    "default_branch": "default branch",
+    "full_name": "Ada Obi",
+    "html_url": "https://example.com",
+    "id": 28,
+    "installation_account": "installation account",
+    "installation_id": 2,
+    "name": "billing-worker",
+    "owner": "owner",
+    "private": false,
+    "updated_at": "2026-07-21T14:00:00.000Z"
+   },
+   {
+    "clone_url": "https://example.com",
+    "default_branch": "default branch",
+    "full_name": "Ada Obi",
+    "html_url": "https://example.com",
+    "id": 18,
+    "installation_account": "installation account",
+    "installation_id": 32,
+    "name": "api-gateway",
+    "owner": "owner",
+    "private": false,
+    "updated_at": "2026-07-21T04:00:00.000Z"
+   }
+  ]
+ },
+ "/v1/images": {
+  "message": "All systems normal",
+  "success": false,
+  "data": [
+   {
+    "architecture": "architecture",
+    "created_at": "2026-07-21T01:00:00.000Z",
+    "desktop": false,
+    "enabled": false,
+    "family": "family",
+    "name": "web-frontend",
+    "slug": "acme",
+    "uid": "demo_x_2s3",
+    "version": "version"
+   },
+   {
+    "architecture": "architecture",
+    "created_at": "2026-07-20T18:00:00.000Z",
+    "desktop": false,
+    "enabled": false,
+    "family": "family",
+    "name": "billing-worker",
+    "slug": "acme",
+    "uid": "demo_x_2sa",
+    "version": "version"
+   },
+   {
+    "architecture": "architecture",
+    "created_at": "2026-07-20T11:00:00.000Z",
+    "desktop": false,
+    "enabled": false,
+    "family": "family",
+    "name": "analytics",
+    "slug": "acme",
+    "uid": "demo_x_2sh",
+    "version": "version"
+   }
+  ]
+ },
+ "/v1/inference/models": {
+  "message": "All systems normal",
+  "success": false,
+  "data": [
+   {
+    "coming_soon": false,
+    "context_length": 4,
+    "description": "10.0.130.160",
+    "family": "family",
+    "id": "demo_x_2sw",
+    "label": "analytics",
+    "overage_usd_per_million": 39,
+    "size": "size"
+   },
+   {
+    "coming_soon": false,
+    "context_length": 13,
+    "description": "10.0.137.209",
+    "family": "family",
+    "id": "demo_x_2t3",
+    "label": "media-cdn",
+    "overage_usd_per_million": 8,
+    "size": "size"
+   },
+   {
+    "coming_soon": false,
+    "context_length": 22,
+    "description": "10.0.144.8",
+    "family": "family",
+    "id": "demo_x_2ta",
+    "label": "auth-service",
+    "overage_usd_per_million": 17,
+    "size": "size"
+   }
+  ]
+ },
+ "/v1/inference/projects": {
+  "message": "All systems normal",
+  "success": false,
+  "data": [
+   {
+    "created_at": "2026-07-17T05:00:00.000Z",
+    "endpoint": "endpoint",
+    "key_count": 12,
+    "model": "model",
+    "name": "auth-service",
+    "save_chat_enabled": false,
+    "status": "active",
+    "uid": "demo_x_2uo"
+   },
+   {
+    "created_at": "2026-07-16T23:00:00.000Z",
+    "endpoint": "endpoint",
+    "key_count": 12,
+    "model": "model",
+    "name": "auth-service",
+    "save_chat_enabled": false,
+    "status": "active",
+    "uid": "demo_x_2uu"
+   },
+   {
+    "created_at": "2026-07-16T17:00:00.000Z",
+    "endpoint": "endpoint",
+    "key_count": 12,
+    "model": "model",
+    "name": "auth-service",
+    "save_chat_enabled": false,
+    "status": "active",
+    "uid": "demo_x_2v0"
+   }
+  ]
+ },
+ "/v1/inference/projects/{uid}": {
+  "message": "All systems normal",
+  "success": false,
+  "data": {
+   "created_at": "2026-07-15T22:00:00.000Z",
+   "endpoint": "endpoint",
+   "key_count": 12,
+   "model": "model",
+   "name": "api-gateway",
+   "save_chat_enabled": false,
+   "status": "active",
+   "uid": "demo_x_2vj"
+  }
+ },
+ "/v1/inference/projects/{uid}/keys": {
+  "message": "All systems normal",
+  "success": false,
+  "data": [
+   {
+    "created_at": "2026-07-13T08:00:00.000Z",
+    "last_four": "last four",
+    "last_used_at": "2026-07-13T06:00:00.000Z",
+    "name": "web-frontend",
+    "prefix": "prefix",
+    "uid": "demo_x_2x9"
+   },
+   {
+    "created_at": "2026-07-13T02:00:00.000Z",
+    "last_four": "last four",
+    "last_used_at": "2026-07-13T00:00:00.000Z",
+    "name": "web-frontend",
+    "prefix": "prefix",
+    "uid": "demo_x_2xf"
+   },
+   {
+    "created_at": "2026-07-12T20:00:00.000Z",
+    "last_four": "last four",
+    "last_used_at": "2026-07-12T18:00:00.000Z",
+    "name": "web-frontend",
+    "prefix": "prefix",
+    "uid": "demo_x_2xl"
+   }
+  ]
+ },
+ "/v1/inference/projects/{uid}/messages": {
+  "message": "All systems normal",
+  "success": false,
+  "data": {
+   "messages": [
+    {
+     "completion_tokens": 3,
+     "content": "content",
+     "prompt_tokens": 17,
+     "role": "user"
+    },
+    {
+     "completion_tokens": 24,
+     "content": "content",
+     "prompt_tokens": 38,
+     "role": "user"
+    },
+    {
+     "completion_tokens": 5,
+     "content": "content",
+     "prompt_tokens": 19,
+     "role": "user"
+    }
+   ],
+   "save_chat_enabled": false
+  }
+ },
+ "/v1/inference/usage": {
+  "message": "All systems normal",
+  "success": false,
+  "data": {
+   "cycle_end": "cycle end",
+   "cycle_start": "cycle start",
+   "exhausted": false,
+   "included_tokens": 11,
+   "near_limit": false,
+   "overage_enabled": false,
+   "remaining_tokens": 18,
+   "used_tokens": 25
+  }
+ },
+ "/v1/invoices": {
+  "message": "All systems normal",
+  "success": false,
+  "data": [
+   {
+    "base_currency": "USD",
+    "company": {
+     "address": "address",
+     "name": "auth-service",
+     "tax_id": "demo_tax_31i"
+    },
+    "currency": "USD",
+    "customer_country": "NG",
+    "customer_email": "ada@example.com",
+    "customer_name": "media-cdn",
+    "customer_tax_id": "demo_customer_tax_31n",
+    "exchange_rate": 37,
+    "issued_at": "2026-07-06T11:00:00.000Z",
+    "lines": [
+     {
+      "description": "10.0.200.150",
+      "metric": "metric",
+      "net_cents": 25,
+      "quantity": 32,
+      "resource_type": "resource type",
+      "tax_cents": 6,
+      "tax_rate_bps": 13,
+      "tax_reason": "standard",
+      "tax_type": "tax type",
+      "unit": "unit"
+     },
+     {
+      "description": "10.0.209.213",
+      "metric": "metric",
+      "net_cents": 8,
+      "quantity": 15,
+      "resource_type": "resource type",
+      "tax_cents": 29,
+      "tax_rate_bps": 36,
+      "tax_reason": "standard",
+      "tax_type": "tax type",
+      "unit": "unit"
+     },
+     {
+      "description": "10.0.218.26",
+      "metric": "metric",
+      "net_cents": 31,
+      "quantity": 38,
+      "resource_type": "resource type",
+      "tax_cents": 12,
+      "tax_rate_bps": 19,
+      "tax_reason": "standard",
+      "tax_type": "tax type",
+      "unit": "unit"
+     }
+    ],
+    "number": "number",
+    "paid_at": "2026-07-05T06:00:00.000Z",
+    "period_end": "period end",
+    "period_start": "period start",
+    "status": "draft",
+    "subtotal_net_cents": 12,
+    "subtotal_net_minor": 12,
+    "tax_rate_bps": 2,
+    "tax_reason": "standard",
+    "tax_total_cents": 12,
+    "tax_total_minor": 12,
+    "tax_type": "tax type",
+    "total_gross_cents": 12,
+    "total_gross_minor": 12,
+    "uid": "demo_x_32t"
+   },
+   {
+    "base_currency": "USD",
+    "company": {
+     "address": "address",
+     "name": "billing-worker",
+     "tax_id": "demo_tax_32x"
+    },
+    "currency": "USD",
+    "customer_country": "NG",
+    "customer_email": "ada@example.com",
+    "customer_name": "web-frontend",
+    "customer_tax_id": "demo_customer_tax_332",
+    "exchange_rate": 34,
+    "issued_at": "2026-07-04T08:00:00.000Z",
+    "lines": [
+     {
+      "description": "10.0.1.7",
+      "metric": "metric",
+      "net_cents": 22,
+      "quantity": 29,
+      "resource_type": "resource type",
+      "tax_cents": 3,
+      "tax_rate_bps": 10,
+      "tax_reason": "standard",
+      "tax_type": "tax type",
+      "unit": "unit"
+     },
+     {
+      "description": "10.0.10.70",
+      "metric": "metric",
+      "net_cents": 5,
+      "quantity": 12,
+      "resource_type": "resource type",
+      "tax_cents": 26,
+      "tax_rate_bps": 33,
+      "tax_reason": "standard",
+      "tax_type": "tax type",
+      "unit": "unit"
+     },
+     {
+      "description": "10.0.19.133",
+      "metric": "metric",
+      "net_cents": 28,
+      "quantity": 35,
+      "resource_type": "resource type",
+      "tax_cents": 9,
+      "tax_rate_bps": 16,
+      "tax_reason": "standard",
+      "tax_type": "tax type",
+      "unit": "unit"
+     }
+    ],
+    "number": "number",
+    "paid_at": "2026-07-03T03:00:00.000Z",
+    "period_end": "period end",
+    "period_start": "period start",
+    "status": "draft",
+    "subtotal_net_cents": 12,
+    "subtotal_net_minor": 12,
+    "tax_rate_bps": 39,
+    "tax_reason": "standard",
+    "tax_total_cents": 12,
+    "tax_total_minor": 12,
+    "tax_type": "tax type",
+    "total_gross_cents": 12,
+    "total_gross_minor": 12,
+    "uid": "demo_x_348"
+   },
+   {
+    "base_currency": "USD",
+    "company": {
+     "address": "address",
+     "name": "auth-service",
+     "tax_id": "demo_tax_34c"
+    },
+    "currency": "USD",
+    "customer_country": "NG",
+    "customer_email": "ada@example.com",
+    "customer_name": "media-cdn",
+    "customer_tax_id": "demo_customer_tax_34h",
+    "exchange_rate": 31,
+    "issued_at": "2026-07-02T05:00:00.000Z",
+    "lines": [
+     {
+      "description": "10.0.52.114",
+      "metric": "metric",
+      "net_cents": 19,
+      "quantity": 26,
+      "resource_type": "resource type",
+      "tax_cents": 40,
+      "tax_rate_bps": 7,
+      "tax_reason": "standard",
+      "tax_type": "tax type",
+      "unit": "unit"
+     },
+     {
+      "description": "10.0.61.177",
+      "metric": "metric",
+      "net_cents": 2,
+      "quantity": 9,
+      "resource_type": "resource type",
+      "tax_cents": 23,
+      "tax_rate_bps": 30,
+      "tax_reason": "standard",
+      "tax_type": "tax type",
+      "unit": "unit"
+     },
+     {
+      "description": "10.0.70.240",
+      "metric": "metric",
+      "net_cents": 25,
+      "quantity": 32,
+      "resource_type": "resource type",
+      "tax_cents": 6,
+      "tax_rate_bps": 13,
+      "tax_reason": "standard",
+      "tax_type": "tax type",
+      "unit": "unit"
+     }
+    ],
+    "number": "number",
+    "paid_at": "2026-07-01T00:00:00.000Z",
+    "period_end": "period end",
+    "period_start": "period start",
+    "status": "draft",
+    "subtotal_net_cents": 12,
+    "subtotal_net_minor": 12,
+    "tax_rate_bps": 36,
+    "tax_reason": "standard",
+    "tax_total_cents": 12,
+    "tax_total_minor": 12,
+    "tax_type": "tax type",
+    "total_gross_cents": 12,
+    "total_gross_minor": 12,
+    "uid": "demo_x_35n"
+   }
+  ]
+ },
+ "/v1/invoices/{uid}": {
+  "message": "All systems normal",
+  "success": false,
+  "data": {
+   "base_currency": "USD",
+   "company": {
+    "address": "address",
+    "name": "api-gateway",
+    "tax_id": "demo_tax_32d"
+   },
+   "currency": "USD",
+   "customer_country": "NG",
+   "customer_email": "ada@example.com",
+   "customer_name": "auth-service",
+   "customer_tax_id": "demo_customer_tax_32i",
+   "exchange_rate": 14,
+   "issued_at": "2026-07-05T04:00:00.000Z",
+   "lines": [
+    {
+     "description": "10.0.231.117",
+     "metric": "metric",
+     "net_cents": 2,
+     "quantity": 9,
+     "resource_type": "resource type",
+     "tax_cents": 23,
+     "tax_rate_bps": 30,
+     "tax_reason": "standard",
+     "tax_type": "tax type",
+     "unit": "unit"
+    },
+    {
+     "description": "10.0.240.180",
+     "metric": "metric",
+     "net_cents": 25,
+     "quantity": 32,
+     "resource_type": "resource type",
+     "tax_cents": 6,
+     "tax_rate_bps": 13,
+     "tax_reason": "standard",
+     "tax_type": "tax type",
+     "unit": "unit"
+    },
+    {
+     "description": "10.0.249.243",
+     "metric": "metric",
+     "net_cents": 8,
+     "quantity": 15,
+     "resource_type": "resource type",
+     "tax_cents": 29,
+     "tax_rate_bps": 36,
+     "tax_reason": "standard",
+     "tax_type": "tax type",
+     "unit": "unit"
+    }
+   ],
+   "number": "number",
+   "paid_at": "2026-07-03T23:00:00.000Z",
+   "period_end": "period end",
+   "period_start": "period start",
+   "status": "draft",
+   "subtotal_net_cents": 12,
+   "subtotal_net_minor": 12,
+   "tax_rate_bps": 19,
+   "tax_reason": "standard",
+   "tax_total_cents": 12,
+   "tax_total_minor": 12,
+   "tax_type": "tax type",
+   "total_gross_cents": 12,
+   "total_gross_minor": 12,
+   "uid": "demo_x_33o"
+  }
+ },
+ "/v1/kubernetes/clusters": {
+  "message": "All systems normal",
+  "success": false,
+  "data": [
+   {
+    "created_at": "2026-07-03T00:00:00.000Z",
+    "display_status": "failed",
+    "endpoint": "endpoint",
+    "image_slug": "acme",
+    "kubeconfig": "kubeconfig",
+    "kubeconfig_restricted": false,
+    "last_failure": "last failure",
+    "name": "auth-service",
+    "nodes": [
+     {
+      "disk_gib": 27,
+      "guest_username": "ada",
+      "memory_mib": 1,
+      "name": "analytics",
+      "plan_slug": "acme",
+      "private_ip": "10.0.43.51",
+      "role": "control-plane",
+      "status": "failed",
+      "uid": "demo_x_34c",
+      "vcpu": 36
+     },
+     {
+      "disk_gib": 3,
+      "guest_username": "ada",
+      "memory_mib": 17,
+      "name": "auth-service",
+      "plan_slug": "acme",
+      "private_ip": "10.0.51.107",
+      "role": "control-plane",
+      "status": "failed",
+      "uid": "demo_x_34k",
+      "vcpu": 12
+     },
+     {
+      "disk_gib": 19,
+      "guest_username": "ada",
+      "memory_mib": 33,
+      "name": "web-frontend",
+      "plan_slug": "acme",
+      "private_ip": "10.0.59.163",
+      "role": "control-plane",
+      "status": "failed",
+      "uid": "demo_x_34s",
+      "vcpu": 28
+     }
+    ],
+    "slug": "acme",
+    "status": "failed",
+    "uid": "demo_x_34v",
+    "version": "version",
+    "zone_slug": "acme"
+   },
+   {
+    "created_at": "2026-07-01T14:00:00.000Z",
+    "display_status": "failed",
+    "endpoint": "endpoint",
+    "image_slug": "acme",
+    "kubeconfig": "kubeconfig",
+    "kubeconfig_restricted": false,
+    "last_failure": "last failure",
+    "name": "analytics",
+    "nodes": [
+     {
+      "disk_gib": 25,
+      "guest_username": "ada",
+      "memory_mib": 39,
+      "name": "web-frontend",
+      "plan_slug": "acme",
+      "private_ip": "10.0.77.39",
+      "role": "control-plane",
+      "status": "failed",
+      "uid": "demo_x_35a",
+      "vcpu": 34
+     },
+     {
+      "disk_gib": 1,
+      "guest_username": "ada",
+      "memory_mib": 15,
+      "name": "analytics",
+      "plan_slug": "acme",
+      "private_ip": "10.0.85.95",
+      "role": "control-plane",
+      "status": "failed",
+      "uid": "demo_x_35i",
+      "vcpu": 10
+     },
+     {
+      "disk_gib": 17,
+      "guest_username": "ada",
+      "memory_mib": 31,
+      "name": "auth-service",
+      "plan_slug": "acme",
+      "private_ip": "10.0.93.151",
+      "role": "control-plane",
+      "status": "failed",
+      "uid": "demo_x_35q",
+      "vcpu": 26
+     }
+    ],
+    "slug": "acme",
+    "status": "failed",
+    "uid": "demo_x_35t",
+    "version": "version",
+    "zone_slug": "acme"
+   },
+   {
+    "created_at": "2026-06-30T04:00:00.000Z",
+    "display_status": "failed",
+    "endpoint": "endpoint",
+    "image_slug": "acme",
+    "kubeconfig": "kubeconfig",
+    "kubeconfig_restricted": false,
+    "last_failure": "last failure",
+    "name": "web-frontend",
+    "nodes": [
+     {
+      "disk_gib": 23,
+      "guest_username": "ada",
+      "memory_mib": 37,
+      "name": "auth-service",
+      "plan_slug": "acme",
+      "private_ip": "10.0.111.27",
+      "role": "control-plane",
+      "status": "failed",
+      "uid": "demo_x_368",
+      "vcpu": 32
+     },
+     {
+      "disk_gib": 39,
+      "guest_username": "ada",
+      "memory_mib": 13,
+      "name": "web-frontend",
+      "plan_slug": "acme",
+      "private_ip": "10.0.119.83",
+      "role": "control-plane",
+      "status": "failed",
+      "uid": "demo_x_36g",
+      "vcpu": 8
+     },
+     {
+      "disk_gib": 15,
+      "guest_username": "ada",
+      "memory_mib": 29,
+      "name": "analytics",
+      "plan_slug": "acme",
+      "private_ip": "10.0.127.139",
+      "role": "control-plane",
+      "status": "failed",
+      "uid": "demo_x_36o",
+      "vcpu": 24
+     }
+    ],
+    "slug": "acme",
+    "status": "failed",
+    "uid": "demo_x_36r",
+    "version": "version",
+    "zone_slug": "acme"
+   }
+  ]
+ },
+ "/v1/kubernetes/clusters/{uid}": {
+  "message": "All systems normal",
+  "success": false,
+  "data": {
+   "created_at": "2026-07-01T17:00:00.000Z",
+   "display_status": "failed",
+   "endpoint": "endpoint",
+   "image_slug": "acme",
+   "kubeconfig": "kubeconfig",
+   "kubeconfig_restricted": false,
+   "last_failure": "last failure",
+   "name": "api-gateway",
+   "nodes": [
+    {
+     "disk_gib": 4,
+     "guest_username": "ada",
+     "memory_mib": 18,
+     "name": "media-cdn",
+     "plan_slug": "acme",
+     "private_ip": "10.0.74.18",
+     "role": "control-plane",
+     "status": "failed",
+     "uid": "demo_x_357",
+     "vcpu": 13
+    },
+    {
+     "disk_gib": 20,
+     "guest_username": "ada",
+     "memory_mib": 34,
+     "name": "api-gateway",
+     "plan_slug": "acme",
+     "private_ip": "10.0.82.74",
+     "role": "control-plane",
+     "status": "failed",
+     "uid": "demo_x_35f",
+     "vcpu": 29
+    },
+    {
+     "disk_gib": 36,
+     "guest_username": "ada",
+     "memory_mib": 10,
+     "name": "billing-worker",
+     "plan_slug": "acme",
+     "private_ip": "10.0.90.130",
+     "role": "control-plane",
+     "status": "failed",
+     "uid": "demo_x_35n",
+     "vcpu": 5
+    }
+   ],
+   "slug": "acme",
+   "status": "failed",
+   "uid": "demo_x_35q",
+   "version": "version",
+   "zone_slug": "acme"
+  }
+ },
+ "/v1/load-balancers": {
+  "message": "All systems normal",
+  "success": false,
+  "data": [
+   {
+    "algorithm": "round_robin",
+    "allowed_cidrs": [
+     "allowed cidr",
+     "allowed cidr",
+     "allowed cidr"
+    ],
+    "created_at": "2026-06-30T07:00:00.000Z",
+    "health_check": {
+     "healthy_threshold": 7,
+     "interval_seconds": 14,
+     "path": "path",
+     "port": 28,
+     "protocol": "tcp",
+     "timeout_seconds": 35,
+     "unhealthy_threshold": 2
+    },
+    "hostname": "app.acme.dev",
+    "last_failure": "last failure",
+    "name": "billing-worker",
+    "operation_id": "demo_operation_363",
+    "slow_start_seconds": 37,
+    "slug": "acme",
+    "status": "failed",
+    "sticky_sessions": {
+     "cookie_name": "api-gateway",
+     "enabled": true,
+     "ttl_seconds": 18
+    },
+    "target_port": 25,
+    "target_protocol": "http",
+    "targets": [
+     {
+      "vm_name": "analytics",
+      "vm_status": "vm status",
+      "vm_uid": "demo_vm_36b",
+      "weight": 13
+     },
+     {
+      "vm_name": "web-frontend",
+      "vm_status": "vm status",
+      "vm_uid": "demo_vm_36f",
+      "weight": 1
+     },
+     {
+      "vm_name": "auth-service",
+      "vm_status": "vm status",
+      "vm_uid": "demo_vm_36j",
+      "weight": 29
+     }
+    ],
+    "uid": "demo_x_36l",
+    "updated_at": "2026-06-29T02:00:00.000Z",
+    "url": "https://example.com"
+   },
+   {
+    "algorithm": "round_robin",
+    "allowed_cidrs": [
+     "allowed cidr",
+     "allowed cidr",
+     "allowed cidr"
+    ],
+    "created_at": "2026-06-28T21:00:00.000Z",
+    "health_check": {
+     "healthy_threshold": 5,
+     "interval_seconds": 12,
+     "path": "path",
+     "port": 26,
+     "protocol": "tcp",
+     "timeout_seconds": 33,
+     "unhealthy_threshold": 40
+    },
+    "hostname": "app.acme.dev",
+    "last_failure": "last failure",
+    "name": "api-gateway",
+    "operation_id": "demo_operation_371",
+    "slow_start_seconds": 35,
+    "slug": "acme",
+    "status": "failed",
+    "sticky_sessions": {
+     "cookie_name": "media-cdn",
+     "enabled": true,
+     "ttl_seconds": 16
+    },
+    "target_port": 23,
+    "target_protocol": "http",
+    "targets": [
+     {
+      "vm_name": "web-frontend",
+      "vm_status": "vm status",
+      "vm_uid": "demo_vm_379",
+      "weight": 11
+     },
+     {
+      "vm_name": "auth-service",
+      "vm_status": "vm status",
+      "vm_uid": "demo_vm_37d",
+      "weight": 39
+     },
+     {
+      "vm_name": "analytics",
+      "vm_status": "vm status",
+      "vm_uid": "demo_vm_37h",
+      "weight": 27
+     }
+    ],
+    "uid": "demo_x_37j",
+    "updated_at": "2026-06-27T16:00:00.000Z",
+    "url": "https://example.com"
+   },
+   {
+    "algorithm": "round_robin",
+    "allowed_cidrs": [
+     "allowed cidr",
+     "allowed cidr",
+     "allowed cidr"
+    ],
+    "created_at": "2026-06-27T11:00:00.000Z",
+    "health_check": {
+     "healthy_threshold": 3,
+     "interval_seconds": 10,
+     "path": "path",
+     "port": 24,
+     "protocol": "tcp",
+     "timeout_seconds": 31,
+     "unhealthy_threshold": 38
+    },
+    "hostname": "app.acme.dev",
+    "last_failure": "last failure",
+    "name": "media-cdn",
+    "operation_id": "demo_operation_37z",
+    "slow_start_seconds": 33,
+    "slug": "acme",
+    "status": "failed",
+    "sticky_sessions": {
+     "cookie_name": "billing-worker",
+     "enabled": true,
+     "ttl_seconds": 14
+    },
+    "target_port": 21,
+    "target_protocol": "http",
+    "targets": [
+     {
+      "vm_name": "auth-service",
+      "vm_status": "vm status",
+      "vm_uid": "demo_vm_387",
+      "weight": 9
+     },
+     {
+      "vm_name": "analytics",
+      "vm_status": "vm status",
+      "vm_uid": "demo_vm_38b",
+      "weight": 37
+     },
+     {
+      "vm_name": "web-frontend",
+      "vm_status": "vm status",
+      "vm_uid": "demo_vm_38f",
+      "weight": 25
+     }
+    ],
+    "uid": "demo_x_38h",
+    "updated_at": "2026-06-26T06:00:00.000Z",
+    "url": "https://example.com"
+   }
+  ]
+ },
+ "/v1/load-balancers/{uid}": {
+  "message": "All systems normal",
+  "success": false,
+  "data": {
+   "algorithm": "round_robin",
+   "allowed_cidrs": [
+    "allowed cidr",
+    "allowed cidr",
+    "allowed cidr"
+   ],
+   "created_at": "2026-06-29T00:00:00.000Z",
+   "health_check": {
+    "healthy_threshold": 24,
+    "interval_seconds": 31,
+    "path": "path",
+    "port": 5,
+    "protocol": "tcp",
+    "timeout_seconds": 12,
+    "unhealthy_threshold": 19
+   },
+   "hostname": "app.acme.dev",
+   "last_failure": "last failure",
+   "name": "analytics",
+   "operation_id": "demo_operation_36y",
+   "slow_start_seconds": 14,
+   "slug": "acme",
+   "status": "failed",
+   "sticky_sessions": {
+    "cookie_name": "web-frontend",
+    "enabled": true,
+    "ttl_seconds": 35
+   },
+   "target_port": 2,
+   "target_protocol": "http",
+   "targets": [
+    {
+     "vm_name": "media-cdn",
+     "vm_status": "vm status",
+     "vm_uid": "demo_vm_376",
+     "weight": 30
+    },
+    {
+     "vm_name": "billing-worker",
+     "vm_status": "vm status",
+     "vm_uid": "demo_vm_37a",
+     "weight": 18
+    },
+    {
+     "vm_name": "api-gateway",
+     "vm_status": "vm status",
+     "vm_uid": "demo_vm_37e",
+     "weight": 6
+    }
+   ],
+   "uid": "demo_x_37g",
+   "updated_at": "2026-06-27T19:00:00.000Z",
+   "url": "https://example.com"
+  }
+ },
+ "/v1/load-balancers/{uid}/health": {
+  "message": "All systems normal",
+  "success": false,
+  "data": {
+   "checked_at": "2026-06-27T20:00:00.000Z",
+   "healthy_targets": 20,
+   "load_balancer_uid": "demo_load_balancer_37i",
+   "status": "healthy",
+   "targets": [
+    {
+     "reason": "All systems normal",
+     "state": "stopped",
+     "vm_name": "billing-worker",
+     "vm_uid": "demo_vm_37l"
+    },
+    {
+     "reason": "All systems normal",
+     "state": "stopped",
+     "vm_name": "auth-service",
+     "vm_uid": "demo_vm_37o"
+    },
+    {
+     "reason": "All systems normal",
+     "state": "stopped",
+     "vm_name": "billing-worker",
+     "vm_uid": "demo_vm_37r"
+    }
+   ],
+   "total_targets": 12,
+   "unavailable_reason": "All systems normal"
+  }
+ },
+ "/v1/load-balancers/{uid}/traffic": {
+  "message": "All systems normal",
+  "success": false,
+  "data": {
+   "available": false,
+   "avg_latency_ms": 24,
+   "client_errors_total": 12,
+   "error_rate": 38,
+   "errors_total": 12,
+   "load_balancer_uid": "demo_load_balancer_3a5",
+   "points": [
+    {
+     "errors": 19,
+     "requests": 26,
+     "timestamp": "2026-06-23T16:00:00.000Z"
+    },
+    {
+     "errors": 40,
+     "requests": 7,
+     "timestamp": "2026-06-23T13:00:00.000Z"
+    },
+    {
+     "errors": 21,
+     "requests": 28,
+     "timestamp": "2026-06-23T10:00:00.000Z"
+    }
+   ],
+   "range": "range",
+   "requests_total": 12,
+   "rx_bytes": 16,
+   "step_seconds": 23,
+   "tx_bytes": 30,
+   "unavailable_reason": "All systems normal"
+  }
+ },
+ "/v1/me": {
+  "message": "All systems normal",
+  "success": false,
+  "data": {
+   "api_key": {
+    "expires_at": "2026-06-22T16:00:00.000Z",
+    "name": "analytics",
+    "permissions": [
+     "permission",
+     "permission",
+     "permission"
+    ],
+    "uid": "demo_x_3b1"
+   },
+   "auth_method": "auth method",
+   "avatar_url": "https://example.com",
+   "billing_country": "NG",
+   "billing_status": "active",
+   "closure_requested_at": "2026-06-22T07:00:00.000Z",
+   "closure_scheduled_at": "2026-06-22T06:00:00.000Z",
+   "display_name": "Ada Obi",
+   "email": "ada@example.com",
+   "github_connected": false,
+   "has_password": false,
+   "joined_at": "2026-06-22T03:00:00.000Z",
+   "referred_by_code": "referred by code",
+   "role": "user",
+   "signed_up_via_referral": false,
+   "tax_id": "demo_tax_3bb",
+   "two_factor_enabled": false,
+   "uid": "demo_x_3bc",
+   "username": "ada",
+   "verified": false,
+   "workspaces": [
+    {
+     "description": "10.0.48.86",
+     "is_default": false,
+     "member_count": 12,
+     "name": "media-cdn",
+     "permissions": [
+      "workspace.read",
+      "workspace.read",
+      "workspace.read"
+     ],
+     "role": "billing",
+     "slug": "acme",
+     "uid": "demo_x_3bi"
+    },
+    {
+     "description": "10.0.53.121",
+     "is_default": false,
+     "member_count": 12,
+     "name": "analytics",
+     "permissions": [
+      "workspace.read",
+      "workspace.read",
+      "workspace.read"
+     ],
+     "role": "billing",
+     "slug": "acme",
+     "uid": "demo_x_3bn"
+    },
+    {
+     "description": "10.0.58.156",
+     "is_default": false,
+     "member_count": 12,
+     "name": "billing-worker",
+     "permissions": [
+      "workspace.read",
+      "workspace.read",
+      "workspace.read"
+     ],
+     "role": "billing",
+     "slug": "acme",
+     "uid": "demo_x_3bs"
+    }
+   ]
+  }
+ },
+ "/v1/me/alert-preferences": {
+  "message": "All systems normal",
+  "success": false,
+  "data": {
+   "categories": [
+    {
+     "description": "10.0.154.78",
+     "enabled": false,
+     "key": "key",
+     "label": "billing-worker"
+    },
+    {
+     "description": "10.0.157.99",
+     "enabled": false,
+     "key": "key",
+     "label": "auth-service"
+    },
+    {
+     "description": "10.0.160.120",
+     "enabled": false,
+     "key": "key",
+     "label": "billing-worker"
+    }
+   ],
+   "low_balance_threshold_cents": 12,
+   "low_balance_threshold_default_cents": 19
+  }
+ },
+ "/v1/me/github/url": {
+  "message": "All systems normal",
+  "success": false,
+  "data": {
+   "authorize_url": "https://example.com",
+   "client_id": "demo_client_3g3",
+   "state": "state"
+  }
+ },
+ "/v1/oauth/requests/{id}": {
+  "message": "All systems normal",
+  "success": false,
+  "data": {
+   "all_permissions": [
+    {
+     "description": "10.0.247.229",
+     "label": "media-cdn",
+     "name": "workspace.read"
+    },
+    {
+     "description": "10.0.249.243",
+     "label": "api-gateway",
+     "name": "workspace.read"
+    },
+    {
+     "description": "10.0.1.7",
+     "label": "billing-worker",
+     "name": "workspace.read"
+    }
+   ],
+   "client_name": "analytics",
+   "default_permissions": [
+    "default permission",
+    "default permission",
+    "default permission"
+   ],
+   "expires_at": "2026-06-13T05:00:00.000Z",
+   "redirect_host": "redirect host",
+   "redirect_uri": "redirect uri",
+   "requested_permissions": [
+    "requested permission",
+    "requested permission",
+    "requested permission"
+   ]
+  }
+ },
+ "/v1/operations": {
+  "message": "All systems normal",
+  "success": false,
+  "data": [
+   {
+    "action": "action",
+    "created_at": "2026-06-09T17:00:00.000Z",
+    "events_url": "https://example.com",
+    "finished_at": "2026-06-09T15:00:00.000Z",
+    "resource_name": "media-cdn",
+    "resource_type": "resource type",
+    "resource_uid": "demo_resource_3jo",
+    "started_at": "2026-06-09T11:00:00.000Z",
+    "status": "failed",
+    "uid": "demo_x_3jq"
+   },
+   {
+    "action": "action",
+    "created_at": "2026-06-09T08:00:00.000Z",
+    "events_url": "https://example.com",
+    "finished_at": "2026-06-09T06:00:00.000Z",
+    "resource_name": "web-frontend",
+    "resource_type": "resource type",
+    "resource_uid": "demo_resource_3jx",
+    "started_at": "2026-06-09T02:00:00.000Z",
+    "status": "failed",
+    "uid": "demo_x_3jz"
+   },
+   {
+    "action": "action",
+    "created_at": "2026-06-08T23:00:00.000Z",
+    "events_url": "https://example.com",
+    "finished_at": "2026-06-08T21:00:00.000Z",
+    "resource_name": "media-cdn",
+    "resource_type": "resource type",
+    "resource_uid": "demo_resource_3k6",
+    "started_at": "2026-06-08T17:00:00.000Z",
+    "status": "failed",
+    "uid": "demo_x_3k8"
+   }
+  ]
+ },
+ "/v1/operations/{operation_id}": {
+  "message": "All systems normal",
+  "success": false,
+  "data": {
+   "action": "action",
+   "created_at": "2026-06-08T10:00:00.000Z",
+   "events_url": "https://example.com",
+   "finished_at": "2026-06-08T08:00:00.000Z",
+   "resource_name": "auth-service",
+   "resource_type": "resource type",
+   "resource_uid": "demo_resource_3kj",
+   "started_at": "2026-06-08T04:00:00.000Z",
+   "status": "failed",
+   "uid": "demo_x_3kl"
+  }
+ },
+ "/v1/plans": {
+  "message": "All systems normal",
+  "success": false,
+  "data": [
+   {
+    "available": false,
+    "currency": "USD",
+    "default_runtime_mins": 29,
+    "ephemeral_eligible": false,
+    "free_allowance_count": 12,
+    "hourly_price_cents": 3,
+    "hourly_price_micros": 10,
+    "included_disk_gib": 17,
+    "included_egress_gib": 24,
+    "kind": "persistent",
+    "memory_mib": 31,
+    "monthly_price_cents": 38,
+    "name": "api-gateway",
+    "network_egress_mbit": 12,
+    "network_ingress_mbit": 19,
+    "product": "product",
+    "slug": "acme",
+    "uid": "demo_x_3mh",
+    "vcpu": 7,
+    "zone_slug": "acme"
+   },
+   {
+    "available": false,
+    "currency": "USD",
+    "default_runtime_mins": 28,
+    "ephemeral_eligible": false,
+    "free_allowance_count": 12,
+    "hourly_price_cents": 2,
+    "hourly_price_micros": 9,
+    "included_disk_gib": 16,
+    "included_egress_gib": 23,
+    "kind": "persistent",
+    "memory_mib": 30,
+    "monthly_price_cents": 37,
+    "name": "auth-service",
+    "network_egress_mbit": 11,
+    "network_ingress_mbit": 18,
+    "product": "product",
+    "slug": "acme",
+    "uid": "demo_x_3my",
+    "vcpu": 6,
+    "zone_slug": "acme"
+   },
+   {
+    "available": false,
+    "currency": "USD",
+    "default_runtime_mins": 27,
+    "ephemeral_eligible": false,
+    "free_allowance_count": 12,
+    "hourly_price_cents": 1,
+    "hourly_price_micros": 8,
+    "included_disk_gib": 15,
+    "included_egress_gib": 22,
+    "kind": "persistent",
+    "memory_mib": 29,
+    "monthly_price_cents": 36,
+    "name": "media-cdn",
+    "network_egress_mbit": 10,
+    "network_ingress_mbit": 17,
+    "product": "product",
+    "slug": "acme",
+    "uid": "demo_x_3nf",
+    "vcpu": 5,
+    "zone_slug": "acme"
+   }
+  ]
+ },
+ "/v1/policies/acceptable-use": {
+  "message": "All systems normal",
+  "success": false,
+  "data": {
+   "accepted": false,
+   "policies": [
+    {
+     "accepted": false,
+     "accepted_at": "2026-06-04T14:00:00.000Z",
+     "policy_key": "privacy_data_policy",
+     "version": "version"
+    },
+    {
+     "accepted": false,
+     "accepted_at": "2026-06-04T12:00:00.000Z",
+     "policy_key": "privacy_data_policy",
+     "version": "version"
+    },
+    {
+     "accepted": false,
+     "accepted_at": "2026-06-04T10:00:00.000Z",
+     "policy_key": "privacy_data_policy",
+     "version": "version"
+    }
+   ]
+  }
+ },
+ "/v1/promo/active": {
+  "message": "All systems normal",
+  "success": false,
+  "data": {
+   "active": {
+    "code": "code",
+    "credit_expires_at": "2026-06-01T23:00:00.000Z",
+    "currency": "USD",
+    "granted_cents": 14,
+    "redeemed_at": "2026-06-01T20:00:00.000Z",
+    "remaining_cents": 28,
+    "status": "active"
+   },
+   "recent": {
+    "code": "code",
+    "credit_expires_at": "2026-06-01T17:00:00.000Z",
+    "currency": "USD",
+    "granted_cents": 16,
+    "redeemed_at": "2026-06-01T14:00:00.000Z",
+    "remaining_cents": 30,
+    "status": "active"
+   }
+  }
+ },
+ "/v1/referral/me": {
+  "message": "All systems normal",
+  "success": false,
+  "data": {
+   "code": "code",
+   "credit_cap_cents": 11,
+   "credit_remaining_cents": 18,
+   "invitee_cents": 25,
+   "max_redemptions": 32,
+   "redeemed_count": 12,
+   "referrals": [
+    {
+     "email": "ada@example.com",
+     "redeemed_at": "2026-05-28T20:00:00.000Z",
+     "username": "ada"
+    },
+    {
+     "email": "ada@example.com",
+     "redeemed_at": "2026-05-28T17:00:00.000Z",
+     "username": "ada"
+    },
+    {
+     "email": "ada@example.com",
+     "redeemed_at": "2026-05-28T14:00:00.000Z",
+     "username": "ada"
+    }
+   ],
+   "referrer_cents": 29,
+   "remaining_slots": 36,
+   "share_url": "https://example.com"
+  }
+ },
+ "/v1/snapshots": {
+  "message": "All systems normal",
+  "success": false,
+  "data": [
+   {
+    "consumed_bytes": 21,
+    "created_at": "2026-05-27T19:00:00.000Z",
+    "detached": false,
+    "name": "api-gateway",
+    "slug": "acme",
+    "source_vm_name": "billing-worker",
+    "status": "failed",
+    "uid": "demo_x_3s9",
+    "updated_at": "2026-05-27T14:00:00.000Z",
+    "vm_uid": "demo_vm_3sb"
+   },
+   {
+    "consumed_bytes": 37,
+    "created_at": "2026-05-27T11:00:00.000Z",
+    "detached": false,
+    "name": "billing-worker",
+    "slug": "acme",
+    "source_vm_name": "media-cdn",
+    "status": "failed",
+    "uid": "demo_x_3sh",
+    "updated_at": "2026-05-27T06:00:00.000Z",
+    "vm_uid": "demo_vm_3sj"
+   },
+   {
+    "consumed_bytes": 13,
+    "created_at": "2026-05-27T03:00:00.000Z",
+    "detached": false,
+    "name": "media-cdn",
+    "slug": "acme",
+    "source_vm_name": "api-gateway",
+    "status": "failed",
+    "uid": "demo_x_3sp",
+    "updated_at": "2026-05-26T22:00:00.000Z",
+    "vm_uid": "demo_vm_3sr"
+   }
+  ]
+ },
+ "/v1/snapshots/{snapshot_uid}": {
+  "message": "All systems normal",
+  "success": false,
+  "data": {
+   "consumed_bytes": 38,
+   "created_at": "2026-05-26T12:00:00.000Z",
+   "detached": false,
+   "name": "web-frontend",
+   "slug": "acme",
+   "source_vm_name": "analytics",
+   "status": "failed",
+   "uid": "demo_x_3t4",
+   "updated_at": "2026-05-26T07:00:00.000Z",
+   "vm_uid": "demo_vm_3t6"
+  }
+ },
+ "/v1/ssh-keys": {
+  "message": "All systems normal",
+  "success": false,
+  "data": [
+   {
+    "created_at": "2026-05-25T06:00:00.000Z",
+    "fingerprint": "fingerprint",
+    "name": "billing-worker",
+    "type": "type",
+    "uid": "demo_x_3ty"
+   },
+   {
+    "created_at": "2026-05-25T01:00:00.000Z",
+    "fingerprint": "fingerprint",
+    "name": "web-frontend",
+    "type": "type",
+    "uid": "demo_x_3u3"
+   },
+   {
+    "created_at": "2026-05-24T20:00:00.000Z",
+    "fingerprint": "fingerprint",
+    "name": "api-gateway",
+    "type": "type",
+    "uid": "demo_x_3u8"
+   }
+  ]
+ },
+ "/v1/storage/pricing": {
+  "message": "All systems normal",
+  "success": false,
+  "data": {
+   "artifact_storage": {
+    "free_gib": 26,
+    "price_per_gib_month_micros": 33,
+    "price_per_gib_month_usd": 40
+   },
+   "currency": "USD",
+   "object_storage": {
+    "free_gib": 14,
+    "price_per_gib_month_micros": 21,
+    "price_per_gib_month_usd": 28
+   },
+   "snapshot": {
+    "free_gib": 35,
+    "price_per_gib_month_micros": 2,
+    "price_per_gib_month_usd": 9
+   },
+   "volume": {
+    "free_gib": 16,
+    "price_per_gib_month_micros": 23,
+    "price_per_gib_month_usd": 30
+   }
+  }
+ },
+ "/v1/storage/usage": {
+  "message": "All systems normal",
+  "success": false,
+  "data": {
+   "billable_bytes": 3,
+   "build_artifacts": {
+    "billable_bytes": 10,
+    "free_bytes": 17,
+    "usage_percentage": 57,
+    "used_bytes": 31
+   },
+   "file_storage": {
+    "billable_bytes": 38,
+    "free_bytes": 5,
+    "usage_percentage": 49,
+    "used_bytes": 19
+   },
+   "free_bytes": 26,
+   "max_upload_bytes": 33,
+   "usage_percentage": 41,
+   "used_bytes": 7
+  }
+ },
+ "/v1/tickets": {
+  "message": "All systems normal",
+  "success": false,
+  "data": [
+   {
+    "attachments": [
+     {
+      "content_type": "image/png",
+      "file_name": "auth-service",
+      "size_bytes": 27,
+      "uid": "demo_x_3y7"
+     },
+     {
+      "content_type": "image/png",
+      "file_name": "billing-worker",
+      "size_bytes": 8,
+      "uid": "demo_x_3ya"
+     },
+     {
+      "content_type": "image/png",
+      "file_name": "auth-service",
+      "size_bytes": 29,
+      "uid": "demo_x_3yd"
+     }
+    ],
+    "awaiting_reply": false,
+    "body": "body",
+    "category": "billing",
+    "created_at": "2026-05-18T09:00:00.000Z",
+    "email": "ada@example.com",
+    "last_message_at": "2026-05-18T07:00:00.000Z",
+    "messages": [
+     {
+      "attachments": [
+       {
+        "content_type": null,
+        "file_name": null,
+        "size_bytes": null,
+        "uid": null
+       },
+       {
+        "content_type": null,
+        "file_name": null,
+        "size_bytes": null,
+        "uid": null
+       },
+       {
+        "content_type": null,
+        "file_name": null,
+        "size_bytes": null,
+        "uid": null
+       }
+      ],
+      "author": "admin",
+      "author_name": "api-gateway",
+      "body": "body",
+      "created_at": "2026-05-18T04:00:00.000Z",
+      "uid": "demo_x_3yl"
+     },
+     {
+      "attachments": [
+       {
+        "content_type": null,
+        "file_name": null,
+        "size_bytes": null,
+        "uid": null
+       },
+       {
+        "content_type": null,
+        "file_name": null,
+        "size_bytes": null,
+        "uid": null
+       },
+       {
+        "content_type": null,
+        "file_name": null,
+        "size_bytes": null,
+        "uid": null
+       }
+      ],
+      "author": "admin",
+      "author_name": "media-cdn",
+      "body": "body",
+      "created_at": "2026-05-18T00:00:00.000Z",
+      "uid": "demo_x_3yp"
+     },
+     {
+      "attachments": [
+       {
+        "content_type": null,
+        "file_name": null,
+        "size_bytes": null,
+        "uid": null
+       },
+       {
+        "content_type": null,
+        "file_name": null,
+        "size_bytes": null,
+        "uid": null
+       },
+       {
+        "content_type": null,
+        "file_name": null,
+        "size_bytes": null,
+        "uid": null
+       }
+      ],
+      "author": "admin",
+      "author_name": "billing-worker",
+      "body": "body",
+      "created_at": "2026-05-17T20:00:00.000Z",
+      "uid": "demo_x_3yt"
+     }
+    ],
+    "reference": "reference",
+    "replied_at": "2026-05-17T17:00:00.000Z",
+    "reply": "reply",
+    "resolved_at": "2026-05-17T15:00:00.000Z",
+    "resource_name": "media-cdn",
+    "resource_type": "database",
+    "resource_uid": "demo_resource_3yz",
+    "severity": "low",
+    "status": "open",
+    "subject": "subject",
+    "uid": "demo_x_3z1",
+    "updated_at": "2026-05-17T10:00:00.000Z",
+    "username": "ada",
+    "workspace_slug": "acme"
+   },
+   {
+    "attachments": [
+     {
+      "content_type": "image/png",
+      "file_name": "auth-service",
+      "size_bytes": 39,
+      "uid": "demo_x_3z7"
+     },
+     {
+      "content_type": "image/png",
+      "file_name": "billing-worker",
+      "size_bytes": 20,
+      "uid": "demo_x_3za"
+     },
+     {
+      "content_type": "image/png",
+      "file_name": "auth-service",
+      "size_bytes": 1,
+      "uid": "demo_x_3zd"
+     }
+    ],
+    "awaiting_reply": false,
+    "body": "body",
+    "category": "billing",
+    "created_at": "2026-05-16T21:00:00.000Z",
+    "email": "ada@example.com",
+    "last_message_at": "2026-05-16T19:00:00.000Z",
+    "messages": [
+     {
+      "attachments": [
+       {
+        "content_type": null,
+        "file_name": null,
+        "size_bytes": null,
+        "uid": null
+       },
+       {
+        "content_type": null,
+        "file_name": null,
+        "size_bytes": null,
+        "uid": null
+       },
+       {
+        "content_type": null,
+        "file_name": null,
+        "size_bytes": null,
+        "uid": null
+       }
+      ],
+      "author": "admin",
+      "author_name": "api-gateway",
+      "body": "body",
+      "created_at": "2026-05-16T16:00:00.000Z",
+      "uid": "demo_x_3zl"
+     },
+     {
+      "attachments": [
+       {
+        "content_type": null,
+        "file_name": null,
+        "size_bytes": null,
+        "uid": null
+       },
+       {
+        "content_type": null,
+        "file_name": null,
+        "size_bytes": null,
+        "uid": null
+       },
+       {
+        "content_type": null,
+        "file_name": null,
+        "size_bytes": null,
+        "uid": null
+       }
+      ],
+      "author": "admin",
+      "author_name": "media-cdn",
+      "body": "body",
+      "created_at": "2026-05-16T12:00:00.000Z",
+      "uid": "demo_x_3zp"
+     },
+     {
+      "attachments": [
+       {
+        "content_type": null,
+        "file_name": null,
+        "size_bytes": null,
+        "uid": null
+       },
+       {
+        "content_type": null,
+        "file_name": null,
+        "size_bytes": null,
+        "uid": null
+       },
+       {
+        "content_type": null,
+        "file_name": null,
+        "size_bytes": null,
+        "uid": null
+       }
+      ],
+      "author": "admin",
+      "author_name": "billing-worker",
+      "body": "body",
+      "created_at": "2026-05-16T08:00:00.000Z",
+      "uid": "demo_x_3zt"
+     }
+    ],
+    "reference": "reference",
+    "replied_at": "2026-05-16T05:00:00.000Z",
+    "reply": "reply",
+    "resolved_at": "2026-05-16T03:00:00.000Z",
+    "resource_name": "media-cdn",
+    "resource_type": "database",
+    "resource_uid": "demo_resource_3zz",
+    "severity": "low",
+    "status": "open",
+    "subject": "subject",
+    "uid": "demo_x_401",
+    "updated_at": "2026-05-15T22:00:00.000Z",
+    "username": "ada",
+    "workspace_slug": "acme"
+   },
+   {
+    "attachments": [
+     {
+      "content_type": "image/png",
+      "file_name": "auth-service",
+      "size_bytes": 11,
+      "uid": "demo_x_407"
+     },
+     {
+      "content_type": "image/png",
+      "file_name": "billing-worker",
+      "size_bytes": 32,
+      "uid": "demo_x_40a"
+     },
+     {
+      "content_type": "image/png",
+      "file_name": "auth-service",
+      "size_bytes": 13,
+      "uid": "demo_x_40d"
+     }
+    ],
+    "awaiting_reply": false,
+    "body": "body",
+    "category": "billing",
+    "created_at": "2026-05-15T09:00:00.000Z",
+    "email": "ada@example.com",
+    "last_message_at": "2026-05-15T07:00:00.000Z",
+    "messages": [
+     {
+      "attachments": [
+       {
+        "content_type": null,
+        "file_name": null,
+        "size_bytes": null,
+        "uid": null
+       },
+       {
+        "content_type": null,
+        "file_name": null,
+        "size_bytes": null,
+        "uid": null
+       },
+       {
+        "content_type": null,
+        "file_name": null,
+        "size_bytes": null,
+        "uid": null
+       }
+      ],
+      "author": "admin",
+      "author_name": "api-gateway",
+      "body": "body",
+      "created_at": "2026-05-15T04:00:00.000Z",
+      "uid": "demo_x_40l"
+     },
+     {
+      "attachments": [
+       {
+        "content_type": null,
+        "file_name": null,
+        "size_bytes": null,
+        "uid": null
+       },
+       {
+        "content_type": null,
+        "file_name": null,
+        "size_bytes": null,
+        "uid": null
+       },
+       {
+        "content_type": null,
+        "file_name": null,
+        "size_bytes": null,
+        "uid": null
+       }
+      ],
+      "author": "admin",
+      "author_name": "media-cdn",
+      "body": "body",
+      "created_at": "2026-05-15T00:00:00.000Z",
+      "uid": "demo_x_40p"
+     },
+     {
+      "attachments": [
+       {
+        "content_type": null,
+        "file_name": null,
+        "size_bytes": null,
+        "uid": null
+       },
+       {
+        "content_type": null,
+        "file_name": null,
+        "size_bytes": null,
+        "uid": null
+       },
+       {
+        "content_type": null,
+        "file_name": null,
+        "size_bytes": null,
+        "uid": null
+       }
+      ],
+      "author": "admin",
+      "author_name": "billing-worker",
+      "body": "body",
+      "created_at": "2026-05-14T20:00:00.000Z",
+      "uid": "demo_x_40t"
+     }
+    ],
+    "reference": "reference",
+    "replied_at": "2026-05-14T17:00:00.000Z",
+    "reply": "reply",
+    "resolved_at": "2026-05-14T15:00:00.000Z",
+    "resource_name": "media-cdn",
+    "resource_type": "database",
+    "resource_uid": "demo_resource_40z",
+    "severity": "low",
+    "status": "open",
+    "subject": "subject",
+    "uid": "demo_x_411",
+    "updated_at": "2026-05-14T10:00:00.000Z",
+    "username": "ada",
+    "workspace_slug": "acme"
+   }
+  ]
+ },
+ "/v1/tickets/{uid}": {
+  "message": "All systems normal",
+  "success": false,
+  "data": {
+   "attachments": [
+    {
+     "content_type": "image/png",
+     "file_name": "billing-worker",
+     "size_bytes": 38,
+     "uid": "demo_x_40s"
+    },
+    {
+     "content_type": "image/png",
+     "file_name": "auth-service",
+     "size_bytes": 19,
+     "uid": "demo_x_40v"
+    },
+    {
+     "content_type": "image/png",
+     "file_name": "billing-worker",
+     "size_bytes": 40,
+     "uid": "demo_x_40y"
+    }
+   ],
+   "awaiting_reply": false,
+   "body": "body",
+   "category": "billing",
+   "created_at": "2026-05-14T12:00:00.000Z",
+   "email": "ada@example.com",
+   "last_message_at": "2026-05-14T10:00:00.000Z",
+   "messages": [
+    {
+     "attachments": [
+      {
+       "content_type": null,
+       "file_name": "analytics",
+       "size_bytes": 9,
+       "uid": "demo_x_415"
+      },
+      {
+       "content_type": null,
+       "file_name": "api-gateway",
+       "size_bytes": 30,
+       "uid": "demo_x_418"
+      },
+      {
+       "content_type": null,
+       "file_name": "analytics",
+       "size_bytes": 11,
+       "uid": "demo_x_41b"
+      }
+     ],
+     "author": "admin",
+     "author_name": "api-gateway",
+     "body": "body",
+     "created_at": "2026-05-13T22:00:00.000Z",
+     "uid": "demo_x_41f"
+    },
+    {
+     "attachments": [
+      {
+       "content_type": null,
+       "file_name": "media-cdn",
+       "size_bytes": 20,
+       "uid": "demo_x_41i"
+      },
+      {
+       "content_type": null,
+       "file_name": "web-frontend",
+       "size_bytes": 1,
+       "uid": "demo_x_41l"
+      },
+      {
+       "content_type": null,
+       "file_name": "media-cdn",
+       "size_bytes": 22,
+       "uid": "demo_x_41o"
+      }
+     ],
+     "author": "admin",
+     "author_name": "web-frontend",
+     "body": "body",
+     "created_at": "2026-05-13T09:00:00.000Z",
+     "uid": "demo_x_41s"
+    },
+    {
+     "attachments": [
+      {
+       "content_type": null,
+       "file_name": "auth-service",
+       "size_bytes": 31,
+       "uid": "demo_x_41v"
+      },
+      {
+       "content_type": null,
+       "file_name": "billing-worker",
+       "size_bytes": 12,
+       "uid": "demo_x_41y"
+      },
+      {
+       "content_type": null,
+       "file_name": "auth-service",
+       "size_bytes": 33,
+       "uid": "demo_x_421"
+      }
+     ],
+     "author": "admin",
+     "author_name": "billing-worker",
+     "body": "body",
+     "created_at": "2026-05-12T20:00:00.000Z",
+     "uid": "demo_x_425"
+    }
+   ],
+   "reference": "reference",
+   "replied_at": "2026-05-12T17:00:00.000Z",
+   "reply": "reply",
+   "resolved_at": "2026-05-12T15:00:00.000Z",
+   "resource_name": "media-cdn",
+   "resource_type": "database",
+   "resource_uid": "demo_resource_42b",
+   "severity": "low",
+   "status": "open",
+   "subject": "subject",
+   "uid": "demo_x_42d",
+   "updated_at": "2026-05-12T10:00:00.000Z",
+   "username": "ada",
+   "workspace_slug": "acme"
+  }
+ },
+ "/v1/vms": {
+  "message": "All systems normal",
+  "success": false,
+  "data": [
+   {
+    "actual_status": "failed",
+    "app_hostname": "app.acme.dev",
+    "app_name": "auth-service",
+    "app_port": 39,
+    "app_url": "https://example.com",
+    "created_at": "2026-05-12T04:00:00.000Z",
+    "desired_status": "failed",
+    "desktop": false,
+    "disk_gib": 20,
+    "display_status": "failed",
+    "expires_at": "2026-05-12T02:00:00.000Z",
+    "guest_username": "ada",
+    "image_name": "api-gateway",
+    "image_slug": "acme",
+    "kind": "persistent",
+    "memory_mib": 15,
+    "name": "analytics",
+    "plan_slug": "acme",
+    "private_ip": "10.0.35.245",
+    "slug": "acme",
+    "ssh_keys": [
+     {
+      "created_at": "2026-05-11T17:00:00.000Z",
+      "fingerprint": "fingerprint",
+      "name": "analytics",
+      "uid": "demo_x_42y"
+     },
+     {
+      "created_at": "2026-05-11T13:00:00.000Z",
+      "fingerprint": "fingerprint",
+      "name": "web-frontend",
+      "uid": "demo_x_432"
+     },
+     {
+      "created_at": "2026-05-11T09:00:00.000Z",
+      "fingerprint": "fingerprint",
+      "name": "auth-service",
+      "uid": "demo_x_436"
+     }
+    ],
+    "status": "failed",
+    "uid": "demo_x_437",
+    "usage": {
+     "available_bytes": 21,
+     "sampled_at": "2026-05-11T03:00:00.000Z",
+     "stale": false,
+     "total_bytes": 12,
+     "used_bytes": 2,
+     "used_percent": 32
+    },
+    "vcpu": 16,
+    "zone_slug": "acme"
+   },
+   {
+    "actual_status": "failed",
+    "app_hostname": "app.acme.dev",
+    "app_name": "media-cdn",
+    "app_port": 4,
+    "app_url": "https://example.com",
+    "created_at": "2026-05-10T17:00:00.000Z",
+    "desired_status": "failed",
+    "desktop": false,
+    "disk_gib": 25,
+    "display_status": "failed",
+    "expires_at": "2026-05-10T15:00:00.000Z",
+    "guest_username": "ada",
+    "image_name": "auth-service",
+    "image_slug": "acme",
+    "kind": "persistent",
+    "memory_mib": 20,
+    "name": "billing-worker",
+    "plan_slug": "acme",
+    "private_ip": "10.0.70.240",
+    "slug": "acme",
+    "ssh_keys": [
+     {
+      "created_at": "2026-05-10T06:00:00.000Z",
+      "fingerprint": "fingerprint",
+      "name": "billing-worker",
+      "uid": "demo_x_43x"
+     },
+     {
+      "created_at": "2026-05-10T02:00:00.000Z",
+      "fingerprint": "fingerprint",
+      "name": "api-gateway",
+      "uid": "demo_x_441"
+     },
+     {
+      "created_at": "2026-05-09T22:00:00.000Z",
+      "fingerprint": "fingerprint",
+      "name": "media-cdn",
+      "uid": "demo_x_445"
+     }
+    ],
+    "status": "failed",
+    "uid": "demo_x_446",
+    "usage": {
+     "available_bytes": 26,
+     "sampled_at": "2026-05-09T16:00:00.000Z",
+     "stale": false,
+     "total_bytes": 12,
+     "used_bytes": 7,
+     "used_percent": 67
+    },
+    "vcpu": 21,
+    "zone_slug": "acme"
+   },
+   {
+    "actual_status": "failed",
+    "app_hostname": "app.acme.dev",
+    "app_name": "analytics",
+    "app_port": 9,
+    "app_url": "https://example.com",
+    "created_at": "2026-05-09T06:00:00.000Z",
+    "desired_status": "failed",
+    "desktop": false,
+    "disk_gib": 30,
+    "display_status": "failed",
+    "expires_at": "2026-05-09T04:00:00.000Z",
+    "guest_username": "ada",
+    "image_name": "media-cdn",
+    "image_slug": "acme",
+    "kind": "persistent",
+    "memory_mib": 25,
+    "name": "web-frontend",
+    "plan_slug": "acme",
+    "private_ip": "10.0.105.235",
+    "slug": "acme",
+    "ssh_keys": [
+     {
+      "created_at": "2026-05-08T19:00:00.000Z",
+      "fingerprint": "fingerprint",
+      "name": "web-frontend",
+      "uid": "demo_x_44w"
+     },
+     {
+      "created_at": "2026-05-08T15:00:00.000Z",
+      "fingerprint": "fingerprint",
+      "name": "auth-service",
+      "uid": "demo_x_450"
+     },
+     {
+      "created_at": "2026-05-08T11:00:00.000Z",
+      "fingerprint": "fingerprint",
+      "name": "analytics",
+      "uid": "demo_x_454"
+     }
+    ],
+    "status": "failed",
+    "uid": "demo_x_455",
+    "usage": {
+     "available_bytes": 31,
+     "sampled_at": "2026-05-08T05:00:00.000Z",
+     "stale": false,
+     "total_bytes": 12,
+     "used_bytes": 12,
+     "used_percent": 42
+    },
+    "vcpu": 26,
+    "zone_slug": "acme"
+   }
+  ],
+  "pagination": {
+   "page": 1,
+   "page_size": 1,
+   "total": 12,
+   "total_pages": 1
+  }
+ },
+ "/v1/vms/summary": {
+  "message": "All systems normal",
+  "success": false,
+  "data": {
+   "running_vms": 2,
+   "stopped_vms": 9,
+   "total_vms": 12
+  }
+ },
+ "/v1/vms/{uid}": {
+  "message": "All systems normal",
+  "success": false,
+  "data": {
+   "actual_status": "failed",
+   "app_hostname": "app.acme.dev",
+   "app_name": "web-frontend",
+   "app_port": 33,
+   "app_url": "https://example.com",
+   "created_at": "2026-05-09T14:00:00.000Z",
+   "desired_status": "failed",
+   "desktop": false,
+   "disk_gib": 14,
+   "display_status": "failed",
+   "expires_at": "2026-05-09T12:00:00.000Z",
+   "guest_username": "ada",
+   "image_name": "billing-worker",
+   "image_slug": "acme",
+   "kind": "persistent",
+   "memory_mib": 9,
+   "name": "auth-service",
+   "plan_slug": "acme",
+   "private_ip": "10.0.97.179",
+   "slug": "acme",
+   "ssh_keys": [
+    {
+     "created_at": "2026-05-09T03:00:00.000Z",
+     "fingerprint": "fingerprint",
+     "name": "auth-service",
+     "uid": "demo_x_44o"
+    },
+    {
+     "created_at": "2026-05-08T23:00:00.000Z",
+     "fingerprint": "fingerprint",
+     "name": "analytics",
+     "uid": "demo_x_44s"
+    },
+    {
+     "created_at": "2026-05-08T19:00:00.000Z",
+     "fingerprint": "fingerprint",
+     "name": "web-frontend",
+     "uid": "demo_x_44w"
+    }
+   ],
+   "status": "failed",
+   "uid": "demo_x_44x",
+   "usage": {
+    "available_bytes": 15,
+    "sampled_at": "2026-05-08T13:00:00.000Z",
+    "stale": false,
+    "total_bytes": 12,
+    "used_bytes": 36,
+    "used_percent": 58
+   },
+   "vcpu": 10,
+   "zone_slug": "acme"
+  }
+ },
+ "/v1/vms/{uid}/apps": {
+  "message": "All systems normal",
+  "success": false,
+  "data": [
+   {
+    "created_at": "2026-05-07T04:00:00.000Z",
+    "hostname": "app.acme.dev",
+    "last_failure": "last failure",
+    "name": "auth-service",
+    "port": 1,
+    "protocol": "http",
+    "slug": "acme",
+    "status": "failed",
+    "uid": "demo_x_462",
+    "url": "https://example.com",
+    "vm_uid": "demo_vm_464"
+   },
+   {
+    "created_at": "2026-05-06T19:00:00.000Z",
+    "hostname": "app.acme.dev",
+    "last_failure": "last failure",
+    "name": "billing-worker",
+    "port": 24,
+    "protocol": "http",
+    "slug": "acme",
+    "status": "failed",
+    "uid": "demo_x_46b",
+    "url": "https://example.com",
+    "vm_uid": "demo_vm_46d"
+   },
+   {
+    "created_at": "2026-05-06T10:00:00.000Z",
+    "hostname": "app.acme.dev",
+    "last_failure": "last failure",
+    "name": "auth-service",
+    "port": 7,
+    "protocol": "http",
+    "slug": "acme",
+    "status": "failed",
+    "uid": "demo_x_46k",
+    "url": "https://example.com",
+    "vm_uid": "demo_vm_46m"
+   }
+  ]
+ },
+ "/v1/vms/{uid}/domains": {
+  "message": "All systems normal",
+  "success": false,
+  "data": [
+   {
+    "created_at": "2026-05-03T07:00:00.000Z",
+    "domain_name": "app.acme.dev",
+    "last_error": "last error",
+    "status": "active",
+    "uid": "demo_x_48k",
+    "verification_txt": "verification txt",
+    "vm_app_uid": "demo_vm_app_48m",
+    "vm_uid": "demo_vm_48n"
+   },
+   {
+    "created_at": "2026-05-03T00:00:00.000Z",
+    "domain_name": "app.acme.dev",
+    "last_error": "last error",
+    "status": "active",
+    "uid": "demo_x_48r",
+    "verification_txt": "verification txt",
+    "vm_app_uid": "demo_vm_app_48t",
+    "vm_uid": "demo_vm_48u"
+   },
+   {
+    "created_at": "2026-05-02T17:00:00.000Z",
+    "domain_name": "app.acme.dev",
+    "last_error": "last error",
+    "status": "active",
+    "uid": "demo_x_48y",
+    "verification_txt": "verification txt",
+    "vm_app_uid": "demo_vm_app_490",
+    "vm_uid": "demo_vm_491"
+   }
+  ]
+ },
+ "/v1/vms/{uid}/firewall-policies": {
+  "message": "All systems normal",
+  "success": false,
+  "data": [
+   {
+    "attached_resources": [
+     {
+      "operation_id": "demo_operation_4bx",
+      "resource": {
+       "name": "media-cdn",
+       "slug": "acme",
+       "status": "status",
+       "uid": "demo_x_4c1"
+      },
+      "resource_type": "database",
+      "uid": "demo_x_4c2"
+     },
+     {
+      "operation_id": "demo_operation_4c3",
+      "resource": {
+       "name": "media-cdn",
+       "slug": "acme",
+       "status": "status",
+       "uid": "demo_x_4c7"
+      },
+      "resource_type": "database",
+      "uid": "demo_x_4c8"
+     },
+     {
+      "operation_id": "demo_operation_4c9",
+      "resource": {
+       "name": "media-cdn",
+       "slug": "acme",
+       "status": "status",
+       "uid": "demo_x_4cd"
+      },
+      "resource_type": "database",
+      "uid": "demo_x_4ce"
+     }
+    ],
+    "created_at": "2026-04-27T09:00:00.000Z",
+    "description": "10.0.132.174",
+    "is_default": false,
+    "name": "auth-service",
+    "rules": [
+     {
+      "action": "allow",
+      "cidr": "cidr",
+      "description": "10.0.135.195",
+      "direction": "inbound",
+      "is_default": false,
+      "operation_id": "demo_operation_4ck",
+      "port_end": 20,
+      "port_start": 27,
+      "protocol": "tcp",
+      "uid": "demo_x_4cn"
+     },
+     {
+      "action": "allow",
+      "cidr": "cidr",
+      "description": "10.0.141.237",
+      "direction": "inbound",
+      "is_default": false,
+      "operation_id": "demo_operation_4cq",
+      "port_end": 22,
+      "port_start": 29,
+      "protocol": "tcp",
+      "uid": "demo_x_4ct"
+     },
+     {
+      "action": "allow",
+      "cidr": "cidr",
+      "description": "10.0.147.29",
+      "direction": "inbound",
+      "is_default": false,
+      "operation_id": "demo_operation_4cw",
+      "port_end": 24,
+      "port_start": 31,
+      "protocol": "tcp",
+      "uid": "demo_x_4cz"
+     }
+    ],
+    "slug": "acme",
+    "uid": "demo_x_4d1",
+    "updated_at": "2026-04-26T10:00:00.000Z"
+   },
+   {
+    "attached_resources": [
+     {
+      "operation_id": "demo_operation_4d3",
+      "resource": {
+       "name": "media-cdn",
+       "slug": "acme",
+       "status": "status",
+       "uid": "demo_x_4d7"
+      },
+      "resource_type": "database",
+      "uid": "demo_x_4d8"
+     },
+     {
+      "operation_id": "demo_operation_4d9",
+      "resource": {
+       "name": "media-cdn",
+       "slug": "acme",
+       "status": "status",
+       "uid": "demo_x_4dd"
+      },
+      "resource_type": "database",
+      "uid": "demo_x_4de"
+     },
+     {
+      "operation_id": "demo_operation_4df",
+      "resource": {
+       "name": "media-cdn",
+       "slug": "acme",
+       "status": "status",
+       "uid": "demo_x_4dj"
+      },
+      "resource_type": "database",
+      "uid": "demo_x_4dk"
+     }
+    ],
+    "created_at": "2026-04-25T15:00:00.000Z",
+    "description": "10.0.174.218",
+    "is_default": false,
+    "name": "auth-service",
+    "rules": [
+     {
+      "action": "allow",
+      "cidr": "cidr",
+      "description": "10.0.177.239",
+      "direction": "inbound",
+      "is_default": false,
+      "operation_id": "demo_operation_4dq",
+      "port_end": 34,
+      "port_start": 1,
+      "protocol": "tcp",
+      "uid": "demo_x_4dt"
+     },
+     {
+      "action": "allow",
+      "cidr": "cidr",
+      "description": "10.0.183.31",
+      "direction": "inbound",
+      "is_default": false,
+      "operation_id": "demo_operation_4dw",
+      "port_end": 36,
+      "port_start": 3,
+      "protocol": "tcp",
+      "uid": "demo_x_4dz"
+     },
+     {
+      "action": "allow",
+      "cidr": "cidr",
+      "description": "10.0.189.73",
+      "direction": "inbound",
+      "is_default": false,
+      "operation_id": "demo_operation_4e2",
+      "port_end": 38,
+      "port_start": 5,
+      "protocol": "tcp",
+      "uid": "demo_x_4e5"
+     }
+    ],
+    "slug": "acme",
+    "uid": "demo_x_4e7",
+    "updated_at": "2026-04-24T16:00:00.000Z"
+   },
+   {
+    "attached_resources": [
+     {
+      "operation_id": "demo_operation_4e9",
+      "resource": {
+       "name": "media-cdn",
+       "slug": "acme",
+       "status": "status",
+       "uid": "demo_x_4ed"
+      },
+      "resource_type": "database",
+      "uid": "demo_x_4ee"
+     },
+     {
+      "operation_id": "demo_operation_4ef",
+      "resource": {
+       "name": "media-cdn",
+       "slug": "acme",
+       "status": "status",
+       "uid": "demo_x_4ej"
+      },
+      "resource_type": "database",
+      "uid": "demo_x_4ek"
+     },
+     {
+      "operation_id": "demo_operation_4el",
+      "resource": {
+       "name": "media-cdn",
+       "slug": "acme",
+       "status": "status",
+       "uid": "demo_x_4ep"
+      },
+      "resource_type": "database",
+      "uid": "demo_x_4eq"
+     }
+    ],
+    "created_at": "2026-04-23T21:00:00.000Z",
+    "description": "10.0.216.12",
+    "is_default": false,
+    "name": "auth-service",
+    "rules": [
+     {
+      "action": "allow",
+      "cidr": "cidr",
+      "description": "10.0.219.33",
+      "direction": "inbound",
+      "is_default": false,
+      "operation_id": "demo_operation_4ew",
+      "port_end": 8,
+      "port_start": 15,
+      "protocol": "tcp",
+      "uid": "demo_x_4ez"
+     },
+     {
+      "action": "allow",
+      "cidr": "cidr",
+      "description": "10.0.225.75",
+      "direction": "inbound",
+      "is_default": false,
+      "operation_id": "demo_operation_4f2",
+      "port_end": 10,
+      "port_start": 17,
+      "protocol": "tcp",
+      "uid": "demo_x_4f5"
+     },
+     {
+      "action": "allow",
+      "cidr": "cidr",
+      "description": "10.0.231.117",
+      "direction": "inbound",
+      "is_default": false,
+      "operation_id": "demo_operation_4f8",
+      "port_end": 12,
+      "port_start": 19,
+      "protocol": "tcp",
+      "uid": "demo_x_4fb"
+     }
+    ],
+    "slug": "acme",
+    "uid": "demo_x_4fd",
+    "updated_at": "2026-04-22T22:00:00.000Z"
+   }
+  ]
+ },
+ "/v1/vms/{uid}/metrics/current": {
+  "message": "All systems normal",
+  "success": false,
+  "data": {
+   "available": false,
+   "cpu_percent": 72,
+   "disk_percent": 25,
+   "memory_percent": 38,
+   "network_rx_bytes": 10,
+   "network_tx_bytes": 17,
+   "sampled_at": "2026-04-26T15:00:00.000Z",
+   "stale": false,
+   "unavailable_reason": "All systems normal",
+   "vm_uid": "demo_vm_4cz"
+  }
+ },
+ "/v1/vms/{uid}/metrics/history": {
+  "message": "All systems normal",
+  "success": false,
+  "data": {
+   "available": false,
+   "latest": {
+    "cpu_percent": 38,
+    "disk_percent": 51,
+    "memory_percent": 64,
+    "network_rx_bytes": 4,
+    "network_tx_bytes": 11,
+    "timestamp": "2026-04-24T01:00:00.000Z"
+   },
+   "points": [
+    {
+     "cpu_percent": 56,
+     "disk_percent": 69,
+     "memory_percent": 22,
+     "network_rx_bytes": 6,
+     "network_tx_bytes": 13,
+     "timestamp": "2026-04-23T19:00:00.000Z"
+    },
+    {
+     "cpu_percent": 74,
+     "disk_percent": 27,
+     "memory_percent": 40,
+     "network_rx_bytes": 8,
+     "network_tx_bytes": 15,
+     "timestamp": "2026-04-23T13:00:00.000Z"
+    },
+    {
+     "cpu_percent": 32,
+     "disk_percent": 45,
+     "memory_percent": 58,
+     "network_rx_bytes": 10,
+     "network_tx_bytes": 17,
+     "timestamp": "2026-04-23T07:00:00.000Z"
+    }
+   ],
+   "range": "24h",
+   "stale": false,
+   "step_seconds": 31,
+   "unavailable_reason": "All systems normal",
+   "vm_uid": "demo_vm_4f8"
+  }
+ },
+ "/v1/vms/{uid}/snapshots": {
+  "message": "All systems normal",
+  "success": false,
+  "data": [
+   {
+    "consumed_bytes": 34,
+    "created_at": "2026-04-20T08:00:00.000Z",
+    "detached": false,
+    "name": "auth-service",
+    "slug": "acme",
+    "source_vm_name": "web-frontend",
+    "status": "failed",
+    "uid": "demo_x_4h8",
+    "updated_at": "2026-04-20T03:00:00.000Z",
+    "vm_uid": "demo_vm_4ha"
+   },
+   {
+    "consumed_bytes": 10,
+    "created_at": "2026-04-20T00:00:00.000Z",
+    "detached": false,
+    "name": "web-frontend",
+    "slug": "acme",
+    "source_vm_name": "analytics",
+    "status": "failed",
+    "uid": "demo_x_4hg",
+    "updated_at": "2026-04-19T19:00:00.000Z",
+    "vm_uid": "demo_vm_4hi"
+   },
+   {
+    "consumed_bytes": 26,
+    "created_at": "2026-04-19T16:00:00.000Z",
+    "detached": false,
+    "name": "analytics",
+    "slug": "acme",
+    "source_vm_name": "auth-service",
+    "status": "failed",
+    "uid": "demo_x_4ho",
+    "updated_at": "2026-04-19T11:00:00.000Z",
+    "vm_uid": "demo_vm_4hq"
+   }
+  ]
+ },
+ "/v1/volumes": {
+  "message": "All systems normal",
+  "success": false,
+  "data": [
+   {
+    "attached_at": "2026-04-12T15:00:00.000Z",
+    "created_at": "2026-04-12T14:00:00.000Z",
+    "description": "10.0.237.159",
+    "detached_at": "2026-04-12T12:00:00.000Z",
+    "device_name": "web-frontend",
+    "filesystem": "ext4",
+    "formatted": false,
+    "last_failure": "last failure",
+    "mount_path": "mount path",
+    "name": "media-cdn",
+    "size_gib": 32,
+    "slug": "acme",
+    "status": "failed",
+    "uid": "demo_x_4mj",
+    "usage": {
+     "available_bytes": 13,
+     "sampled_at": "2026-04-12T03:00:00.000Z",
+     "stale": false,
+     "total_bytes": 12,
+     "used_bytes": 34,
+     "used_percent": 20
+    },
+    "vm_name": "web-frontend",
+    "vm_uid": "demo_vm_4mq",
+    "zone_slug": "acme"
+   },
+   {
+    "attached_at": "2026-04-11T20:00:00.000Z",
+    "created_at": "2026-04-11T19:00:00.000Z",
+    "description": "10.0.6.42",
+    "detached_at": "2026-04-11T17:00:00.000Z",
+    "device_name": "billing-worker",
+    "filesystem": "ext4",
+    "formatted": false,
+    "last_failure": "last failure",
+    "mount_path": "mount path",
+    "name": "auth-service",
+    "size_gib": 5,
+    "slug": "acme",
+    "status": "failed",
+    "uid": "demo_x_4n2",
+    "usage": {
+     "available_bytes": 26,
+     "sampled_at": "2026-04-11T08:00:00.000Z",
+     "stale": false,
+     "total_bytes": 12,
+     "used_bytes": 7,
+     "used_percent": 27
+    },
+    "vm_name": "billing-worker",
+    "vm_uid": "demo_vm_4n9",
+    "zone_slug": "acme"
+   },
+   {
+    "attached_at": "2026-04-11T01:00:00.000Z",
+    "created_at": "2026-04-11T00:00:00.000Z",
+    "description": "10.0.25.175",
+    "detached_at": "2026-04-10T22:00:00.000Z",
+    "device_name": "analytics",
+    "filesystem": "ext4",
+    "formatted": false,
+    "last_failure": "last failure",
+    "mount_path": "mount path",
+    "name": "api-gateway",
+    "size_gib": 18,
+    "slug": "acme",
+    "status": "failed",
+    "uid": "demo_x_4nl",
+    "usage": {
+     "available_bytes": 39,
+     "sampled_at": "2026-04-10T13:00:00.000Z",
+     "stale": false,
+     "total_bytes": 12,
+     "used_bytes": 20,
+     "used_percent": 34
+    },
+    "vm_name": "analytics",
+    "vm_uid": "demo_vm_4ns",
+    "zone_slug": "acme"
+   }
+  ],
+  "pagination": {
+   "page": 1,
+   "page_size": 1,
+   "total": 12,
+   "total_pages": 1
+  }
+ },
+ "/v1/volumes/summary": {
+  "message": "All systems normal",
+  "success": false,
+  "data": {
+   "available_storage_bytes": 33,
+   "total_storage_bytes": 12,
+   "total_used_percent": 74,
+   "total_volumes": 12,
+   "used_storage_bytes": 21
+  }
+ },
+ "/v1/volumes/{uid}": {
+  "message": "All systems normal",
+  "success": false,
+  "data": {
+   "attached_at": "2026-04-10T01:00:00.000Z",
+   "created_at": "2026-04-10T00:00:00.000Z",
+   "description": "10.0.49.93",
+   "detached_at": "2026-04-09T22:00:00.000Z",
+   "device_name": "analytics",
+   "filesystem": "ext4",
+   "formatted": false,
+   "last_failure": "last failure",
+   "mount_path": "mount path",
+   "name": "api-gateway",
+   "size_gib": 26,
+   "slug": "acme",
+   "status": "failed",
+   "uid": "demo_x_4o9",
+   "usage": {
+    "available_bytes": 7,
+    "sampled_at": "2026-04-09T13:00:00.000Z",
+    "stale": false,
+    "total_bytes": 12,
+    "used_bytes": 28,
+    "used_percent": 46
+   },
+   "vm_name": "analytics",
+   "vm_uid": "demo_vm_4og",
+   "zone_slug": "acme"
+  }
+ },
+ "/v1/vpcs/default": {
+  "message": "All systems normal",
+  "success": false,
+  "data": {
+   "cidr": "cidr",
+   "description": "10.0.141.237",
+   "name": "media-cdn",
+   "slug": "acme"
+  }
+ },
+ "/v1/wallet": {
+  "message": "All systems normal",
+  "success": false,
+  "data": {
+   "balance_cents": 38,
+   "currency": "USD",
+   "display_balance_minor": 12,
+   "display_currency": "USD",
+   "exchange_rate": 19,
+   "payments_sandbox": false
+  }
+ },
+ "/v1/wallet/cards": {
+  "message": "All systems normal",
+  "success": false,
+  "data": [
+   {
+    "bank": "bank",
+    "card_type": "card type",
+    "created_at": "2026-04-03T12:00:00.000Z",
+    "exp_month": "exp month",
+    "exp_year": "exp year",
+    "is_default": false,
+    "last4": "last4",
+    "provider": "provider",
+    "uid": "demo_x_4sh"
+   },
+   {
+    "bank": "bank",
+    "card_type": "card type",
+    "created_at": "2026-04-03T04:00:00.000Z",
+    "exp_month": "exp month",
+    "exp_year": "exp year",
+    "is_default": false,
+    "last4": "last4",
+    "provider": "provider",
+    "uid": "demo_x_4sp"
+   },
+   {
+    "bank": "bank",
+    "card_type": "card type",
+    "created_at": "2026-04-02T20:00:00.000Z",
+    "exp_month": "exp month",
+    "exp_year": "exp year",
+    "is_default": false,
+    "last4": "last4",
+    "provider": "provider",
+    "uid": "demo_x_4sx"
+   }
+  ]
+ },
+ "/v1/wallet/entries": {
+  "message": "All systems normal",
+  "success": false,
+  "data": [
+   {
+    "amount_cents": 26,
+    "balance_after_cents": 33,
+    "balance_before_cents": 40,
+    "charged_amount": 7,
+    "charged_currency": "USD",
+    "created_at": "2026-03-30T13:00:00.000Z",
+    "currency": "USD",
+    "provider": "provider",
+    "reason": "All systems normal",
+    "type": "credit",
+    "uid": "demo_x_4v3"
+   },
+   {
+    "amount_cents": 9,
+    "balance_after_cents": 16,
+    "balance_before_cents": 23,
+    "charged_amount": 30,
+    "charged_currency": "USD",
+    "created_at": "2026-03-30T04:00:00.000Z",
+    "currency": "USD",
+    "provider": "provider",
+    "reason": "All systems normal",
+    "type": "credit",
+    "uid": "demo_x_4vc"
+   },
+   {
+    "amount_cents": 32,
+    "balance_after_cents": 39,
+    "balance_before_cents": 6,
+    "charged_amount": 13,
+    "charged_currency": "USD",
+    "created_at": "2026-03-29T19:00:00.000Z",
+    "currency": "USD",
+    "provider": "provider",
+    "reason": "All systems normal",
+    "type": "credit",
+    "uid": "demo_x_4vl"
+   }
+  ]
+ },
+ "/v1/wallet/transactions": {
+  "message": "All systems normal",
+  "success": false,
+  "data": [
+   {
+    "card_last4": "card last4",
+    "channel": "channel",
+    "charge_currency": "USD",
+    "charge_minor": 1,
+    "created_at": "2026-03-27T23:00:00.000Z",
+    "exchange_rate": 15,
+    "fee_minor": 22,
+    "paid_at": "2026-03-27T20:00:00.000Z",
+    "provider": "provider",
+    "purpose": "wallet_topup",
+    "reference": "reference",
+    "status": "failed",
+    "uid": "demo_x_4wv",
+    "usd_cents": 17
+   },
+   {
+    "card_last4": "card last4",
+    "channel": "channel",
+    "charge_currency": "USD",
+    "charge_minor": 5,
+    "created_at": "2026-03-27T11:00:00.000Z",
+    "exchange_rate": 19,
+    "fee_minor": 26,
+    "paid_at": "2026-03-27T08:00:00.000Z",
+    "provider": "provider",
+    "purpose": "wallet_topup",
+    "reference": "reference",
+    "status": "failed",
+    "uid": "demo_x_4x7",
+    "usd_cents": 21
+   },
+   {
+    "card_last4": "card last4",
+    "channel": "channel",
+    "charge_currency": "USD",
+    "charge_minor": 9,
+    "created_at": "2026-03-26T23:00:00.000Z",
+    "exchange_rate": 23,
+    "fee_minor": 30,
+    "paid_at": "2026-03-26T20:00:00.000Z",
+    "provider": "provider",
+    "purpose": "wallet_topup",
+    "reference": "reference",
+    "status": "failed",
+    "uid": "demo_x_4xj",
+    "usd_cents": 25
+   }
+  ]
+ },
+ "/v1/workspace-invitations/{token}": {
+  "message": "All systems normal",
+  "success": false,
+  "data": {
+   "email": "ada@example.com",
+   "expires_at": "2026-03-26T19:00:00.000Z",
+   "invited_by": {
+    "display_name": "Ada Obi",
+    "uid": "demo_x_4xj",
+    "username": "ada"
+   },
+   "role": "billing",
+   "status": "pending",
+   "uid": "demo_x_4xl",
+   "workspace": {
+    "description": "10.0.144.8",
+    "is_default": false,
+    "member_count": 12,
+    "name": "api-gateway",
+    "permissions": [
+     "workspace.read",
+     "workspace.read",
+     "workspace.read"
+    ],
+    "role": "billing",
+    "slug": "acme",
+    "uid": "demo_x_4xq"
+   }
+  }
+ },
+ "/v1/workspace-invitations/{token}/lookup": {
+  "message": "All systems normal",
+  "success": false,
+  "data": {
+   "account_exists": false,
+   "email": "ada@example.com",
+   "expires_at": "2026-03-24T05:00:00.000Z",
+   "invited_by": "invited by",
+   "role": "billing",
+   "status": "revoked",
+   "workspace_name": "analytics"
+  }
+ },
+ "/v1/workspaces": {
+  "message": "All systems normal",
+  "success": false,
+  "data": [
+   {
+    "created_at": "2026-03-22T23:00:00.000Z",
+    "description": "10.0.232.124",
+    "is_default": false,
+    "member_count": 12,
+    "name": "media-cdn",
+    "permissions": [
+     "workspace.read",
+     "workspace.read",
+     "workspace.read"
+    ],
+    "role": "billing",
+    "slug": "acme",
+    "uid": "demo_x_506",
+    "updated_at": "2026-03-22T17:00:00.000Z",
+    "vm_exec_enabled": false
+   },
+   {
+    "created_at": "2026-03-22T16:00:00.000Z",
+    "description": "10.0.239.173",
+    "is_default": false,
+    "member_count": 12,
+    "name": "auth-service",
+    "permissions": [
+     "workspace.read",
+     "workspace.read",
+     "workspace.read"
+    ],
+    "role": "billing",
+    "slug": "acme",
+    "uid": "demo_x_50d",
+    "updated_at": "2026-03-22T10:00:00.000Z",
+    "vm_exec_enabled": false
+   },
+   {
+    "created_at": "2026-03-22T09:00:00.000Z",
+    "description": "10.0.246.222",
+    "is_default": false,
+    "member_count": 12,
+    "name": "api-gateway",
+    "permissions": [
+     "workspace.read",
+     "workspace.read",
+     "workspace.read"
+    ],
+    "role": "billing",
+    "slug": "acme",
+    "uid": "demo_x_50k",
+    "updated_at": "2026-03-22T03:00:00.000Z",
+    "vm_exec_enabled": false
+   }
+  ],
+  "pagination": {
+   "page": 1,
+   "page_size": 1,
+   "total": 12,
+   "total_pages": 1
+  }
+ },
+ "/v1/workspaces/{workspace_uid}/billing": {
+  "message": "All systems normal",
+  "success": false,
+  "data": {
+   "account_wide_costs_excluded": false,
+   "payer": {
+    "billing_status": "active",
+    "can_create_paid_resources": true,
+    "card_exp_month": "card exp month",
+    "card_exp_year": "card exp year",
+    "card_last4": "card last4",
+    "card_type": "card type",
+    "email": "ada@example.com",
+    "name": "billing-worker"
+   },
+   "summary": {
+    "breakdown": [
+     {
+      "amount_cents": 4,
+      "amount_micros": 11,
+      "currency": "USD",
+      "metric": "metric",
+      "quantity": 32,
+      "resource_count": 12,
+      "resource_type": "resource type",
+      "resources": [
+       {
+        "amount_micros": null,
+        "last_period_end": null,
+        "plan_slug": null,
+        "quantity": null,
+        "resource_name": null,
+        "resource_uid": null,
+        "still_active": null
+       },
+       {
+        "amount_micros": null,
+        "last_period_end": null,
+        "plan_slug": null,
+        "quantity": null,
+        "resource_name": null,
+        "resource_uid": null,
+        "still_active": null
+       },
+       {
+        "amount_micros": null,
+        "last_period_end": null,
+        "plan_slug": null,
+        "quantity": null,
+        "resource_name": null,
+        "resource_uid": null,
+        "still_active": null
+       }
+      ],
+      "unit": "unit",
+      "usage_record_count": 61
+     },
+     {
+      "amount_cents": 27,
+      "amount_micros": 34,
+      "currency": "USD",
+      "metric": "metric",
+      "quantity": 15,
+      "resource_count": 12,
+      "resource_type": "resource type",
+      "resources": [
+       {
+        "amount_micros": null,
+        "last_period_end": null,
+        "plan_slug": null,
+        "quantity": null,
+        "resource_name": null,
+        "resource_uid": null,
+        "still_active": null
+       },
+       {
+        "amount_micros": null,
+        "last_period_end": null,
+        "plan_slug": null,
+        "quantity": null,
+        "resource_name": null,
+        "resource_uid": null,
+        "still_active": null
+       },
+       {
+        "amount_micros": null,
+        "last_period_end": null,
+        "plan_slug": null,
+        "quantity": null,
+        "resource_name": null,
+        "resource_uid": null,
+        "still_active": null
+       }
+      ],
+      "unit": "unit",
+      "usage_record_count": 58
+     },
+     {
+      "amount_cents": 10,
+      "amount_micros": 17,
+      "currency": "USD",
+      "metric": "metric",
+      "quantity": 38,
+      "resource_count": 12,
+      "resource_type": "resource type",
+      "resources": [
+       {
+        "amount_micros": null,
+        "last_period_end": null,
+        "plan_slug": null,
+        "quantity": null,
+        "resource_name": null,
+        "resource_uid": null,
+        "still_active": null
+       },
+       {
+        "amount_micros": null,
+        "last_period_end": null,
+        "plan_slug": null,
+        "quantity": null,
+        "resource_name": null,
+        "resource_uid": null,
+        "still_active": null
+       },
+       {
+        "amount_micros": null,
+        "last_period_end": null,
+        "plan_slug": null,
+        "quantity": null,
+        "resource_name": null,
+        "resource_uid": null,
+        "still_active": null
+       }
+      ],
+      "unit": "unit",
+      "usage_record_count": 55
+     }
+    ],
+    "currency": "USD",
+    "current_cycle": {
+     "ends_at": "2026-03-18T23:00:00.000Z",
+     "mode": "calendar_month",
+     "starts_at": "2026-03-18T22:00:00.000Z"
+    },
+    "current_hourly_amount_micros": 14,
+    "current_monthly_amount_cents": 21,
+    "current_resource_count": 12,
+    "current_resources": [
+     {
+      "currency": "USD",
+      "cycle_runtime_hours": 2,
+      "hourly_amount_micros": 9,
+      "monthly_amount_cents": 16,
+      "plan_name": "media-cdn",
+      "plan_slug": "acme",
+      "resource_count": 12,
+      "resource_type": "resource type",
+      "resources": [
+       {
+        "billing_started_at": null,
+        "cycle_amount_micros": null,
+        "cycle_runtime_hours": null,
+        "free_allowance": null,
+        "hourly_amount_micros": null,
+        "monthly_amount_cents": null,
+        "resource_name": null,
+        "resource_uid": null,
+        "status": null,
+        "storage_bytes": null
+       },
+       {
+        "billing_started_at": null,
+        "cycle_amount_micros": null,
+        "cycle_runtime_hours": null,
+        "free_allowance": null,
+        "hourly_amount_micros": null,
+        "monthly_amount_cents": null,
+        "resource_name": null,
+        "resource_uid": null,
+        "status": null,
+        "storage_bytes": null
+       },
+       {
+        "billing_started_at": null,
+        "cycle_amount_micros": null,
+        "cycle_runtime_hours": null,
+        "free_allowance": null,
+        "hourly_amount_micros": null,
+        "monthly_amount_cents": null,
+        "resource_name": null,
+        "resource_uid": null,
+        "status": null,
+        "storage_bytes": null
+       }
+      ]
+     },
+     {
+      "currency": "USD",
+      "cycle_runtime_hours": 18,
+      "hourly_amount_micros": 25,
+      "monthly_amount_cents": 32,
+      "plan_name": "api-gateway",
+      "plan_slug": "acme",
+      "resource_count": 12,
+      "resource_type": "resource type",
+      "resources": [
+       {
+        "billing_started_at": null,
+        "cycle_amount_micros": null,
+        "cycle_runtime_hours": null,
+        "free_allowance": null,
+        "hourly_amount_micros": null,
+        "monthly_amount_cents": null,
+        "resource_name": null,
+        "resource_uid": null,
+        "status": null,
+        "storage_bytes": null
+       },
+       {
+        "billing_started_at": null,
+        "cycle_amount_micros": null,
+        "cycle_runtime_hours": null,
+        "free_allowance": null,
+        "hourly_amount_micros": null,
+        "monthly_amount_cents": null,
+        "resource_name": null,
+        "resource_uid": null,
+        "status": null,
+        "storage_bytes": null
+       },
+       {
+        "billing_started_at": null,
+        "cycle_amount_micros": null,
+        "cycle_runtime_hours": null,
+        "free_allowance": null,
+        "hourly_amount_micros": null,
+        "monthly_amount_cents": null,
+        "resource_name": null,
+        "resource_uid": null,
+        "status": null,
+        "storage_bytes": null
+       }
+      ]
+     },
+     {
+      "currency": "USD",
+      "cycle_runtime_hours": 34,
+      "hourly_amount_micros": 1,
+      "monthly_amount_cents": 8,
+      "plan_name": "billing-worker",
+      "plan_slug": "acme",
+      "resource_count": 12,
+      "resource_type": "resource type",
+      "resources": [
+       {
+        "billing_started_at": null,
+        "cycle_amount_micros": null,
+        "cycle_runtime_hours": null,
+        "free_allowance": null,
+        "hourly_amount_micros": null,
+        "monthly_amount_cents": null,
+        "resource_name": null,
+        "resource_uid": null,
+        "status": null,
+        "storage_bytes": null
+       },
+       {
+        "billing_started_at": null,
+        "cycle_amount_micros": null,
+        "cycle_runtime_hours": null,
+        "free_allowance": null,
+        "hourly_amount_micros": null,
+        "monthly_amount_cents": null,
+        "resource_name": null,
+        "resource_uid": null,
+        "status": null,
+        "storage_bytes": null
+       },
+       {
+        "billing_started_at": null,
+        "cycle_amount_micros": null,
+        "cycle_runtime_hours": null,
+        "free_allowance": null,
+        "hourly_amount_micros": null,
+        "monthly_amount_cents": null,
+        "resource_name": null,
+        "resource_uid": null,
+        "status": null,
+        "storage_bytes": null
+       }
+      ]
+     }
+    ],
+    "display_currency": "USD",
+    "exchange_rate": 3,
+    "free_allowances": [
+     {
+      "included": 10,
+      "plan_name": "billing-worker",
+      "plan_slug": "acme",
+      "remaining": 31,
+      "resource_type": "resource type",
+      "used": 5
+     },
+     {
+      "included": 12,
+      "plan_name": "billing-worker",
+      "plan_slug": "acme",
+      "remaining": 33,
+      "resource_type": "resource type",
+      "used": 7
+     },
+     {
+      "included": 14,
+      "plan_name": "billing-worker",
+      "plan_slug": "acme",
+      "remaining": 35,
+      "resource_type": "resource type",
+      "used": 9
+     }
+    ],
+    "resource_count": 12,
+    "total_amount_cents": 12,
+    "total_amount_micros": 12,
+    "usage_quantity": 24,
+    "usage_record_count": 37
+   }
+  }
+ },
+ "/v1/workspaces/{workspace_uid}/billing/cards": {
+  "message": "All systems normal",
+  "success": false,
+  "data": [
+   {
+    "bank": "bank",
+    "card_type": "card type",
+    "created_at": "2026-03-19T00:00:00.000Z",
+    "exp_month": "exp month",
+    "exp_year": "exp year",
+    "is_default": false,
+    "last4": "last4",
+    "provider": "provider",
+    "uid": "demo_x_52t"
+   },
+   {
+    "bank": "bank",
+    "card_type": "card type",
+    "created_at": "2026-03-18T16:00:00.000Z",
+    "exp_month": "exp month",
+    "exp_year": "exp year",
+    "is_default": false,
+    "last4": "last4",
+    "provider": "provider",
+    "uid": "demo_x_531"
+   },
+   {
+    "bank": "bank",
+    "card_type": "card type",
+    "created_at": "2026-03-18T08:00:00.000Z",
+    "exp_month": "exp month",
+    "exp_year": "exp year",
+    "is_default": false,
+    "last4": "last4",
+    "provider": "provider",
+    "uid": "demo_x_539"
+   }
+  ]
+ },
+ "/v1/workspaces/{workspace_uid}/billing/usage/daily": {
+  "message": "All systems normal",
+  "success": false,
+  "data": {
+   "currency": "USD",
+   "cycle": {
+    "ends_at": "2026-03-15T04:00:00.000Z",
+    "mode": "mode",
+    "starts_at": "2026-03-15T02:00:00.000Z"
+   },
+   "days": [
+    {
+     "amount_cents": 18,
+     "amount_micros": 25,
+     "by_resource_type": {
+      "by_resource_type_a": {
+       "amount_cents": 32,
+       "amount_micros": 39
+      }
+     },
+     "date": "2026-03-14T21:00:00.000Z"
+    },
+    {
+     "amount_cents": 13,
+     "amount_micros": 20,
+     "by_resource_type": {
+      "by_resource_type_a": {
+       "amount_cents": 27,
+       "amount_micros": 34
+      }
+     },
+     "date": "2026-03-14T16:00:00.000Z"
+    },
+    {
+     "amount_cents": 8,
+     "amount_micros": 15,
+     "by_resource_type": {
+      "by_resource_type_a": {
+       "amount_cents": 22,
+       "amount_micros": 29
+      }
+     },
+     "date": "2026-03-14T11:00:00.000Z"
+    }
+   ],
+   "display_currency": "USD",
+   "exchange_rate": 3,
+   "timezone": "timezone",
+   "total_amount_cents": 12,
+   "total_amount_micros": 12
+  }
+ },
+ "/v1/workspaces/{workspace_uid}/billing/wallet": {
+  "message": "All systems normal",
+  "success": false,
+  "data": {
+   "balance_cents": 7,
+   "currency": "USD",
+   "display_balance_minor": 21,
+   "display_currency": "USD",
+   "exchange_rate": 28,
+   "payments_sandbox": false
+  }
+ },
+ "/v1/workspaces/{workspace_uid}/invitations": {
+  "message": "All systems normal",
+  "success": false,
+  "data": [
+   {
+    "created_at": "2026-03-12T15:00:00.000Z",
+    "email": "ada@example.com",
+    "expires_at": "2026-03-12T13:00:00.000Z",
+    "invited_by": {
+     "display_name": "Ada Obi",
+     "uid": "demo_x_571",
+     "username": "ada"
+    },
+    "role": "billing",
+    "status": "revoked",
+    "uid": "demo_x_573"
+   },
+   {
+    "created_at": "2026-03-12T08:00:00.000Z",
+    "email": "ada@example.com",
+    "expires_at": "2026-03-12T06:00:00.000Z",
+    "invited_by": {
+     "display_name": "Ada Obi",
+     "uid": "demo_x_578",
+     "username": "ada"
+    },
+    "role": "billing",
+    "status": "revoked",
+    "uid": "demo_x_57a"
+   },
+   {
+    "created_at": "2026-03-12T01:00:00.000Z",
+    "email": "ada@example.com",
+    "expires_at": "2026-03-11T23:00:00.000Z",
+    "invited_by": {
+     "display_name": "Ada Obi",
+     "uid": "demo_x_57f",
+     "username": "ada"
+    },
+    "role": "billing",
+    "status": "revoked",
+    "uid": "demo_x_57h"
+   }
+  ]
+ },
+ "/v1/workspaces/{workspace_uid}/members": {
+  "message": "All systems normal",
+  "success": false,
+  "data": [
+   {
+    "avatar_url": "https://example.com",
+    "display_name": "Ada Obi",
+    "email": "ada@example.com",
+    "invited_by": {
+     "display_name": "Ada Obi",
+     "uid": "demo_x_5ah",
+     "username": "ada"
+    },
+    "is_current_user": false,
+    "joined_at": "2026-03-07T05:00:00.000Z",
+    "permissions": [
+     "workspace.read",
+     "workspace.read",
+     "workspace.read"
+    ],
+    "role": "billing",
+    "status": "active",
+    "uid": "demo_x_5ak",
+    "user_uid": "demo_user_5al",
+    "username": "ada"
+   },
+   {
+    "avatar_url": "https://example.com",
+    "display_name": "Ada Obi",
+    "email": "ada@example.com",
+    "invited_by": {
+     "display_name": "Ada Obi",
+     "uid": "demo_x_5ar",
+     "username": "ada"
+    },
+    "is_current_user": false,
+    "joined_at": "2026-03-06T19:00:00.000Z",
+    "permissions": [
+     "workspace.read",
+     "workspace.read",
+     "workspace.read"
+    ],
+    "role": "billing",
+    "status": "active",
+    "uid": "demo_x_5au",
+    "user_uid": "demo_user_5av",
+    "username": "ada"
+   },
+   {
+    "avatar_url": "https://example.com",
+    "display_name": "Ada Obi",
+    "email": "ada@example.com",
+    "invited_by": {
+     "display_name": "Ada Obi",
+     "uid": "demo_x_5b1",
+     "username": "ada"
+    },
+    "is_current_user": false,
+    "joined_at": "2026-03-06T09:00:00.000Z",
+    "permissions": [
+     "workspace.read",
+     "workspace.read",
+     "workspace.read"
+    ],
+    "role": "billing",
+    "status": "active",
+    "uid": "demo_x_5b4",
+    "user_uid": "demo_user_5b5",
+    "username": "ada"
+   }
+  ]
+ },
+ "/v1/workspaces/{workspace_uid}/notifications": {
+  "message": "All systems normal",
+  "success": false,
+  "data": {
+   "webhook_configured": false
+  }
+ },
+ "/v1/workspaces/{workspace_uid}/settings": {
+  "message": "All systems normal",
+  "success": false,
+  "data": {
+   "vm_exec_enabled": false
+  }
+ },
+ "/v1/zones": {
+  "message": "All systems normal",
+  "success": false,
+  "data": [
+   {
+    "default": false,
+    "description": "10.0.227.89",
+    "name": "api-gateway",
+    "slug": "acme",
+    "status": "status"
+   },
+   {
+    "default": false,
+    "description": "10.0.231.117",
+    "name": "media-cdn",
+    "slug": "acme",
+    "status": "status"
+   },
+   {
+    "default": false,
+    "description": "10.0.235.145",
+    "name": "billing-worker",
+    "slug": "acme",
+    "status": "status"
+   }
+  ]
+ }
+}

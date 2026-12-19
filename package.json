@@ -1,0 +1,25 @@
+{
+  "name": "rumpty-dashboard-teaser",
+  "private": true,
+  "description": "Launch teaser for the Rumpty Cloud dashboard, made with Remotion from real dashboard captures with dummy data.",
+  "scripts": {
+    "studio": "remotion studio src/index.ts",
+    "render": "remotion render src/index.ts Teaser out/rumpty-dashboard-teaser.mp4",
+    "still": "remotion still src/index.ts Teaser out/still.png",
+    "capture:fakes": "node capture/gen.cjs",
+    "capture:stills": "node capture/assets.mjs",
+    "capture:flows": "node capture/flows.mjs",
+    "capture:playground": "node capture/playground.mjs"
+  },
+  "dependencies": {
+    "@remotion/cli": "^4.0.550",
+    "@types/react": "^19.3.4",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "remotion": "^4.0.550",
+    "typescript": "^7.1.2"
+  },
+  "devDependencies": {
+    "playwright-core": "^1.63.0"
+  }
+}
