@@ -49,6 +49,7 @@ overrides['/v1/dashboard'] = (b, url) => {
     action_queue: [
       { scope: 'data', title: 'Resize db-primary before the weekend', detail: 'Memory has been above 85% for 3 days', href: '/w/northwind/databases', tone: 'orange' },
       { scope: 'deploy', title: 'Promote web-frontend to production', detail: 'Preview build passed all checks', href: '/w/northwind/deployments', tone: 'cyan' },
+      { scope: 'compute', title: 'Restart or remove staging-web', detail: 'Stopped VMs are not serving traffic', href: '/w/northwind/vms', tone: 'orange' },
     ],
     operations: [],
     overview: { active_deployments: 9, asset_storage_used_gib: 312, ready_buckets: 5, ready_databases: 3, running_vms: 21, stopped_vms: 2, storage_allocated_gib: 1200, storage_used_gib: 684, total_buckets: 5, total_databases: 3, total_deployments: 9, total_vms: 23, total_volumes: 8, usage_due_cents: 0 },
