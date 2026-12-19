@@ -4,7 +4,7 @@
   "description": "Launch teaser for the Rumpty Cloud dashboard, made with Remotion from real dashboard captures with dummy data.",
   "scripts": {
     "studio": "remotion studio src/index.ts",
-    "render": "remotion render src/index.ts Teaser out/rumpty-dashboard-teaser.mp4",
+    "render": "remotion render src/index.ts Teaser out/rumpty-dashboard-teaser.mp4 --crf=14",
     "still": "remotion still src/index.ts Teaser out/still.png",
     "capture:fakes": "node capture/gen.cjs",
     "capture:stills": "node capture/assets.mjs",
@@ -12,6 +12,8 @@
     "capture:playground": "node capture/playground.mjs"
   },
   "dependencies": {
+    "@hugeicons/core-free-icons": "^4.5.0",
+    "@hugeicons/react": "^1.1.11",
     "@remotion/cli": "^4.0.550",
     "@types/react": "^19.3.4",
     "react": "^19.3.1",

@@ -10,6 +10,12 @@ import {
 } from "remotion";
 
 export const BG = "#050505";
+
+export const FONTS = `
+@font-face { font-family: 'Host Grotesk'; src: url('${staticFile("fonts/host-grotesk-latin-wght-normal.woff2")}') format('woff2'); font-weight: 300 800; }
+@font-face { font-family: 'Inter'; src: url('${staticFile("fonts/inter-latin-wght-normal.woff2")}') format('woff2'); font-weight: 100 900; }
+@font-face { font-family: 'Geist Mono'; src: url('${staticFile("fonts/geist-mono-latin-wght-normal.woff2")}') format('woff2'); font-weight: 100 900; }
+`;
 export const DISPLAY = "'Host Grotesk', 'Inter', sans-serif";
 
 export const ease = Easing.bezier(0.45, 0, 0.2, 1);
@@ -149,12 +155,13 @@ export const Vignette = () => (
   <AbsoluteFill style={{ background: "radial-gradient(ellipse 75% 70% at 50% 48%, transparent 45%, rgba(0,0,0,0.85) 100%)", pointerEvents: "none" }} />
 );
 
-/** A short line that blurs into place word by word. */
-export const Caption = ({ text, start, style }: { text: string; start: number; style?: CSSProperties }) => {
+/** A short line that blurs into place word by word and, from `end`, blurs away whole. */
+export const Caption = ({ text, start, end, style }: { text: string; start: number; end?: number; style?: CSSProperties }) => {
   const frame = useCurrentFrame();
   const words = text.split(" ");
+  const out = end === undefined ? 1 : tween(frame, [end, end + 12], [1, 0]);
   return (
-    <div style={{ color: "#f4f4f4", fontFamily: DISPLAY, fontSize: 46, fontWeight: 500, letterSpacing: "-0.02em", position: "absolute", ...style }}>
+    <div style={{ color: "#f4f4f4", filter: out < 1 ? `blur(${(1 - out) * 10}px)` : undefined, fontFamily: DISPLAY, fontSize: 46, fontWeight: 500, letterSpacing: "-0.02em", opacity: out, position: "absolute", ...style }}>
       {words.map((w, i) => {
         const p = tween(frame, [start + i * 3, start + i * 3 + 14], [0, 1]);
         return (

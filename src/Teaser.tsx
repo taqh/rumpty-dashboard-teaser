@@ -1,15 +1,12 @@
-import { AbsoluteFill, Sequence, staticFile, useCurrentFrame } from "remotion";
+import { AbsoluteFill, Sequence, useCurrentFrame } from "remotion";
+import catalogHover from "../public/flows/catalog-hover/frames.json";
 import createApp from "../public/flows/create-app/frames.json";
 import newDb from "../public/flows/new-db/frames.json";
 import playground from "../public/flows/playground/frames.json";
-import { BG, Caption, ClickRing, Cursor, DISPLAY, Plane, SceneFade, Shot, Vignette, flowAt, track, tween } from "./kit";
+import { BG, Caption, FONTS, ClickRing, Cursor, DISPLAY, Plane, SceneFade, Shot, Vignette, flowAt, track, tween } from "./kit";
 import type { Camera, FlowFrame, SeqFrame } from "./kit";
 import { Logomark } from "./Logo";
-
-const fonts = `
-@font-face { font-family: 'Host Grotesk'; src: url('${staticFile("fonts/host-grotesk-latin-wght-normal.woff2")}') format('woff2'); font-weight: 300 800; }
-@font-face { font-family: 'Inter'; src: url('${staticFile("fonts/inter-latin-wght-normal.woff2")}') format('woff2'); font-weight: 100 900; }
-`;
+import { SERVICES, Tile, WALL_H, WALL_W, tileAt } from "./Tiles";
 
 const CAPTION = { bottom: 96, left: 120 } as const;
 const W = 1440;
@@ -20,60 +17,79 @@ const cam = (fx: number, fy: number, scale: number, rx = 28, rz = -9, ry = 0): C
 const clicksOf = (frames: FlowFrame[]) =>
   frames.filter((f, i) => i > 0 && frames[i - 1].x === f.x && frames[i - 1].y === f.y && f.vt - frames[i - 1].vt === 2 && (frames[i - 2]?.vt ?? -9) !== frames[i - 1].vt - 2).map((f) => ({ vt: frames[frames.indexOf(f) - 1].vt, x: f.x, y: f.y }));
 
-const FlowScene = ({ frames, dir, camera, showCursorFrom = 0, offset = 0 }: { frames: FlowFrame[]; dir: string; camera: Camera; showCursorFrom?: number; offset?: number }) => {
-  const f = useCurrentFrame() + offset;
-  const at = flowAt(frames, f);
+/** A recorded flow's pointer at recording frame `frame`, with a ring where each click lands. */
+const FlowPointer = ({ frames, frame, opacity }: { frames: FlowFrame[]; frame: number; opacity: number }) => {
+  const at = flowAt(frames, frame);
   const clicks = clicksOf(frames);
-  const press = clicks.some((c) => f >= c.vt && f <= c.vt + 3) ? 1 : 0;
+  const press = clicks.some((c) => frame >= c.vt && frame <= c.vt + 3) ? 1 : 0;
+  return (
+    <>
+      {clicks.map((c) => (
+        <ClickRing key={c.vt} t={(frame - c.vt) / 14} x={c.x} y={c.y} />
+      ))}
+      <Cursor opacity={opacity} press={press} x={at.x - 4} y={at.y - 3} />
+    </>
+  );
+};
+
+const FlowScene = ({ frames, dir, camera, showCursorFrom = 0, offset = 0 }: { frames: FlowFrame[]; dir: string; camera: Camera; showCursorFrom?: number; offset?: number }) => {
+  const scene = useCurrentFrame();
+  const f = scene + offset;
   return (
     <Plane cam={camera} focusRadius={480} height={H} width={W}>
-      <Shot height={H} src={`${dir}/${at.f}`} width={W} />
-      {clicks.map((c) => (
-        <ClickRing key={c.vt} t={(f - c.vt) / 14} x={c.x} y={c.y} />
-      ))}
-      <Cursor opacity={tween(f - offset, [showCursorFrom, showCursorFrom + 10], [0, 1])} press={press} x={at.x - 4} y={at.y - 3} />
+      <Shot height={H} src={`${dir}/${flowAt(frames, f).f}`} width={W} />
+      <FlowPointer frame={f} frames={frames} opacity={tween(scene, [showCursorFrom, showCursorFrom + 10], [0, 1])} />
     </Plane>
   );
 };
 
-// 1. Overview: the whole dashboard, slow.
+// 1. Overview, then Create new -> One-click app, on one camera: it pans the whole
+// dashboard, pulls back, then pushes in on Create new. The tall still covers the
+// page; the Create new recording lies over its top, where the two are the same
+// pixels, so the switch can't be seen and the push-in needs no cut.
+const OVERVIEW_FRAMES = 218;
+const PUSH_FROM = 141;
+const PUSH_TO = 183;
+/** Recording frame = scene frame - REC_LEAD, so the pointer (recording 40 to 74) reaches Create new as the push-in settles. */
+const REC_LEAD = 104;
+/** The recording shows only above this band; its hover tooltips stay above y 534, its sticky sidebar footer below. */
+const TOP_OF_PAGE = "linear-gradient(to bottom, #000 560px, transparent 660px)";
+/** Captures where the pointer's pass over the Network chart pops its tooltip for 3 frames: on video that's a flicker, so the page holds the capture before. */
+const PASSING_TOOLTIP = new Set(["0014.png", "0015.png", "0016.png"]);
+const createAppPage = (createApp as FlowFrame[]).filter((x) => !PASSING_TOOLTIP.has(x.f));
 const Overview = () => {
   const f = useCurrentFrame();
   const camera = track(f, [
     [0, cam(400, 125, 1.92, 33, -12)],
     [75, cam(740, 135, 1.84, 31, -11)],
     [135, cam(880, 470, 1.5, 28, -9)],
+    [PUSH_FROM, cam(880, 470, 1.5, 28, -9)],
+    [PUSH_TO, cam(1090, 175, 1.8, 28, -9)],
+    [OVERVIEW_FRAMES, cam(1116, 169, 1.81, 28, -9)],
   ]);
+  const rec = f - REC_LEAD;
   return (
     <AbsoluteFill>
       <Plane cam={camera} height={1480} width={W}>
         <Shot height={1480} src="shots/dashboard-tall.png" width={W} />
+        <div style={{ height: H, left: 0, maskImage: TOP_OF_PAGE, position: "absolute", top: 0, WebkitMaskImage: TOP_OF_PAGE, width: W }}>
+          <Shot height={H} src={`flows/create-app/${flowAt(createAppPage, rec).f}`} width={W} />
+        </div>
+        <FlowPointer frame={rec} frames={createApp as FlowFrame[]} opacity={tween(f, [PUSH_FROM + 3, PUSH_FROM + 13], [0, 1])} />
       </Plane>
       <Vignette />
-      <Caption start={22} style={CAPTION} text="Your whole workspace, at a glance." />
+      <Caption end={PUSH_FROM - 4} start={22} style={CAPTION} text="Your whole workspace, at a glance." />
     </AbsoluteFill>
   );
 };
 
-// 2. Create new -> One-click app. The recording starts with the pointer on its way.
-const CREATE_FROM = 32;
-const CreateNew = () => {
-  const f = useCurrentFrame();
-  return (
-    <AbsoluteFill>
-      <FlowScene camera={track(f, [[0, cam(1090, 175, 1.8, 28, -9)], [82, cam(1150, 160, 1.82, 28, -9)]])} dir="flows/create-app" frames={createApp as FlowFrame[]} offset={CREATE_FROM} />
-      <Vignette />
-    </AbsoluteFill>
-  );
-};
-
-// 3. The catalog, from the left: the pointer comes in to WordPress and moves along.
-const CATALOG_FROM = 110;
+// 2. The catalog, from the left. The pointer stays out of shot until it rises
+// into Plausible's corner, alone, so the chevrons' expand reads.
 const Catalog = () => {
   const f = useCurrentFrame();
   return (
     <AbsoluteFill>
-      <FlowScene camera={track(f, [[0, cam(420, 190, 1.78, 29, -10)], [95, cam(760, 250, 1.66, 29, -10)]])} dir="flows/create-app" frames={createApp as FlowFrame[]} offset={CATALOG_FROM} />
+      <FlowScene camera={track(f, [[0, cam(420, 190, 1.78, 29, -10)], [95, cam(760, 250, 1.66, 29, -10)]])} dir="flows/catalog-hover" frames={catalogHover as FlowFrame[]} showCursorFrom={36} />
       <Vignette />
     </AbsoluteFill>
   );
@@ -166,36 +182,21 @@ const Playground = () => {
 };
 
 // 7. Everything on one board.
-const TILES: { src: string; x: number; y: number; w: number; h: number }[] = [
-  { src: "shots/card-0.png", x: 0, y: 0, w: 276, h: 85 },
-  { src: "shots/card-1.png", x: 292, y: 0, w: 276, h: 85 },
-  { src: "shots/card-2.png", x: 584, y: 0, w: 276, h: 85 },
-  { src: "shots/card-3.png", x: 876, y: 0, w: 276, h: 85 },
-  { src: "shots/card-5.png", x: 1168, y: 0, w: 276, h: 121 },
-  { src: "shots/catalog.png", x: 1460, y: 0, w: 576, h: 360 },
-  { src: "shots/card-6.png", x: 0, y: 109, w: 568, h: 300 },
-  { src: "shots/card-10.png", x: 592, y: 145, w: 852, h: 176 },
-  { src: "shots/deployments.png", x: 0, y: 433, w: 576, h: 360 },
-  { src: "shots/card-7.png", x: 592, y: 345, w: 568, h: 300 },
-  { src: "shots/card-8.png", x: 1184, y: 384, w: 568, h: 300 },
-  { src: "shots/new-database.png", x: 1776, y: 384, w: 576, h: 360 },
-  { src: "shots/load-balancer.png", x: 592, y: 669, w: 576, h: 360 },
-  { src: "shots/card-9.png", x: 1192, y: 708, w: 568, h: 300 },
-  { src: "shots/databases.png", x: 0, y: 817, w: 576, h: 360 },
-  { src: "shots/vm-metrics.png", x: 1784, y: 768, w: 576, h: 360 },
-];
+// Closing wall: one tile per service, as an ad for the whole product.
+const BOARD_FRAMES = 92;
 const Board = () => {
   const f = useCurrentFrame();
+  const camera = track(f, [
+    [0, cam(620, 380, 1.15, 38, -16)],
+    [BOARD_FRAMES, cam(1300, 760, 1.02, 38, -15)],
+  ]);
   return (
     <AbsoluteFill>
-      <Plane blur={6} cam={track(f, [[0, cam(650, 300, 1.2, 38, -16)], [84, cam(1260, 620, 1.06, 38, -15)]])} focusRadius={640} height={1200} width={2400}>
-        {TILES.map((t, i) => {
+      <Plane blur={6} cam={camera} focusRadius={640} height={WALL_H} width={WALL_W}>
+        {SERVICES.map((s, i) => {
           const p = tween(f, [i * 1.5, i * 1.5 + 18], [0, 1]);
-          return (
-            <div key={t.src + i} style={{ left: t.x, opacity: p, position: "absolute", top: t.y + (1 - p) * 40 }}>
-              <Shot height={t.h} src={t.src} style={{ border: "1px solid rgba(255,255,255,0.06)", boxShadow: "0 30px 60px rgba(0,0,0,0.55)" }} width={t.w} />
-            </div>
-          );
+          const { x, y } = tileAt(i);
+          return <Tile key={s.id} service={s} style={{ left: x, opacity: p, position: "absolute", top: y + (1 - p) * 40 }} />;
         })}
       </Plane>
       <Vignette />
@@ -220,15 +221,14 @@ const End = () => {
 };
 
 const SCENES = [
-  { c: Overview, d: 135 },
-  { c: CreateNew, d: 82 },
+  { c: Overview, d: OVERVIEW_FRAMES },
   { c: Catalog, d: 95 },
   { c: NewDatabase, d: 90 },
   { c: LoadBalancer, d: 76 },
   { c: Machines, d: 66 },
   { c: Metrics, d: 75 },
   { c: Playground, d: 165 },
-  { c: Board, d: 84 },
+  { c: Board, d: BOARD_FRAMES },
   { c: End, d: 78 },
 ];
 const OVERLAP = 8;
@@ -237,7 +237,7 @@ export const TEASER_FRAMES = starts.at(-1)! + SCENES.at(-1)!.d;
 
 export const Teaser = () => (
   <AbsoluteFill style={{ backgroundColor: BG }}>
-    <style>{fonts}</style>
+    <style>{FONTS}</style>
     {SCENES.map(({ c: Scene, d }, i) => (
       <Sequence durationInFrames={d} from={starts[i]} key={i}>
         <SceneFade duration={d} inFrames={i === 0 ? 24 : OVERLAP + 2} outFrames={i === SCENES.length - 1 ? 16 : OVERLAP + 2}>
