@@ -4,8 +4,9 @@
   "description": "Launch teaser for the Rumpty Cloud dashboard, made with Remotion from real dashboard captures with dummy data.",
   "scripts": {
     "studio": "remotion studio src/index.ts",
-    "render": "remotion render src/index.ts Teaser out/rumpty-dashboard-teaser.mp4 --crf=14",
-    "still": "remotion still src/index.ts Teaser out/still.png",
+    "render": "for cut in text text-sound plain plain-sound; do remotion render src/index.ts $cut out/rumpty-dashboard-teaser-$cut.mp4 --crf=14 || exit 1; done",
+    "still": "remotion still src/index.ts plain out/still.png",
+    "sound": "node sound/make.mjs",
     "capture:fakes": "node capture/gen.cjs",
     "capture:stills": "node capture/assets.mjs",
     "capture:flows": "node capture/flows.mjs",

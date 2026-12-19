@@ -1,3 +1,4 @@
+import type { ComponentType } from "react";
 import { AbsoluteFill, Sequence, useCurrentFrame } from "remotion";
 import catalogHover from "../public/flows/catalog-hover/frames.json";
 import createApp from "../public/flows/create-app/frames.json";
@@ -6,6 +7,8 @@ import playground from "../public/flows/playground/frames.json";
 import { BG, Caption, FONTS, ClickRing, Cursor, DISPLAY, Plane, SceneFade, Shot, Vignette, flowAt, track, tween } from "./kit";
 import type { Camera, FlowFrame, SeqFrame } from "./kit";
 import { Logomark } from "./Logo";
+import { Soundtrack } from "./Sound";
+import type { Cue } from "./Sound";
 import { SERVICES, Tile, WALL_H, WALL_W, tileAt } from "./Tiles";
 
 const CAPTION = { bottom: 96, left: 120 } as const;
@@ -78,7 +81,6 @@ const Overview = () => {
         <FlowPointer frame={rec} frames={createApp as FlowFrame[]} opacity={tween(f, [PUSH_FROM + 3, PUSH_FROM + 13], [0, 1])} />
       </Plane>
       <Vignette />
-      <Caption end={PUSH_FROM - 4} start={22} style={CAPTION} text="Your whole workspace, at a glance." />
     </AbsoluteFill>
   );
 };
@@ -141,7 +143,6 @@ const Metrics = () => {
         <Shot height={H} src="shots/vm-metrics.png" width={W} />
       </Plane>
       <Vignette />
-      <Caption start={8} style={CAPTION} text="Live metrics for every machine." />
     </AbsoluteFill>
   );
 };
@@ -151,17 +152,17 @@ const TYPE_START = 8;
 const PER_CHAR = 1.05;
 const THINK_FRAMES = 32;
 const REPLY_MS_PER_FRAME = 215;
+const playFrames = playground as SeqFrame[];
+const typed = playFrames.filter((x) => x.tag === "type");
+const streamed = playFrames.filter((x) => x.tag === "stream");
+const send = Math.round(TYPE_START + typed.length * PER_CHAR + 6);
 const Playground = () => {
   const f = useCurrentFrame();
-  const frames = playground as SeqFrame[];
-  const typed = frames.filter((x) => x.tag === "type");
-  const streamed = frames.filter((x) => x.tag === "stream");
-  const send = Math.round(TYPE_START + typed.length * PER_CHAR + 6);
   const sentAt = streamed[0].t;
   const firstToken = sentAt + 3200;
   let ms = 0;
   if (f >= send) ms = f < send + THINK_FRAMES ? sentAt + ((f - send) / THINK_FRAMES) * (firstToken - sentAt) : firstToken + (f - send - THINK_FRAMES) * REPLY_MS_PER_FRAME;
-  let pick: SeqFrame = frames[0];
+  let pick: SeqFrame = playFrames[0];
   if (f >= TYPE_START && f < send) pick = typed[Math.min(typed.length - 1, Math.floor((f - TYPE_START) / PER_CHAR))];
   if (f >= send) for (const s of streamed) if (s.t <= ms) pick = s;
   const camera = track(f, [
@@ -176,7 +177,6 @@ const Playground = () => {
         <Shot height={H} src={`flows/playground/${pick.f}`} width={W} />
       </Plane>
       <Vignette />
-      <Caption start={send + 8} style={CAPTION} text="Chat with your models, right in the dashboard." />
     </AbsoluteFill>
   );
 };
@@ -220,30 +220,39 @@ const End = () => {
   );
 };
 
-const SCENES = [
-  { c: Overview, d: OVERVIEW_FRAMES },
+const OVERLAP = 8;
+/** The end card's frame where the mark's first piece springs in: the swell stops and the reveal sounds. */
+const REVEAL = 3;
+/** Each scene, with its caption and its sounds on frames counted from the scene's start. */
+const SCENES: { c: ComponentType; d: number; caption?: { text: string; start: number; end?: number }; cues?: Cue[] }[] = [
+  { c: Overview, caption: { end: PUSH_FROM - 4, start: 22, text: "Your whole workspace, at a glance." }, d: OVERVIEW_FRAMES },
   { c: Catalog, d: 95 },
   { c: NewDatabase, d: 90 },
   { c: LoadBalancer, d: 76 },
   { c: Machines, d: 66 },
-  { c: Metrics, d: 75 },
-  { c: Playground, d: 165 },
-  { c: Board, d: BOARD_FRAMES },
-  { c: End, d: 78 },
+  { c: Metrics, caption: { start: 8, text: "Live metrics for every machine." }, d: 75 },
+  { c: Playground, caption: { start: send + 8, text: "Chat with your models, right in the dashboard." }, cues: [{ at: send + 2, sound: "think" }], d: 165 },
+  { c: Board, cues: [{ at: 3, sound: "cascade" }], d: BOARD_FRAMES },
+  { c: End, cues: [{ at: REVEAL, sound: "swell" }, { at: REVEAL, sound: "bloom" }], d: 78 },
 ];
-const OVERLAP = 8;
 const starts = SCENES.reduce<number[]>((acc, s, i) => [...acc, i === 0 ? 0 : acc[i - 1] + SCENES[i - 1].d - OVERLAP], []);
 export const TEASER_FRAMES = starts.at(-1)! + SCENES.at(-1)!.d;
+const CUES = SCENES.flatMap(({ cues = [] }, i) => cues.map((c) => ({ ...c, at: starts[i] + c.at })));
 
-export const Teaser = () => (
+/** One cut of the teaser: with or without the captions, with or without sound. A type, not an interface, so Remotion's props accept it. */
+export type TeaserProps = { captions: boolean; sound: boolean };
+
+export const Teaser = ({ captions, sound }: TeaserProps) => (
   <AbsoluteFill style={{ backgroundColor: BG }}>
     <style>{FONTS}</style>
-    {SCENES.map(({ c: Scene, d }, i) => (
+    {SCENES.map(({ c: Scene, caption, d }, i) => (
       <Sequence durationInFrames={d} from={starts[i]} key={i}>
         <SceneFade duration={d} inFrames={i === 0 ? 24 : OVERLAP + 2} outFrames={i === SCENES.length - 1 ? 16 : OVERLAP + 2}>
           <Scene />
+          {captions && caption ? <Caption {...caption} style={CAPTION} /> : null}
         </SceneFade>
       </Sequence>
     ))}
+    {sound ? <Soundtrack cues={CUES} reveal={starts.at(-1)! + REVEAL} total={TEASER_FRAMES} /> : null}
   </AbsoluteFill>
 );
